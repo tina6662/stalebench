@@ -1,0 +1,48 @@
+{
+ "id": "doc015",
+ "method": "llm",
+ "model": "sonnet",
+ "rep": 2,
+ "prompt_sha": "b0f3704129115276",
+ "prompt": "A researcher re-ran their analysis. The manuscript below was written from the OLD\nresults and has not been updated yet.\n\n## Results (old -> new)\n| key | meaning | old | new |\n|---|---|---|---|\n| n | final sample size (participants) | 167 | 167 |\n| n_a | participants in group A | 77 | 77 |\n| n_b | participants in group B | 90 | 90 |\n| df | degrees of freedom (n - 2), used for both the t-test and the correlation | 165 | 165 |\n| mean_a | mean outcome, group A | 46.237250 | 46.237250 |\n| mean_b | mean outcome, group B | 42.503941 | 42.503941 |\n| sd_a | SD of outcome, group A | 7.698023 | 7.698023 |\n| sd_b | SD of outcome, group B | 6.880391 | 6.880391 |\n| t | t statistic, group A vs. group B | 3.308732 | 3.308732 |\n| p_t | p-value of the t-test | 0.001151 | 0.001151 |\n| d | Cohen's d (pooled SD) | 0.513633 | 0.513633 |\n| ci_low | 95% CI of mean difference (A - B), lower bound | 1.505502 | 1.505502 |\n| ci_high | 95% CI of mean difference (A - B), upper bound | 5.961116 | 5.961116 |\n| r | Pearson r between predictor and outcome | 0.164741 | 0.341461 |\n| p_r | p-value of the correlation | 0.033380 | 6.30235e-06 |\n| share | proportion of participants above the predictor cut-off (0-1) | 0.508982 | 0.491018 |\n\n## Manuscript (LaTeX, with line numbers)\nL1: \\documentclass{article}\nL2: \\begin{document}\nL3: \\begin{abstract}\nL4: We surveyed 167 high-school students. Bilingual students and monolingual students differed in vocabulary score (M = 46.2 vs. 42.5), and daily reading minutes was weakly associated with vocabulary score (r = .16). About 51\\% of participants reported reading at least 30 minutes per day.\nL5: \\end{abstract}\nL6: \\section{Method}\nL7: Data were collected in 2023. The final sample comprised 167 participants (77 bilingual students and 90 monolingual students). The vocabulary score was measured with a 12-item questionnaire on a 1--7 scale.\nL8: Significance was assessed at $\\alpha$ = .05 (two-sided).\nL9: \\section{Results}\nL10: Bilingual students (M = 46.24, SD = 7.70) were compared with monolingual students (M = 42.50, SD = 6.88), t(165) = 3.31, p = .001, d = 0.51, 95\\% CI [1.51, 5.96].\nL11: The difference of 3.73 points was statistically significant.\nL12: Daily reading minutes correlated with vocabulary score, r(165) = .165, p = .033.\nL13: In total, 50.9\\% of participants reported reading at least 30 minutes per day.\nL14: \\begin{table}[h]\\centering\nL15: \\begin{tabular}{lrrr}\nL16: Group & n & M & SD \\\\\nL17: Bilingual students & 77 & 46.24 & 7.70 \\\\\nL18: Monolingual students & 90 & 42.50 & 6.88 \\\\\nL19: \\end{tabular}\nL20: \\end{table}\nL21: \\section{Discussion}\nL22: Bilingual students and monolingual students differed by 3.7 points, and daily reading minutes was weakly related to vocabulary score (r = .16).\nL23: This is in line with the r = .16 reported in a prior meta-analysis \\cite{prior}.\nL24: \\end{document}\n\n## Task\nList every place in the manuscript whose text must change because of the re-analysis:\n- numbers that report a result, in any form (rounded, percentages, APA style such as .41,\n  numbers inside parentheses or tables, values computed from the results);\n- words whose truth depends on the numbers (e.g. \"significant\", \"strongly\").\nDo NOT list text that would still be printed the same way with the new results at the\nprecision used in the text. Do not list numbers that are not results of this analysis.\n\nReturn a JSON array only, one object per place, in this form:\n[{\"line\": 12, \"text\": \"<the old number or word exactly as written>\", \"new\": \"<replacement>\"}]\nReturn [] if nothing needs to change.",
+ "result": "[\n{\"line\":4,\"text\":\"weakly\",\"new\":\"moderately\"},\n{\"line\":4,\"text\":\".16\",\"new\":\".34\"},\n{\"line\":4,\"text\":\"51\\\\%\",\"new\":\"49\\\\%\"},\n{\"line\":12,\"text\":\".165\",\"new\":\".341\"},\n{\"line\":12,\"text\":\"p = .033\",\"new\":\"p < .001\"},\n{\"line\":13,\"text\":\"50.9\\\\%\",\"new\":\"49.1\\\\%\"},\n{\"line\":22,\"text\":\"weakly\",\"new\":\"moderately\"},\n{\"line\":22,\"text\":\".16\",\"new\":\".34\"}\n]",
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3693,
+  "output_tokens": 396,
+  "output_tokens_details": {
+   "thinking_tokens": 209
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 396,
+    "cache_read_input_tokens": 3693,
+    "cache_creation_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "cost_usd": 0.0043333,
+ "seconds": 4.3,
+ "model_usage": [
+  "claude-sonnet-5-5"
+ ]
+}

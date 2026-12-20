@@ -1,0 +1,4466 @@
+{
+  "bench.claims": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 180
+    }
+  ],
+  "bench.claims_stale": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 42
+    }
+  ],
+  "bench.collisions": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 28
+    }
+  ],
+  "bench.docs": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 60
+    }
+  ],
+  "bench.fillers": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 0
+    }
+  ],
+  "bench.keys": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 16
+    }
+  ],
+  "bench.mentions": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 2068
+    }
+  ],
+  "bench.not_stale": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 638
+    }
+  ],
+  "bench.stale": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 1430
+    }
+  ],
+  "bench.stale_share": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 0.6914893617021277
+    }
+  ],
+  "bench.words_mean": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 214.9
+    }
+  ],
+  "cat.apa.stale": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 234
+    }
+  ],
+  "cat.apa.total": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 260
+    }
+  ],
+  "cat.claim.stale": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 42
+    }
+  ],
+  "cat.claim.total": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 180
+    }
+  ],
+  "cat.collision.stale": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 0
+    }
+  ],
+  "cat.collision.total": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 28
+    }
+  ],
+  "cat.derived.stale": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 82
+    }
+  ],
+  "cat.derived.total": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 120
+    }
+  ],
+  "cat.full.stale": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 529
+    }
+  ],
+  "cat.full.total": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 720
+    }
+  ],
+  "cat.integer.stale": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 368
+    }
+  ],
+  "cat.integer.total": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 480
+    }
+  ],
+  "cat.p_threshold.stale": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 1
+    }
+  ],
+  "cat.p_threshold.total": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 40
+    }
+  ],
+  "cat.percent.stale": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 99
+    }
+  ],
+  "cat.percent.total": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 120
+    }
+  ],
+  "cat.rounded.stale": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 75
+    }
+  ],
+  "cat.rounded.total": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 120
+    }
+  ],
+  "claims.hybrid.sig.found": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 6
+    }
+  ],
+  "claims.hybrid.sig.total": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 6
+    }
+  ],
+  "claims.hybrid.strength.found": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 28
+    }
+  ],
+  "claims.hybrid.strength.total": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 36
+    }
+  ],
+  "claims.llm.sig.found": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 6
+    }
+  ],
+  "claims.llm.sig.total": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 6
+    }
+  ],
+  "claims.llm.strength.found": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 26
+    }
+  ],
+  "claims.llm.strength.total": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 36
+    }
+  ],
+  "claims.llm_conv.sig.found": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 1
+    },
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T11:33:58+00:00",
+      "value": 6
+    }
+  ],
+  "claims.llm_conv.sig.total": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 6
+    }
+  ],
+  "claims.llm_conv.strength.found": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 14
+    },
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T11:33:58+00:00",
+      "value": 34
+    }
+  ],
+  "claims.llm_conv.strength.total": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 36
+    }
+  ],
+  "find_exact.docs_all_caught": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 0
+    }
+  ],
+  "find_exact.docs_clean": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 0
+    }
+  ],
+  "find_exact.f1": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 0.4086618545252637
+    }
+  ],
+  "find_exact.f1_hi": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 0.42238985093882075
+    }
+  ],
+  "find_exact.f1_lo": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 0.3919576976879619
+    }
+  ],
+  "find_exact.fn": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 1062
+    }
+  ],
+  "find_exact.fp": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 3
+    }
+  ],
+  "find_exact.fp.changed_same_text": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 1
+    }
+  ],
+  "find_exact.fp.no_mention": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 2
+    }
+  ],
+  "find_exact.precision": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 0.9919137466307277
+    }
+  ],
+  "find_exact.precision_hi": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 1.0
+    }
+  ],
+  "find_exact.precision_lo": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 0.9820971867007673
+    }
+  ],
+  "find_exact.recall": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 0.2573426573426573
+    }
+  ],
+  "find_exact.recall.apa": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 0.0
+    }
+  ],
+  "find_exact.recall.claim": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 0.0
+    }
+  ],
+  "find_exact.recall.derived": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 0.0
+    }
+  ],
+  "find_exact.recall.full": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 0.0
+    }
+  ],
+  "find_exact.recall.integer": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 1.0
+    }
+  ],
+  "find_exact.recall.p_threshold": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 0.0
+    }
+  ],
+  "find_exact.recall.percent": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 0.0
+    }
+  ],
+  "find_exact.recall.rounded": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 0.0
+    }
+  ],
+  "find_exact.recall_hi": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 0.2685252819956572
+    }
+  ],
+  "find_exact.recall_lo": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 0.2441860465116279
+    }
+  ],
+  "find_exact.tp": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 368
+    }
+  ],
+  "find_rounded.docs_all_caught": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 3
+    }
+  ],
+  "find_rounded.docs_clean": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 0
+    }
+  ],
+  "find_rounded.f1": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 0.9140461215932912
+    }
+  ],
+  "find_rounded.f1_hi": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 0.9230277910756128
+    }
+  ],
+  "find_rounded.f1_lo": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 0.9040419096536664
+    }
+  ],
+  "find_rounded.fn": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 122
+    }
+  ],
+  "find_rounded.fp": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 124
+    }
+  ],
+  "find_rounded.fp.changed_same_text": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 79
+    }
+  ],
+  "find_rounded.fp.collision": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 26
+    }
+  ],
+  "find_rounded.fp.no_mention": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 9
+    }
+  ],
+  "find_rounded.fp.p_threshold": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 5
+    }
+  ],
+  "find_rounded.fp.unchanged": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 5
+    }
+  ],
+  "find_rounded.precision": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 0.9134078212290503
+    }
+  ],
+  "find_rounded.precision_hi": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 0.9279247180155484
+    }
+  ],
+  "find_rounded.precision_lo": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 0.8969731101442527
+    }
+  ],
+  "find_rounded.recall": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 0.9146853146853147
+    }
+  ],
+  "find_rounded.recall.apa": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 1.0
+    }
+  ],
+  "find_rounded.recall.claim": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 0.0
+    }
+  ],
+  "find_rounded.recall.derived": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 0.036585365853658534
+    }
+  ],
+  "find_rounded.recall.full": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 1.0
+    }
+  ],
+  "find_rounded.recall.integer": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 1.0
+    }
+  ],
+  "find_rounded.recall.p_threshold": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 0.0
+    }
+  ],
+  "find_rounded.recall.percent": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 1.0
+    }
+  ],
+  "find_rounded.recall.rounded": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 1.0
+    }
+  ],
+  "find_rounded.recall_hi": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 0.9237237534271003
+    }
+  ],
+  "find_rounded.recall_lo": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 0.904481059678341
+    }
+  ],
+  "find_rounded.tp": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 1308
+    }
+  ],
+  "hybrid.cost_per_doc": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 0.022546618333333334
+    }
+  ],
+  "hybrid.docs_all_caught": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 54
+    }
+  ],
+  "hybrid.docs_clean": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 53
+    }
+  ],
+  "hybrid.f1": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 0.9957894736842107
+    }
+  ],
+  "hybrid.f1_hi": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 0.9986216639801941
+    }
+  ],
+  "hybrid.f1_lo": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 0.9920819324671
+    }
+  ],
+  "hybrid.fn": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 11
+    }
+  ],
+  "hybrid.fp": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 1
+    }
+  ],
+  "hybrid.fp.no_mention": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 1
+    }
+  ],
+  "hybrid.output_tokens": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 923.5833333333334
+    }
+  ],
+  "hybrid.precision": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 0.9992957746478873
+    }
+  ],
+  "hybrid.precision_hi": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 1.0
+    }
+  ],
+  "hybrid.precision_lo": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 0.997625917721519
+    }
+  ],
+  "hybrid.recall": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 0.9923076923076923
+    }
+  ],
+  "hybrid.recall.apa": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 0.9871794871794872
+    }
+  ],
+  "hybrid.recall.claim": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 0.8095238095238095
+    }
+  ],
+  "hybrid.recall.derived": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 1.0
+    }
+  ],
+  "hybrid.recall.full": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 1.0
+    }
+  ],
+  "hybrid.recall.integer": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 1.0
+    }
+  ],
+  "hybrid.recall.p_threshold": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 1.0
+    }
+  ],
+  "hybrid.recall.percent": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 1.0
+    }
+  ],
+  "hybrid.recall.rounded": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 1.0
+    }
+  ],
+  "hybrid.recall_hi": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 0.997706122085689
+    }
+  ],
+  "hybrid.recall_lo": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 0.9851649817725894
+    }
+  ],
+  "hybrid.seconds": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 6.819999999999999
+    }
+  ],
+  "hybrid.tp": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 1419
+    }
+  ],
+  "hybrid_minus_llm_rep1.diff": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 0.002797202797202858
+    }
+  ],
+  "hybrid_minus_llm_rep1.hi": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 0.007396449704141994
+    }
+  ],
+  "hybrid_minus_llm_rep1.lo": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 0.0
+    }
+  ],
+  "hybrid_minus_llm_rep2.diff": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": -0.0013986013986014845
+    }
+  ],
+  "hybrid_minus_llm_rep2.hi": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 0.008403803626713812
+    }
+  ],
+  "hybrid_minus_llm_rep2.lo": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": -0.01575959474586886
+    }
+  ],
+  "llm.cost_per_doc": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 0.027764866666666665
+    }
+  ],
+  "llm.docs_all_caught": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 52
+    }
+  ],
+  "llm.docs_clean": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 52
+    }
+  ],
+  "llm.f1": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 0.9947275922671353
+    }
+  ],
+  "llm.f1_hi": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 0.9979718413099681
+    }
+  ],
+  "llm.f1_lo": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 0.9904828984859918
+    }
+  ],
+  "llm.fn": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 15
+    }
+  ],
+  "llm.fp": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 0
+    }
+  ],
+  "llm.output_tokens": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 980.7833333333333
+    }
+  ],
+  "llm.precision": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 1.0
+    }
+  ],
+  "llm.precision_hi": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 1.0
+    }
+  ],
+  "llm.precision_lo": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 1.0
+    }
+  ],
+  "llm.recall": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 0.9895104895104895
+    }
+  ],
+  "llm.recall.apa": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 0.9786324786324786
+    }
+  ],
+  "llm.recall.claim": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 0.7619047619047619
+    }
+  ],
+  "llm.recall.derived": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 1.0
+    }
+  ],
+  "llm.recall.full": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 1.0
+    }
+  ],
+  "llm.recall.integer": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 1.0
+    }
+  ],
+  "llm.recall.p_threshold": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 1.0
+    }
+  ],
+  "llm.recall.percent": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 1.0
+    }
+  ],
+  "llm.recall.rounded": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 1.0
+    }
+  ],
+  "llm.recall_hi": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 0.9959518928281078
+    }
+  ],
+  "llm.recall_lo": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 0.9811452396403514
+    }
+  ],
+  "llm.seconds": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 7.921666666666667
+    }
+  ],
+  "llm.tp": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 1415
+    }
+  ],
+  "llm_conv.docs_all_caught": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 17
+    },
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T11:33:58+00:00",
+      "value": 57
+    }
+  ],
+  "llm_conv.docs_clean": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 16
+    },
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T11:33:58+00:00",
+      "value": 55
+    }
+  ],
+  "llm_conv.f1": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 0.4563106796116505
+    },
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T11:33:58+00:00",
+      "value": 0.9943859649122808
+    }
+  ],
+  "llm_conv.f1_hi": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 0.5945772910088023
+    },
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T11:33:58+00:00",
+      "value": 0.9993320307281228
+    }
+  ],
+  "llm_conv.f1_lo": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 0.2948346398209392
+    },
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T11:33:58+00:00",
+      "value": 0.987906828647135
+    }
+  ],
+  "llm_conv.fn": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 1007
+    },
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T11:33:58+00:00",
+      "value": 13
+    }
+  ],
+  "llm_conv.fp": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 1
+    },
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T11:33:58+00:00",
+      "value": 3
+    }
+  ],
+  "llm_conv.fp.changed_same_text": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T11:33:58+00:00",
+      "value": 1
+    }
+  ],
+  "llm_conv.fp.no_mention": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 1
+    },
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T11:33:58+00:00",
+      "value": 2
+    }
+  ],
+  "llm_conv.precision": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 0.9976415094339622
+    },
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T11:33:58+00:00",
+      "value": 0.997887323943662
+    }
+  ],
+  "llm_conv.precision_hi": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 1.0
+    }
+  ],
+  "llm_conv.precision_lo": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 0.9911101190476191
+    },
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T11:33:58+00:00",
+      "value": 0.9943501826675452
+    }
+  ],
+  "llm_conv.recall": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 0.2958041958041958
+    },
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T11:33:58+00:00",
+      "value": 0.990909090909091
+    }
+  ],
+  "llm_conv.recall.apa": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 0.2692307692307692
+    },
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T11:33:58+00:00",
+      "value": 0.9658119658119658
+    }
+  ],
+  "llm_conv.recall.claim": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 0.35714285714285715
+    },
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T11:33:58+00:00",
+      "value": 0.9523809523809523
+    }
+  ],
+  "llm_conv.recall.derived": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 0.2804878048780488
+    },
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T11:33:58+00:00",
+      "value": 1.0
+    }
+  ],
+  "llm_conv.recall.full": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 0.3005671077504726
+    },
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T11:33:58+00:00",
+      "value": 1.0
+    }
+  ],
+  "llm_conv.recall.integer": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 0.30434782608695654
+    },
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T11:33:58+00:00",
+      "value": 1.0
+    }
+  ],
+  "llm_conv.recall.p_threshold": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 0.0
+    },
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T11:33:58+00:00",
+      "value": 1.0
+    }
+  ],
+  "llm_conv.recall.percent": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 0.29292929292929293
+    },
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T11:33:58+00:00",
+      "value": 0.9696969696969697
+    }
+  ],
+  "llm_conv.recall.rounded": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 0.29333333333333333
+    },
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T11:33:58+00:00",
+      "value": 1.0
+    }
+  ],
+  "llm_conv.recall_hi": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 0.4233513473784641
+    },
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T11:33:58+00:00",
+      "value": 1.0
+    }
+  ],
+  "llm_conv.recall_lo": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 0.17291349945989334
+    },
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T11:33:58+00:00",
+      "value": 0.9779401608709782
+    }
+  ],
+  "llm_conv.tp": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 423
+    },
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T11:33:58+00:00",
+      "value": 1417
+    }
+  ],
+  "llm_minus_scanint.diff": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 0.10559440559440558
+    }
+  ],
+  "llm_minus_scanint.hi": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 0.12008652552112377
+    }
+  ],
+  "llm_minus_scanint.lo": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 0.09246050689543844
+    }
+  ],
+  "long.bench.claims": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 90
+    }
+  ],
+  "long.bench.claims_stale": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 25
+    }
+  ],
+  "long.bench.collisions": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 14
+    }
+  ],
+  "long.bench.docs": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 30
+    }
+  ],
+  "long.bench.fillers": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 9815
+    }
+  ],
+  "long.bench.keys": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 16
+    }
+  ],
+  "long.bench.mentions": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 10849
+    }
+  ],
+  "long.bench.not_stale": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 10151
+    }
+  ],
+  "long.bench.stale": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 698
+    }
+  ],
+  "long.bench.stale_share": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 0.0643377269794451
+    }
+  ],
+  "long.bench.words_mean": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 2261.766666666667
+    }
+  ],
+  "long.cat.apa.stale": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 119
+    }
+  ],
+  "long.cat.apa.total": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 133
+    }
+  ],
+  "long.cat.claim.stale": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 25
+    }
+  ],
+  "long.cat.claim.total": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 90
+    }
+  ],
+  "long.cat.collision.stale": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 0
+    }
+  ],
+  "long.cat.collision.total": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 14
+    }
+  ],
+  "long.cat.derived.stale": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 38
+    }
+  ],
+  "long.cat.derived.total": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 60
+    }
+  ],
+  "long.cat.filler.stale": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 0
+    }
+  ],
+  "long.cat.filler.total": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 9815
+    }
+  ],
+  "long.cat.full.stale": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 252
+    }
+  ],
+  "long.cat.full.total": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 360
+    }
+  ],
+  "long.cat.integer.stale": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 176
+    }
+  ],
+  "long.cat.integer.total": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 240
+    }
+  ],
+  "long.cat.p_threshold.stale": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 1
+    }
+  ],
+  "long.cat.p_threshold.total": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 17
+    }
+  ],
+  "long.cat.percent.stale": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 52
+    }
+  ],
+  "long.cat.percent.total": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 60
+    }
+  ],
+  "long.cat.rounded.stale": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 35
+    }
+  ],
+  "long.cat.rounded.total": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 60
+    }
+  ],
+  "long.find_exact.docs_all_caught": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 0
+    }
+  ],
+  "long.find_exact.docs_clean": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 0
+    }
+  ],
+  "long.find_exact.f1": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 0.3872387238723872
+    }
+  ],
+  "long.find_exact.f1_hi": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 0.412906122153434
+    }
+  ],
+  "long.find_exact.f1_lo": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 0.35379966926358675
+    }
+  ],
+  "long.find_exact.fn": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 522
+    }
+  ],
+  "long.find_exact.fp": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 35
+    }
+  ],
+  "long.find_exact.fp.filler": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 10
+    }
+  ],
+  "long.find_exact.fp.no_mention": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 25
+    }
+  ],
+  "long.find_exact.precision": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 0.8341232227488151
+    }
+  ],
+  "long.find_exact.precision_hi": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 0.9686370430765048
+    }
+  ],
+  "long.find_exact.precision_lo": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 0.6495145631067961
+    }
+  ],
+  "long.find_exact.recall": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 0.2521489971346705
+    }
+  ],
+  "long.find_exact.recall.apa": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 0.0
+    }
+  ],
+  "long.find_exact.recall.claim": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 0.0
+    }
+  ],
+  "long.find_exact.recall.derived": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 0.0
+    }
+  ],
+  "long.find_exact.recall.full": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 0.0
+    }
+  ],
+  "long.find_exact.recall.integer": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 1.0
+    }
+  ],
+  "long.find_exact.recall.p_threshold": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 0.0
+    }
+  ],
+  "long.find_exact.recall.percent": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 0.0
+    }
+  ],
+  "long.find_exact.recall.rounded": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 0.0
+    }
+  ],
+  "long.find_exact.recall_hi": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 0.26932668329177056
+    }
+  ],
+  "long.find_exact.recall_lo": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 0.23011628095554726
+    }
+  ],
+  "long.find_exact.tp": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 176
+    }
+  ],
+  "long.find_rounded.docs_all_caught": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 2
+    }
+  ],
+  "long.find_rounded.docs_clean": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 0
+    }
+  ],
+  "long.find_rounded.f1": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 0.6920980926430518
+    }
+  ],
+  "long.find_rounded.f1_hi": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 0.7553375864789417
+    }
+  ],
+  "long.find_rounded.f1_lo": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 0.6156528369055649
+    }
+  ],
+  "long.find_rounded.fn": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 63
+    }
+  ],
+  "long.find_rounded.fp": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 502
+    }
+  ],
+  "long.find_rounded.fp.changed_same_text": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 37
+    }
+  ],
+  "long.find_rounded.fp.collision": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 12
+    }
+  ],
+  "long.find_rounded.fp.filler": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 265
+    }
+  ],
+  "long.find_rounded.fp.no_mention": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 184
+    }
+  ],
+  "long.find_rounded.fp.p_threshold": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 1
+    }
+  ],
+  "long.find_rounded.fp.unchanged": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 3
+    }
+  ],
+  "long.find_rounded.precision": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 0.5584872471416007
+    }
+  ],
+  "long.find_rounded.precision_hi": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 0.6452404002648976
+    }
+  ],
+  "long.find_rounded.precision_lo": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 0.46535419368636
+    }
+  ],
+  "long.find_rounded.recall": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 0.9097421203438395
+    }
+  ],
+  "long.find_rounded.recall.apa": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 1.0
+    }
+  ],
+  "long.find_rounded.recall.claim": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 0.0
+    }
+  ],
+  "long.find_rounded.recall.derived": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 0.02631578947368421
+    }
+  ],
+  "long.find_rounded.recall.full": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 1.0
+    }
+  ],
+  "long.find_rounded.recall.integer": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 1.0
+    }
+  ],
+  "long.find_rounded.recall.p_threshold": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 0.0
+    }
+  ],
+  "long.find_rounded.recall.percent": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 1.0
+    }
+  ],
+  "long.find_rounded.recall.rounded": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 1.0
+    }
+  ],
+  "long.find_rounded.recall_hi": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 0.922133031511582
+    }
+  ],
+  "long.find_rounded.recall_lo": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 0.8953096001637554
+    }
+  ],
+  "long.find_rounded.tp": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 635
+    }
+  ],
+  "long.hybrid.cost_per_doc": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 0.04375066666666667
+    }
+  ],
+  "long.hybrid.docs_all_caught": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 27
+    }
+  ],
+  "long.hybrid.docs_clean": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 26
+    }
+  ],
+  "long.hybrid.f1": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 0.9949676491732568
+    }
+  ],
+  "long.hybrid.f1_hi": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 0.9993293540507259
+    }
+  ],
+  "long.hybrid.f1_lo": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 0.9890961479580678
+    }
+  ],
+  "long.hybrid.fn": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 6
+    }
+  ],
+  "long.hybrid.fp": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 1
+    }
+  ],
+  "long.hybrid.fp.no_mention": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 1
+    }
+  ],
+  "long.hybrid.output_tokens": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 951.9666666666667
+    }
+  ],
+  "long.hybrid.precision": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 0.9985569985569985
+    }
+  ],
+  "long.hybrid.precision_hi": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 1.0
+    }
+  ],
+  "long.hybrid.precision_lo": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 0.9954056431383234
+    }
+  ],
+  "long.hybrid.recall": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 0.9914040114613181
+    }
+  ],
+  "long.hybrid.recall.apa": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 1.0
+    }
+  ],
+  "long.hybrid.recall.claim": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 0.76
+    }
+  ],
+  "long.hybrid.recall.derived": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 1.0
+    }
+  ],
+  "long.hybrid.recall.full": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 1.0
+    }
+  ],
+  "long.hybrid.recall.integer": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 1.0
+    }
+  ],
+  "long.hybrid.recall.p_threshold": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 1.0
+    }
+  ],
+  "long.hybrid.recall.percent": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 1.0
+    }
+  ],
+  "long.hybrid.recall.rounded": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 1.0
+    }
+  ],
+  "long.hybrid.recall_hi": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 1.0
+    }
+  ],
+  "long.hybrid.recall_lo": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 0.9797375456842209
+    }
+  ],
+  "long.hybrid.seconds": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 7.553333333333333
+    }
+  ],
+  "long.hybrid.tp": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 692
+    }
+  ],
+  "long.llm.cost_per_doc": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 0.04141586666666666
+    }
+  ],
+  "long.llm.docs_all_caught": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 27
+    }
+  ],
+  "long.llm.docs_clean": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 27
+    }
+  ],
+  "long.llm.f1": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 0.99568345323741
+    }
+  ],
+  "long.llm.f1_hi": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 1.0
+    }
+  ],
+  "long.llm.f1_lo": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 0.989765080509493
+    }
+  ],
+  "long.llm.fn": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 6
+    }
+  ],
+  "long.llm.fp": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 0
+    }
+  ],
+  "long.llm.output_tokens": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 945.3666666666667
+    }
+  ],
+  "long.llm.precision": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 1.0
+    }
+  ],
+  "long.llm.precision_hi": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 1.0
+    }
+  ],
+  "long.llm.precision_lo": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 1.0
+    }
+  ],
+  "long.llm.recall": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 0.9914040114613181
+    }
+  ],
+  "long.llm.recall.apa": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 1.0
+    }
+  ],
+  "long.llm.recall.claim": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 0.76
+    }
+  ],
+  "long.llm.recall.derived": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 1.0
+    }
+  ],
+  "long.llm.recall.full": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 1.0
+    }
+  ],
+  "long.llm.recall.integer": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 1.0
+    }
+  ],
+  "long.llm.recall.p_threshold": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 1.0
+    }
+  ],
+  "long.llm.recall.percent": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 1.0
+    }
+  ],
+  "long.llm.recall.rounded": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 1.0
+    }
+  ],
+  "long.llm.recall_hi": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 1.0
+    }
+  ],
+  "long.llm.recall_lo": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 0.9797375456842209
+    }
+  ],
+  "long.llm.seconds": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 7.406666666666666
+    }
+  ],
+  "long.llm.tp": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 692
+    }
+  ],
+  "long.sc_scan.docs_all_caught": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 2
+    }
+  ],
+  "long.sc_scan.docs_clean": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 0
+    }
+  ],
+  "long.sc_scan.f1": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 0.6581899775617053
+    }
+  ],
+  "long.sc_scan.f1_hi": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 0.682888255889858
+    }
+  ],
+  "long.sc_scan.f1_lo": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 0.6226248321464597
+    }
+  ],
+  "long.sc_scan.fn": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 258
+    }
+  ],
+  "long.sc_scan.fp": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 199
+    }
+  ],
+  "long.sc_scan.fp.collision": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 11
+    }
+  ],
+  "long.sc_scan.fp.filler": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 161
+    }
+  ],
+  "long.sc_scan.fp.no_mention": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 27
+    }
+  ],
+  "long.sc_scan.precision": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 0.6885758998435054
+    }
+  ],
+  "long.sc_scan.precision_hi": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 0.7430855263157894
+    }
+  ],
+  "long.sc_scan.precision_lo": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 0.6190228174603175
+    }
+  ],
+  "long.sc_scan.recall": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 0.6303724928366762
+    }
+  ],
+  "long.sc_scan.recall.apa": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 0.9327731092436975
+    }
+  ],
+  "long.sc_scan.recall.claim": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 0.0
+    }
+  ],
+  "long.sc_scan.recall.derived": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 0.0
+    }
+  ],
+  "long.sc_scan.recall.full": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 0.9920634920634921
+    }
+  ],
+  "long.sc_scan.recall.integer": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 0.0
+    }
+  ],
+  "long.sc_scan.recall.p_threshold": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 0.0
+    }
+  ],
+  "long.sc_scan.recall.percent": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 0.8846153846153846
+    }
+  ],
+  "long.sc_scan.recall.rounded": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 0.9428571428571428
+    }
+  ],
+  "long.sc_scan.recall_hi": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 0.6519532097260347
+    }
+  ],
+  "long.sc_scan.recall_lo": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 0.6106175254926858
+    }
+  ],
+  "long.sc_scan.tp": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 440
+    }
+  ],
+  "long.sc_scan_int.docs_all_caught": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 2
+    }
+  ],
+  "long.sc_scan_int.docs_clean": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 0
+    }
+  ],
+  "long.sc_scan_int.f1": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 0.6792452830188679
+    }
+  ],
+  "long.sc_scan_int.f1_hi": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 0.7487394511257063
+    }
+  ],
+  "long.sc_scan_int.f1_lo": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 0.6054819300924701
+    }
+  ],
+  "long.sc_scan_int.fn": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 86
+    }
+  ],
+  "long.sc_scan_int.fp": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 492
+    }
+  ],
+  "long.sc_scan_int.fp.collision": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 11
+    }
+  ],
+  "long.sc_scan_int.fp.filler": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 246
+    }
+  ],
+  "long.sc_scan_int.fp.no_mention": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 235
+    }
+  ],
+  "long.sc_scan_int.precision": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 0.5543478260869565
+    }
+  ],
+  "long.sc_scan_int.precision_hi": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 0.6520580476163842
+    }
+  ],
+  "long.sc_scan_int.precision_lo": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 0.4601966205243214
+    }
+  ],
+  "long.sc_scan_int.recall": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 0.8767908309455588
+    }
+  ],
+  "long.sc_scan_int.recall.apa": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 0.9327731092436975
+    }
+  ],
+  "long.sc_scan_int.recall.claim": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 0.0
+    }
+  ],
+  "long.sc_scan_int.recall.derived": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 0.0
+    }
+  ],
+  "long.sc_scan_int.recall.full": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 0.9920634920634921
+    }
+  ],
+  "long.sc_scan_int.recall.integer": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 0.9772727272727273
+    }
+  ],
+  "long.sc_scan_int.recall.p_threshold": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 0.0
+    }
+  ],
+  "long.sc_scan_int.recall.percent": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 0.8846153846153846
+    }
+  ],
+  "long.sc_scan_int.recall.rounded": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 0.9428571428571428
+    }
+  ],
+  "long.sc_scan_int.recall_hi": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 0.8987659319238267
+    }
+  ],
+  "long.sc_scan_int.recall_lo": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 0.8519048006951233
+    }
+  ],
+  "long.sc_scan_int.tp": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 612
+    }
+  ],
+  "long.sc_tagged.docs_all_caught": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 2
+    }
+  ],
+  "long.sc_tagged.docs_clean": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 2
+    }
+  ],
+  "long.sc_tagged.f1": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 0.9428359317000743
+    }
+  ],
+  "long.sc_tagged.f1_hi": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 0.9504377929230923
+    }
+  ],
+  "long.sc_tagged.f1_lo": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 0.9336822607338863
+    }
+  ],
+  "long.sc_tagged.fn": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 63
+    }
+  ],
+  "long.sc_tagged.fp": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 14
+    }
+  ],
+  "long.sc_tagged.fp.p_threshold": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 14
+    }
+  ],
+  "long.sc_tagged.precision": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 0.9784283513097073
+    }
+  ],
+  "long.sc_tagged.precision_hi": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 0.9864408055952624
+    }
+  ],
+  "long.sc_tagged.precision_lo": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 0.9701980945741837
+    }
+  ],
+  "long.sc_tagged.recall": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 0.9097421203438395
+    }
+  ],
+  "long.sc_tagged.recall.apa": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 1.0
+    }
+  ],
+  "long.sc_tagged.recall.claim": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 0.0
+    }
+  ],
+  "long.sc_tagged.recall.derived": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 0.0
+    }
+  ],
+  "long.sc_tagged.recall.full": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 1.0
+    }
+  ],
+  "long.sc_tagged.recall.integer": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 1.0
+    }
+  ],
+  "long.sc_tagged.recall.p_threshold": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 1.0
+    }
+  ],
+  "long.sc_tagged.recall.percent": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 1.0
+    }
+  ],
+  "long.sc_tagged.recall.rounded": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 1.0
+    }
+  ],
+  "long.sc_tagged.recall_hi": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 0.9228531881403994
+    }
+  ],
+  "long.sc_tagged.recall_lo": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 0.8949042195061303
+    }
+  ],
+  "long.sc_tagged.tp": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 635
+    }
+  ],
+  "long.union.docs_all_caught": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 27
+    }
+  ],
+  "long.union.docs_clean": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 0
+    }
+  ],
+  "long.union.f1": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 0.7349973446627723
+    }
+  ],
+  "long.union.f1_hi": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 0.807716152365397
+    }
+  ],
+  "long.union.f1_lo": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 0.6554232544807194
+    }
+  ],
+  "long.union.fn": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 6
+    }
+  ],
+  "long.union.fp": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 493
+    }
+  ],
+  "long.union.fp.collision": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 11
+    }
+  ],
+  "long.union.fp.filler": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 246
+    }
+  ],
+  "long.union.fp.no_mention": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 235
+    }
+  ],
+  "long.union.fp.unchanged": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 1
+    }
+  ],
+  "long.union.precision": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 0.5839662447257384
+    }
+  ],
+  "long.union.precision_hi": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 0.6795272477812285
+    }
+  ],
+  "long.union.precision_lo": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 0.49025268996037374
+    }
+  ],
+  "long.union.recall": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 0.9914040114613181
+    }
+  ],
+  "long.union.recall.apa": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 1.0
+    }
+  ],
+  "long.union.recall.claim": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 0.76
+    }
+  ],
+  "long.union.recall.derived": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 1.0
+    }
+  ],
+  "long.union.recall.full": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 1.0
+    }
+  ],
+  "long.union.recall.integer": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 1.0
+    }
+  ],
+  "long.union.recall.p_threshold": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 1.0
+    }
+  ],
+  "long.union.recall.percent": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 1.0
+    }
+  ],
+  "long.union.recall.rounded": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 1.0
+    }
+  ],
+  "long.union.recall_hi": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 1.0
+    }
+  ],
+  "long.union.recall_lo": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 0.9797375456842209
+    }
+  ],
+  "long.union.tp": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 692
+    }
+  ],
+  "long_minus_short_hybrid.diff": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": -0.002865329512893977
+    }
+  ],
+  "long_minus_short_hybrid.hi": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 0.0
+    }
+  ],
+  "long_minus_short_hybrid.lo": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": -0.009662225338943365
+    }
+  ],
+  "long_minus_short_llm.diff": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 0.002865329512893977
+    }
+  ],
+  "long_minus_short_llm.hi": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 0.00963159404781294
+    }
+  ],
+  "long_minus_short_llm.lo": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 0.0
+    }
+  ],
+  "long_minus_short_sc_scan.diff": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 0.0
+    }
+  ],
+  "long_minus_short_sc_scan.hi": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 0.0
+    }
+  ],
+  "long_minus_short_sc_scan.lo": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 0.0
+    }
+  ],
+  "long_minus_short_sc_tagged.diff": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 0.0
+    }
+  ],
+  "long_minus_short_sc_tagged.hi": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 0.0
+    }
+  ],
+  "long_minus_short_sc_tagged.lo": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 0.0
+    }
+  ],
+  "masking.masked": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 33
+    }
+  ],
+  "masking.missed": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 33
+    }
+  ],
+  "rep2_hybrid.docs_clean": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 51
+    }
+  ],
+  "rep2_hybrid.fn": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 15
+    }
+  ],
+  "rep2_hybrid.fp": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 4
+    }
+  ],
+  "rep2_hybrid.precision": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 0.9971811134601832
+    }
+  ],
+  "rep2_hybrid.recall": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 0.9895104895104895
+    }
+  ],
+  "rep2_hybrid.recall_hi": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 0.998594543297512
+    }
+  ],
+  "rep2_hybrid.recall_lo": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 0.9749033885740249
+    }
+  ],
+  "rep2_llm.docs_clean": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 52
+    }
+  ],
+  "rep2_llm.fn": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 13
+    }
+  ],
+  "rep2_llm.fp": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 2
+    }
+  ],
+  "rep2_llm.precision": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 0.9985905567300916
+    }
+  ],
+  "rep2_llm.recall": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 0.990909090909091
+    }
+  ],
+  "rep2_llm.recall_hi": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 0.9967456824995975
+    }
+  ],
+  "rep2_llm.recall_lo": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 0.9830499478210803
+    }
+  ],
+  "sc_scan.docs_all_caught": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 2
+    }
+  ],
+  "sc_scan.docs_clean": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 0
+    }
+  ],
+  "sc_scan.f1": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 0.7645569620253164
+    }
+  ],
+  "sc_scan.f1_hi": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 0.7736169753033313
+    }
+  ],
+  "sc_scan.f1_lo": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 0.7547631203857434
+    }
+  ],
+  "sc_scan.fn": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 524
+    }
+  ],
+  "sc_scan.fp": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 34
+    }
+  ],
+  "sc_scan.fp.collision": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 25
+    }
+  ],
+  "sc_scan.fp.no_mention": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 5
+    }
+  ],
+  "sc_scan.fp.p_threshold": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 4
+    }
+  ],
+  "sc_scan.precision": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 0.9638297872340426
+    }
+  ],
+  "sc_scan.precision_hi": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 0.9736842105263158
+    }
+  ],
+  "sc_scan.precision_lo": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 0.9535599220432718
+    }
+  ],
+  "sc_scan.recall": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 0.6335664335664336
+    }
+  ],
+  "sc_scan.recall.apa": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 0.9444444444444444
+    }
+  ],
+  "sc_scan.recall.claim": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 0.0
+    }
+  ],
+  "sc_scan.recall.derived": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 0.024390243902439025
+    }
+  ],
+  "sc_scan.recall.full": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 0.9848771266540642
+    }
+  ],
+  "sc_scan.recall.integer": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 0.0
+    }
+  ],
+  "sc_scan.recall.p_threshold": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 0.0
+    }
+  ],
+  "sc_scan.recall.percent": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 0.9090909090909091
+    }
+  ],
+  "sc_scan.recall.rounded": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 0.96
+    }
+  ],
+  "sc_scan.recall_hi": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 0.6468866995073892
+    }
+  ],
+  "sc_scan.recall_lo": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 0.6198848664417028
+    }
+  ],
+  "sc_scan.tp": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 906
+    }
+  ],
+  "sc_scan_int.docs_all_caught": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 2
+    }
+  ],
+  "sc_scan_int.docs_clean": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 0
+    }
+  ],
+  "sc_scan_int.f1": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 0.9249908525429931
+    }
+  ],
+  "sc_scan_int.f1_hi": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 0.9332862993186511
+    }
+  ],
+  "sc_scan_int.f1_lo": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 0.9152658678440656
+    }
+  ],
+  "sc_scan_int.fn": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 166
+    }
+  ],
+  "sc_scan_int.fp": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 39
+    }
+  ],
+  "sc_scan_int.fp.collision": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 25
+    }
+  ],
+  "sc_scan_int.fp.no_mention": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 10
+    }
+  ],
+  "sc_scan_int.fp.p_threshold": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 4
+    }
+  ],
+  "sc_scan_int.precision": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 0.9700690713737529
+    }
+  ],
+  "sc_scan_int.precision_hi": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 0.9780297795459915
+    }
+  ],
+  "sc_scan_int.precision_lo": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 0.9613517623904098
+    }
+  ],
+  "sc_scan_int.recall": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 0.8839160839160839
+    }
+  ],
+  "sc_scan_int.recall.apa": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 0.9444444444444444
+    }
+  ],
+  "sc_scan_int.recall.claim": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 0.0
+    }
+  ],
+  "sc_scan_int.recall.derived": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 0.024390243902439025
+    }
+  ],
+  "sc_scan_int.recall.full": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 0.9848771266540642
+    }
+  ],
+  "sc_scan_int.recall.integer": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 0.9728260869565217
+    }
+  ],
+  "sc_scan_int.recall.p_threshold": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 0.0
+    }
+  ],
+  "sc_scan_int.recall.percent": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 0.9090909090909091
+    }
+  ],
+  "sc_scan_int.recall.rounded": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 0.96
+    }
+  ],
+  "sc_scan_int.recall_hi": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 0.8976863321462286
+    }
+  ],
+  "sc_scan_int.recall_lo": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 0.8671608311769246
+    }
+  ],
+  "sc_scan_int.tp": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 1264
+    }
+  ],
+  "sc_tagged.docs_all_caught": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 3
+    }
+  ],
+  "sc_tagged.docs_clean": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 3
+    }
+  ],
+  "sc_tagged.f1": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 0.9418982316853122
+    }
+  ],
+  "sc_tagged.f1_hi": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 0.9479468811528634
+    }
+  ],
+  "sc_tagged.f1_lo": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 0.9352282712846598
+    }
+  ],
+  "sc_tagged.fn": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 125
+    }
+  ],
+  "sc_tagged.fp": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 36
+    }
+  ],
+  "sc_tagged.fp.p_threshold": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 36
+    }
+  ],
+  "sc_tagged.precision": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 0.9731543624161074
+    }
+  ],
+  "sc_tagged.precision_hi": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 0.9792181757280285
+    }
+  ],
+  "sc_tagged.precision_lo": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 0.9670566903295624
+    }
+  ],
+  "sc_tagged.recall": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 0.9125874125874126
+    }
+  ],
+  "sc_tagged.recall.apa": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 0.9957264957264957
+    }
+  ],
+  "sc_tagged.recall.claim": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 0.0
+    }
+  ],
+  "sc_tagged.recall.derived": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 0.0
+    }
+  ],
+  "sc_tagged.recall.full": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 1.0
+    }
+  ],
+  "sc_tagged.recall.integer": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 1.0
+    }
+  ],
+  "sc_tagged.recall.p_threshold": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 1.0
+    }
+  ],
+  "sc_tagged.recall.percent": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 1.0
+    }
+  ],
+  "sc_tagged.recall.rounded": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 1.0
+    }
+  ],
+  "sc_tagged.recall_hi": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 0.9215827216086492
+    }
+  ],
+  "sc_tagged.recall_lo": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 0.9025787965616046
+    }
+  ],
+  "sc_tagged.tp": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 1305
+    }
+  ],
+  "scenario.add": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 15
+    }
+  ],
+  "scenario.bugfix": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 14
+    }
+  ],
+  "scenario.exclude": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 31
+    }
+  ],
+  "threshold.flagged": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 36
+    }
+  ],
+  "threshold.unchanged_threshold_mentions": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:42+00:00",
+      "value": 39
+    }
+  ],
+  "union.docs_all_caught": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 52
+    }
+  ],
+  "union.docs_clean": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 27
+    }
+  ],
+  "union.f1": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 0.9812760055478502
+    }
+  ],
+  "union.f1_hi": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 0.9867185291874291
+    }
+  ],
+  "union.f1_lo": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 0.9752414591768426
+    }
+  ],
+  "union.fn": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 15
+    }
+  ],
+  "union.fp": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 39
+    }
+  ],
+  "union.fp.collision": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 25
+    }
+  ],
+  "union.fp.no_mention": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 10
+    }
+  ],
+  "union.fp.p_threshold": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 4
+    }
+  ],
+  "union.precision": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 0.9731774415405777
+    }
+  ],
+  "union.precision_hi": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 0.9803234279298401
+    }
+  ],
+  "union.precision_lo": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 0.9652425294388706
+    }
+  ],
+  "union.recall": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 0.9895104895104895
+    }
+  ],
+  "union.recall.apa": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 0.9871794871794872
+    }
+  ],
+  "union.recall.claim": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 0.7142857142857143
+    }
+  ],
+  "union.recall.derived": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 1.0
+    }
+  ],
+  "union.recall.full": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 1.0
+    }
+  ],
+  "union.recall.integer": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 1.0
+    }
+  ],
+  "union.recall.p_threshold": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 1.0
+    }
+  ],
+  "union.recall.percent": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 1.0
+    }
+  ],
+  "union.recall.rounded": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 1.0
+    }
+  ],
+  "union.recall_hi": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 0.9959518928281078
+    }
+  ],
+  "union.recall_lo": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 0.9811452396403514
+    }
+  ],
+  "union.tp": [
+    {
+      "commit": null,
+      "source": "stalebench/run.py",
+      "time": "2026-12-18T08:20:41+00:00",
+      "value": 1415
+    }
+  ]
+}

@@ -1,0 +1,637 @@
+{
+ "id": "doc025",
+ "long": false,
+ "seed": 25,
+ "domain": "nurses",
+ "scenario": "add",
+ "detail": {
+  "scenario": "add",
+  "added": 18
+ },
+ "old": {
+  "n": 77,
+  "n_a": 35,
+  "n_b": 42,
+  "df": 75,
+  "mean_a": 14.324224844250192,
+  "mean_b": 14.085260907905896,
+  "sd_a": 3.6061224291769847,
+  "sd_b": 2.7921959756459946,
+  "t": 0.3276109853590581,
+  "p_t": 0.74411855807382,
+  "d": 0.07497995081249459,
+  "ci_low": -1.214102638326855,
+  "ci_high": 1.6920305110154477,
+  "r": 0.20957843932202622,
+  "p_r": 0.06734919821244263,
+  "share": 0.6103896103896104
+ },
+ "new": {
+  "n": 95,
+  "n_a": 45,
+  "n_b": 50,
+  "df": 93,
+  "mean_a": 14.525012028536791,
+  "mean_b": 13.812512637470542,
+  "sd_a": 3.698672946319205,
+  "sd_b": 2.944296169228689,
+  "t": 1.0435974046742187,
+  "p_t": 0.2993768478020868,
+  "d": 0.21443888182786117,
+  "ci_low": -0.64327494984574,
+  "ci_high": 2.0682737319782376,
+  "r": 0.311869703319327,
+  "p_r": 0.002093704505058389,
+  "share": 0.631578947368421
+ },
+ "key_descriptions": {
+  "n": "final sample size (participants)",
+  "n_a": "participants in group A",
+  "n_b": "participants in group B",
+  "df": "degrees of freedom (n - 2), used for both the t-test and the correlation",
+  "mean_a": "mean outcome, group A",
+  "mean_b": "mean outcome, group B",
+  "sd_a": "SD of outcome, group A",
+  "sd_b": "SD of outcome, group B",
+  "t": "t statistic, group A vs. group B",
+  "p_t": "p-value of the t-test",
+  "d": "Cohen's d (pooled SD)",
+  "ci_low": "95% CI of mean difference (A - B), lower bound",
+  "ci_high": "95% CI of mean difference (A - B), upper bound",
+  "r": "Pearson r between predictor and outcome",
+  "p_r": "p-value of the correlation",
+  "share": "proportion of participants above the predictor cut-off (0-1)"
+ },
+ "manuscript": "\\documentclass{article}\n\\begin{document}\n\\begin{abstract}\nWe surveyed 77 nurses. Day-shift nurses and night-shift nurses differed in sleep-quality score (M = 14.3 vs. 14.1), and years of experience was weakly associated with sleep-quality score (r = .21). About 61\\% of participants reported more than five years of experience.\n\\end{abstract}\n\\section{Method}\nData were collected in 2022. The final sample comprised 77 participants (35 day-shift nurses and 42 night-shift nurses). The sleep-quality score was measured with a 12-item questionnaire on a 1--7 scale.\nSignificance was assessed at $\\alpha$ = .05 (two-sided).\n\\section{Results}\nDay-shift nurses (M = 14.32, SD = 3.61) were compared with night-shift nurses (M = 14.09, SD = 2.79), t(75) = 0.33, p = .744, d = 0.07, 95\\% CI [-1.21, 1.69].\nThe difference of 0.24 points was not statistically significant.\nYears of experience correlated with sleep-quality score, r(75) = .210, p = .067.\nIn total, 61.0\\% of participants reported more than five years of experience.\n\\begin{table}[h]\\centering\n\\begin{tabular}{lrrr}\nGroup & n & M & SD \\\\\nDay-shift nurses & 35 & 14.32 & 3.61 \\\\\nNight-shift nurses & 42 & 14.09 & 2.79 \\\\\n\\end{tabular}\n\\end{table}\n\\section{Discussion}\nDay-shift nurses and night-shift nurses differed by 0.2 points, and years of experience was weakly related to sleep-quality score (r = .21).\n\\end{document}\n",
+ "manuscript_tagged": "\\documentclass{article}\n\\begin{document}\n\\begin{abstract}\nWe surveyed \\sv{n}{77} nurses. Day-shift nurses and night-shift nurses differed in sleep-quality score (M = \\sv{mean_a}{14.3} vs. \\sv{mean_b}{14.1}), and years of experience was weakly associated with sleep-quality score (r = \\sv{r}{.21}). About \\sv{share}{61}\\% of participants reported more than five years of experience.\n\\end{abstract}\n\\section{Method}\nData were collected in 2022. The final sample comprised \\sv{n}{77} participants (\\sv{n_a}{35} day-shift nurses and \\sv{n_b}{42} night-shift nurses). The sleep-quality score was measured with a 12-item questionnaire on a 1--7 scale.\nSignificance was assessed at $\\alpha$ = .05 (two-sided).\n\\section{Results}\nDay-shift nurses (M = \\sv{mean_a}{14.32}, SD = \\sv{sd_a}{3.61}) were compared with night-shift nurses (M = \\sv{mean_b}{14.09}, SD = \\sv{sd_b}{2.79}), t(\\sv{df}{75}) = \\sv{t}{0.33}, p = \\sv{p_t}{.744}, d = \\sv{d}{0.07}, 95\\% CI [\\sv{ci_low}{-1.21}, \\sv{ci_high}{1.69}].\nThe difference of 0.24 points was not statistically significant.\nYears of experience correlated with sleep-quality score, r(\\sv{df}{75}) = \\sv{r}{.210}, p = \\sv{p_r}{.067}.\nIn total, \\sv{share}{61.0}\\% of participants reported more than five years of experience.\n\\begin{table}[h]\\centering\n\\begin{tabular}{lrrr}\nGroup & n & M & SD \\\\\nDay-shift nurses & \\sv{n_a}{35} & \\sv{mean_a}{14.32} & \\sv{sd_a}{3.61} \\\\\nNight-shift nurses & \\sv{n_b}{42} & \\sv{mean_b}{14.09} & \\sv{sd_b}{2.79} \\\\\n\\end{tabular}\n\\end{table}\n\\section{Discussion}\nDay-shift nurses and night-shift nurses differed by 0.2 points, and years of experience was weakly related to sleep-quality score (r = \\sv{r}{.21}).\n\\end{document}\n",
+ "registry": {
+  "n": [
+   {
+    "value": 77,
+    "commit": "old",
+    "source": "analysis.py"
+   },
+   {
+    "value": 95,
+    "commit": "new",
+    "source": "analysis.py"
+   }
+  ],
+  "n_a": [
+   {
+    "value": 35,
+    "commit": "old",
+    "source": "analysis.py"
+   },
+   {
+    "value": 45,
+    "commit": "new",
+    "source": "analysis.py"
+   }
+  ],
+  "n_b": [
+   {
+    "value": 42,
+    "commit": "old",
+    "source": "analysis.py"
+   },
+   {
+    "value": 50,
+    "commit": "new",
+    "source": "analysis.py"
+   }
+  ],
+  "df": [
+   {
+    "value": 75,
+    "commit": "old",
+    "source": "analysis.py"
+   },
+   {
+    "value": 93,
+    "commit": "new",
+    "source": "analysis.py"
+   }
+  ],
+  "mean_a": [
+   {
+    "value": 14.324224844250192,
+    "commit": "old",
+    "source": "analysis.py"
+   },
+   {
+    "value": 14.525012028536791,
+    "commit": "new",
+    "source": "analysis.py"
+   }
+  ],
+  "mean_b": [
+   {
+    "value": 14.085260907905896,
+    "commit": "old",
+    "source": "analysis.py"
+   },
+   {
+    "value": 13.812512637470542,
+    "commit": "new",
+    "source": "analysis.py"
+   }
+  ],
+  "sd_a": [
+   {
+    "value": 3.6061224291769847,
+    "commit": "old",
+    "source": "analysis.py"
+   },
+   {
+    "value": 3.698672946319205,
+    "commit": "new",
+    "source": "analysis.py"
+   }
+  ],
+  "sd_b": [
+   {
+    "value": 2.7921959756459946,
+    "commit": "old",
+    "source": "analysis.py"
+   },
+   {
+    "value": 2.944296169228689,
+    "commit": "new",
+    "source": "analysis.py"
+   }
+  ],
+  "t": [
+   {
+    "value": 0.3276109853590581,
+    "commit": "old",
+    "source": "analysis.py"
+   },
+   {
+    "value": 1.0435974046742187,
+    "commit": "new",
+    "source": "analysis.py"
+   }
+  ],
+  "p_t": [
+   {
+    "value": 0.74411855807382,
+    "commit": "old",
+    "source": "analysis.py"
+   },
+   {
+    "value": 0.2993768478020868,
+    "commit": "new",
+    "source": "analysis.py"
+   }
+  ],
+  "d": [
+   {
+    "value": 0.07497995081249459,
+    "commit": "old",
+    "source": "analysis.py"
+   },
+   {
+    "value": 0.21443888182786117,
+    "commit": "new",
+    "source": "analysis.py"
+   }
+  ],
+  "ci_low": [
+   {
+    "value": -1.214102638326855,
+    "commit": "old",
+    "source": "analysis.py"
+   },
+   {
+    "value": -0.64327494984574,
+    "commit": "new",
+    "source": "analysis.py"
+   }
+  ],
+  "ci_high": [
+   {
+    "value": 1.6920305110154477,
+    "commit": "old",
+    "source": "analysis.py"
+   },
+   {
+    "value": 2.0682737319782376,
+    "commit": "new",
+    "source": "analysis.py"
+   }
+  ],
+  "r": [
+   {
+    "value": 0.20957843932202622,
+    "commit": "old",
+    "source": "analysis.py"
+   },
+   {
+    "value": 0.311869703319327,
+    "commit": "new",
+    "source": "analysis.py"
+   }
+  ],
+  "p_r": [
+   {
+    "value": 0.06734919821244263,
+    "commit": "old",
+    "source": "analysis.py"
+   },
+   {
+    "value": 0.002093704505058389,
+    "commit": "new",
+    "source": "analysis.py"
+   }
+  ],
+  "share": [
+   {
+    "value": 0.6103896103896104,
+    "commit": "old",
+    "source": "analysis.py"
+   },
+   {
+    "value": 0.631578947368421,
+    "commit": "new",
+    "source": "analysis.py"
+   }
+  ]
+ },
+ "mentions": [
+  {
+   "line": 4,
+   "literal": "77",
+   "new_literal": "95",
+   "key": "n",
+   "category": "integer",
+   "stale": true,
+   "tracked": true,
+   "old_value": 77,
+   "new_value": 95
+  },
+  {
+   "line": 4,
+   "literal": "14.3",
+   "new_literal": "14.5",
+   "key": "mean_a",
+   "category": "rounded",
+   "stale": true,
+   "tracked": true,
+   "old_value": 14.324224844250192,
+   "new_value": 14.525012028536791
+  },
+  {
+   "line": 4,
+   "literal": "14.1",
+   "new_literal": "13.8",
+   "key": "mean_b",
+   "category": "rounded",
+   "stale": true,
+   "tracked": true,
+   "old_value": 14.085260907905896,
+   "new_value": 13.812512637470542
+  },
+  {
+   "line": 4,
+   "literal": "weakly",
+   "new_literal": "moderately",
+   "key": "r",
+   "category": "claim",
+   "stale": true,
+   "tracked": false,
+   "old_value": 0.20957843932202622,
+   "new_value": 0.311869703319327
+  },
+  {
+   "line": 4,
+   "literal": ".21",
+   "new_literal": ".31",
+   "key": "r",
+   "category": "apa",
+   "stale": true,
+   "tracked": true,
+   "old_value": 0.20957843932202622,
+   "new_value": 0.311869703319327
+  },
+  {
+   "line": 4,
+   "literal": "61",
+   "new_literal": "63",
+   "key": "share",
+   "category": "percent",
+   "stale": true,
+   "tracked": true,
+   "old_value": 0.6103896103896104,
+   "new_value": 0.631578947368421
+  },
+  {
+   "line": 7,
+   "literal": "77",
+   "new_literal": "95",
+   "key": "n",
+   "category": "integer",
+   "stale": true,
+   "tracked": true,
+   "old_value": 77,
+   "new_value": 95
+  },
+  {
+   "line": 7,
+   "literal": "35",
+   "new_literal": "45",
+   "key": "n_a",
+   "category": "integer",
+   "stale": true,
+   "tracked": true,
+   "old_value": 35,
+   "new_value": 45
+  },
+  {
+   "line": 7,
+   "literal": "42",
+   "new_literal": "50",
+   "key": "n_b",
+   "category": "integer",
+   "stale": true,
+   "tracked": true,
+   "old_value": 42,
+   "new_value": 50
+  },
+  {
+   "line": 10,
+   "literal": "14.32",
+   "new_literal": "14.53",
+   "key": "mean_a",
+   "category": "full",
+   "stale": true,
+   "tracked": true,
+   "old_value": 14.324224844250192,
+   "new_value": 14.525012028536791
+  },
+  {
+   "line": 10,
+   "literal": "3.61",
+   "new_literal": "3.70",
+   "key": "sd_a",
+   "category": "full",
+   "stale": true,
+   "tracked": true,
+   "old_value": 3.6061224291769847,
+   "new_value": 3.698672946319205
+  },
+  {
+   "line": 10,
+   "literal": "14.09",
+   "new_literal": "13.81",
+   "key": "mean_b",
+   "category": "full",
+   "stale": true,
+   "tracked": true,
+   "old_value": 14.085260907905896,
+   "new_value": 13.812512637470542
+  },
+  {
+   "line": 10,
+   "literal": "2.79",
+   "new_literal": "2.94",
+   "key": "sd_b",
+   "category": "full",
+   "stale": true,
+   "tracked": true,
+   "old_value": 2.7921959756459946,
+   "new_value": 2.944296169228689
+  },
+  {
+   "line": 10,
+   "literal": "75",
+   "new_literal": "93",
+   "key": "df",
+   "category": "integer",
+   "stale": true,
+   "tracked": true,
+   "old_value": 75,
+   "new_value": 93
+  },
+  {
+   "line": 10,
+   "literal": "0.33",
+   "new_literal": "1.04",
+   "key": "t",
+   "category": "full",
+   "stale": true,
+   "tracked": true,
+   "old_value": 0.3276109853590581,
+   "new_value": 1.0435974046742187
+  },
+  {
+   "line": 10,
+   "literal": ".744",
+   "new_literal": ".299",
+   "key": "p_t",
+   "category": "apa",
+   "stale": true,
+   "tracked": true,
+   "old_value": 0.74411855807382,
+   "new_value": 0.2993768478020868
+  },
+  {
+   "line": 10,
+   "literal": "0.07",
+   "new_literal": "0.21",
+   "key": "d",
+   "category": "full",
+   "stale": true,
+   "tracked": true,
+   "old_value": 0.07497995081249459,
+   "new_value": 0.21443888182786117
+  },
+  {
+   "line": 10,
+   "literal": "-1.21",
+   "new_literal": "-0.64",
+   "key": "ci_low",
+   "category": "full",
+   "stale": true,
+   "tracked": true,
+   "old_value": -1.214102638326855,
+   "new_value": -0.64327494984574
+  },
+  {
+   "line": 10,
+   "literal": "1.69",
+   "new_literal": "2.07",
+   "key": "ci_high",
+   "category": "full",
+   "stale": true,
+   "tracked": true,
+   "old_value": 1.6920305110154477,
+   "new_value": 2.0682737319782376
+  },
+  {
+   "line": 11,
+   "literal": "0.24",
+   "new_literal": "0.71",
+   "key": "diff",
+   "category": "derived",
+   "stale": true,
+   "tracked": false,
+   "old_value": 0.23896393634429636,
+   "new_value": 0.7124993910662489
+  },
+  {
+   "line": 11,
+   "literal": "significant",
+   "new_literal": "not statistically significant",
+   "key": "p_t",
+   "category": "claim",
+   "stale": false,
+   "tracked": false,
+   "old_value": 0.74411855807382,
+   "new_value": 0.2993768478020868
+  },
+  {
+   "line": 12,
+   "literal": "75",
+   "new_literal": "93",
+   "key": "df",
+   "category": "integer",
+   "stale": true,
+   "tracked": true,
+   "old_value": 75,
+   "new_value": 93
+  },
+  {
+   "line": 12,
+   "literal": ".210",
+   "new_literal": ".312",
+   "key": "r",
+   "category": "apa",
+   "stale": true,
+   "tracked": true,
+   "old_value": 0.20957843932202622,
+   "new_value": 0.311869703319327
+  },
+  {
+   "line": 12,
+   "literal": ".067",
+   "new_literal": ".002",
+   "key": "p_r",
+   "category": "apa",
+   "stale": true,
+   "tracked": true,
+   "old_value": 0.06734919821244263,
+   "new_value": 0.002093704505058389
+  },
+  {
+   "line": 13,
+   "literal": "61.0",
+   "new_literal": "63.2",
+   "key": "share",
+   "category": "percent",
+   "stale": true,
+   "tracked": true,
+   "old_value": 0.6103896103896104,
+   "new_value": 0.631578947368421
+  },
+  {
+   "line": 17,
+   "literal": "35",
+   "new_literal": "45",
+   "key": "n_a",
+   "category": "integer",
+   "stale": true,
+   "tracked": true,
+   "old_value": 35,
+   "new_value": 45
+  },
+  {
+   "line": 17,
+   "literal": "14.32",
+   "new_literal": "14.53",
+   "key": "mean_a",
+   "category": "full",
+   "stale": true,
+   "tracked": true,
+   "old_value": 14.324224844250192,
+   "new_value": 14.525012028536791
+  },
+  {
+   "line": 17,
+   "literal": "3.61",
+   "new_literal": "3.70",
+   "key": "sd_a",
+   "category": "full",
+   "stale": true,
+   "tracked": true,
+   "old_value": 3.6061224291769847,
+   "new_value": 3.698672946319205
+  },
+  {
+   "line": 18,
+   "literal": "42",
+   "new_literal": "50",
+   "key": "n_b",
+   "category": "integer",
+   "stale": true,
+   "tracked": true,
+   "old_value": 42,
+   "new_value": 50
+  },
+  {
+   "line": 18,
+   "literal": "14.09",
+   "new_literal": "13.81",
+   "key": "mean_b",
+   "category": "full",
+   "stale": true,
+   "tracked": true,
+   "old_value": 14.085260907905896,
+   "new_value": 13.812512637470542
+  },
+  {
+   "line": 18,
+   "literal": "2.79",
+   "new_literal": "2.94",
+   "key": "sd_b",
+   "category": "full",
+   "stale": true,
+   "tracked": true,
+   "old_value": 2.7921959756459946,
+   "new_value": 2.944296169228689
+  },
+  {
+   "line": 22,
+   "literal": "0.2",
+   "new_literal": "0.7",
+   "key": "diff",
+   "category": "derived",
+   "stale": true,
+   "tracked": false,
+   "old_value": 0.23896393634429636,
+   "new_value": 0.7124993910662489
+  },
+  {
+   "line": 22,
+   "literal": "weakly",
+   "new_literal": "moderately",
+   "key": "r",
+   "category": "claim",
+   "stale": true,
+   "tracked": false,
+   "old_value": 0.20957843932202622,
+   "new_value": 0.311869703319327
+  },
+  {
+   "line": 22,
+   "literal": ".21",
+   "new_literal": ".31",
+   "key": "r",
+   "category": "apa",
+   "stale": true,
+   "tracked": true,
+   "old_value": 0.20957843932202622,
+   "new_value": 0.311869703319327
+  }
+ ]
+}

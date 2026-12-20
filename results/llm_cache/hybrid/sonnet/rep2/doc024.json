@@ -1,0 +1,48 @@
+{
+ "id": "doc024",
+ "method": "hybrid",
+ "model": "sonnet",
+ "rep": 2,
+ "prompt_sha": "a907caec1cfd6fa3",
+ "prompt": "A researcher re-ran their analysis. The manuscript below was written from the OLD\nresults and has not been updated yet.\n\n## Results (old -> new)\n| key | meaning | old | new |\n|---|---|---|---|\n| n | final sample size (participants) | 106 | 106 |\n| n_a | participants in group A | 57 | 57 |\n| n_b | participants in group B | 49 | 49 |\n| df | degrees of freedom (n - 2), used for both the t-test and the correlation | 104 | 104 |\n| mean_a | mean outcome, group A | 3.810515 | 3.810515 |\n| mean_b | mean outcome, group B | 3.306708 | 3.306708 |\n| sd_a | SD of outcome, group A | 0.815549 | 0.815549 |\n| sd_b | SD of outcome, group B | 0.790435 | 0.790435 |\n| t | t statistic, group A vs. group B | 3.216330 | 3.216330 |\n| p_t | p-value of the t-test | 0.001731 | 0.001731 |\n| d | Cohen's d (pooled SD) | 0.626582 | 0.626582 |\n| ci_low | 95% CI of mean difference (A - B), lower bound | 0.193183 | 0.193183 |\n| ci_high | 95% CI of mean difference (A - B), upper bound | 0.814430 | 0.814430 |\n| r | Pearson r between predictor and outcome | 0.020442 | 0.422613 |\n| p_r | p-value of the correlation | 0.835239 | 6.39834e-06 |\n| share | proportion of participants above the predictor cut-off (0-1) | 0.301887 | 0.264151 |\n\n## Manuscript (LaTeX, with line numbers)\nL1: \\documentclass{article}\nL2: \\begin{document}\nL3: \\begin{abstract}\nL4: We surveyed 106 adults. App users and non-users differed in well-being score (M = 3.8 vs. 3.3), and daily step count (thousands) was weakly associated with well-being score (r = .02). About 30\\% of participants reported walking more than 8,000 steps per day.\nL5: \\end{abstract}\nL6: \\section{Method}\nL7: Data were collected in 2020. The final sample comprised 106 participants (57 app users and 49 non-users). The well-being score was measured with a 12-item questionnaire on a 1--7 scale.\nL8: Significance was assessed at $\\alpha$ = .05 (two-sided).\nL9: \\section{Results}\nL10: App users (M = 3.81, SD = 0.82) were compared with non-users (M = 3.31, SD = 0.79), t(104) = 3.22, p = .002, d = 0.63, 95\\% CI [0.19, 0.81].\nL11: The difference of 0.50 points was statistically significant.\nL12: Daily step count (thousands) correlated with well-being score, r(104) = .020, p = .835.\nL13: In total, 30.2\\% of participants reported walking more than 8,000 steps per day.\nL14: \\begin{table}[h]\\centering\nL15: \\begin{tabular}{lrrr}\nL16: Group & n & M & SD \\\\\nL17: App users & 57 & 3.81 & 0.82 \\\\\nL18: Non-users & 49 & 3.31 & 0.79 \\\\\nL19: \\end{tabular}\nL20: \\end{table}\nL21: \\section{Discussion}\nL22: App users and non-users differed by 0.5 points, and daily step count (thousands) was weakly related to well-being score (r = .02).\nL23: This is in line with the r = .02 reported in a prior meta-analysis \\cite{prior}.\nL24: \\end{document}\n\n## Output of a deterministic checker (stalecheck --scan)\nstalecheck matches decimal and percent numbers in the text against the old and new values\nof each result, at the precision printed. It does not look at integers, at numbers computed\nfrom results, or at wording, and it may flag a number that only coincidentally equals an\nold value. Its candidates (line: text -> suggested new text):\n- L4: .02 -> .42 (r)\n- L4: 30\\% -> 26\\% (share)\n- L12: .020 -> .423 (r)\n- L12: .835 -> .000 (p_r)\n- L13: 30.2\\% -> 26.4\\% (share)\n- L22: .02 -> .42 (r)\n- L23: .02 -> .42 (r)\nVerify these candidates and find anything it missed.\n\n## Task\nList every place in the manuscript whose text must change because of the re-analysis:\n- numbers that report a result, in any form (rounded, percentages, APA style such as .41,\n  numbers inside parentheses or tables, values computed from the results);\n- words whose truth depends on the numbers (e.g. \"significant\", \"strongly\").\nDo NOT list text that would still be printed the same way with the new results at the\nprecision used in the text. Do not list numbers that are not results of this analysis.\n\nReturn a JSON array only, one object per place, in this form:\n[{\"line\": 12, \"text\": \"<the old number or word exactly as written>\", \"new\": \"<replacement>\"}]\nReturn [] if nothing needs to change.",
+ "result": "[\n{\"line\":4,\"text\":\"weakly\",\"new\":\"moderately\"},\n{\"line\":4,\"text\":\".02\",\"new\":\".42\"},\n{\"line\":4,\"text\":\"30\\\\%\",\"new\":\"26\\\\%\"},\n{\"line\":12,\"text\":\".020\",\"new\":\".423\"},\n{\"line\":12,\"text\":\".835\",\"new\":\"< .001\"},\n{\"line\":13,\"text\":\"30.2\\\\%\",\"new\":\"26.4\\\\%\"},\n{\"line\":22,\"text\":\"weakly\",\"new\":\"moderately\"},\n{\"line\":22,\"text\":\".02\",\"new\":\".42\"},\n{\"line\":23,\"text\":\"in line with\",\"new\":\"in contrast to\"}\n]",
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 3919,
+  "output_tokens": 497,
+  "output_tokens_details": {
+   "thinking_tokens": 289
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 497,
+    "cache_read_input_tokens": 3919,
+    "cache_creation_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "cost_usd": 0.0053659,
+ "seconds": 6.0,
+ "model_usage": [
+  "claude-sonnet-5-5"
+ ]
+}

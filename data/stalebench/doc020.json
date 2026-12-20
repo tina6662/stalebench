@@ -1,0 +1,572 @@
+{
+ "id": "doc020",
+ "long": false,
+ "seed": 20,
+ "domain": "high-school students",
+ "scenario": "bugfix",
+ "detail": {
+  "scenario": "bugfix",
+  "fixed_values": 3
+ },
+ "old": {
+  "n": 97,
+  "n_a": 44,
+  "n_b": 53,
+  "df": 95,
+  "mean_a": 43.27551634136157,
+  "mean_b": 40.91992424374547,
+  "sd_a": 7.85908387445186,
+  "sd_b": 6.978122606145723,
+  "t": 1.562932570462216,
+  "p_t": 0.12139366163524887,
+  "d": 0.31875854498466555,
+  "ci_low": -0.636502164172168,
+  "ci_high": 5.347686359404374,
+  "r": 0.22196110441039935,
+  "p_r": 0.02888462317551518,
+  "share": 0.4329896907216495
+ },
+ "new": {
+  "n": 97,
+  "n_a": 44,
+  "n_b": 53,
+  "df": 95,
+  "mean_a": 43.27551634136157,
+  "mean_b": 40.91992424374547,
+  "sd_a": 7.85908387445186,
+  "sd_b": 6.978122606145723,
+  "t": 1.562932570462216,
+  "p_t": 0.12139366163524887,
+  "d": 0.31875854498466555,
+  "ci_low": -0.636502164172168,
+  "ci_high": 5.347686359404374,
+  "r": 0.417583600093531,
+  "p_r": 2.0856001279542578e-05,
+  "share": 0.422680412371134
+ },
+ "key_descriptions": {
+  "n": "final sample size (participants)",
+  "n_a": "participants in group A",
+  "n_b": "participants in group B",
+  "df": "degrees of freedom (n - 2), used for both the t-test and the correlation",
+  "mean_a": "mean outcome, group A",
+  "mean_b": "mean outcome, group B",
+  "sd_a": "SD of outcome, group A",
+  "sd_b": "SD of outcome, group B",
+  "t": "t statistic, group A vs. group B",
+  "p_t": "p-value of the t-test",
+  "d": "Cohen's d (pooled SD)",
+  "ci_low": "95% CI of mean difference (A - B), lower bound",
+  "ci_high": "95% CI of mean difference (A - B), upper bound",
+  "r": "Pearson r between predictor and outcome",
+  "p_r": "p-value of the correlation",
+  "share": "proportion of participants above the predictor cut-off (0-1)"
+ },
+ "manuscript": "\\documentclass{article}\n\\begin{document}\n\\begin{abstract}\nWe surveyed 97 high-school students. Bilingual students and monolingual students differed in vocabulary score (M = 43.3 vs. 40.9), and daily reading minutes was weakly associated with vocabulary score (r = .22). About 43\\% of participants reported reading at least 30 minutes per day.\n\\end{abstract}\n\\section{Method}\nData were collected in 2023. The final sample comprised 97 participants (44 bilingual students and 53 monolingual students). The vocabulary score was measured with a 12-item questionnaire on a 1--7 scale.\nSignificance was assessed at $\\alpha$ = .05 (two-sided).\n\\section{Results}\nBilingual students (M = 43.28, SD = 7.86) were compared with monolingual students (M = 40.92, SD = 6.98), t(95) = 1.56, p = .121, d = 0.32, 95\\% CI [-0.64, 5.35].\nThe difference of 2.36 points was not statistically significant.\nDaily reading minutes correlated with vocabulary score, r(95) = .222, p = .029.\nIn total, 43.3\\% of participants reported reading at least 30 minutes per day.\n\\begin{table}[h]\\centering\n\\begin{tabular}{lrrr}\nGroup & n & M & SD \\\\\nBilingual students & 44 & 43.28 & 7.86 \\\\\nMonolingual students & 53 & 40.92 & 6.98 \\\\\n\\end{tabular}\n\\end{table}\n\\section{Discussion}\nBilingual students and monolingual students differed by 2.4 points, and daily reading minutes was weakly related to vocabulary score (r = .22).\n\\end{document}\n",
+ "manuscript_tagged": "\\documentclass{article}\n\\begin{document}\n\\begin{abstract}\nWe surveyed \\sv{n}{97} high-school students. Bilingual students and monolingual students differed in vocabulary score (M = \\sv{mean_a}{43.3} vs. \\sv{mean_b}{40.9}), and daily reading minutes was weakly associated with vocabulary score (r = \\sv{r}{.22}). About \\sv{share}{43}\\% of participants reported reading at least 30 minutes per day.\n\\end{abstract}\n\\section{Method}\nData were collected in 2023. The final sample comprised \\sv{n}{97} participants (\\sv{n_a}{44} bilingual students and \\sv{n_b}{53} monolingual students). The vocabulary score was measured with a 12-item questionnaire on a 1--7 scale.\nSignificance was assessed at $\\alpha$ = .05 (two-sided).\n\\section{Results}\nBilingual students (M = \\sv{mean_a}{43.28}, SD = \\sv{sd_a}{7.86}) were compared with monolingual students (M = \\sv{mean_b}{40.92}, SD = \\sv{sd_b}{6.98}), t(\\sv{df}{95}) = \\sv{t}{1.56}, p = \\sv{p_t}{.121}, d = \\sv{d}{0.32}, 95\\% CI [\\sv{ci_low}{-0.64}, \\sv{ci_high}{5.35}].\nThe difference of 2.36 points was not statistically significant.\nDaily reading minutes correlated with vocabulary score, r(\\sv{df}{95}) = \\sv{r}{.222}, p = \\sv{p_r}{.029}.\nIn total, \\sv{share}{43.3}\\% of participants reported reading at least 30 minutes per day.\n\\begin{table}[h]\\centering\n\\begin{tabular}{lrrr}\nGroup & n & M & SD \\\\\nBilingual students & \\sv{n_a}{44} & \\sv{mean_a}{43.28} & \\sv{sd_a}{7.86} \\\\\nMonolingual students & \\sv{n_b}{53} & \\sv{mean_b}{40.92} & \\sv{sd_b}{6.98} \\\\\n\\end{tabular}\n\\end{table}\n\\section{Discussion}\nBilingual students and monolingual students differed by 2.4 points, and daily reading minutes was weakly related to vocabulary score (r = \\sv{r}{.22}).\n\\end{document}\n",
+ "registry": {
+  "n": [
+   {
+    "value": 97,
+    "commit": "old",
+    "source": "analysis.py"
+   }
+  ],
+  "n_a": [
+   {
+    "value": 44,
+    "commit": "old",
+    "source": "analysis.py"
+   }
+  ],
+  "n_b": [
+   {
+    "value": 53,
+    "commit": "old",
+    "source": "analysis.py"
+   }
+  ],
+  "df": [
+   {
+    "value": 95,
+    "commit": "old",
+    "source": "analysis.py"
+   }
+  ],
+  "mean_a": [
+   {
+    "value": 43.27551634136157,
+    "commit": "old",
+    "source": "analysis.py"
+   }
+  ],
+  "mean_b": [
+   {
+    "value": 40.91992424374547,
+    "commit": "old",
+    "source": "analysis.py"
+   }
+  ],
+  "sd_a": [
+   {
+    "value": 7.85908387445186,
+    "commit": "old",
+    "source": "analysis.py"
+   }
+  ],
+  "sd_b": [
+   {
+    "value": 6.978122606145723,
+    "commit": "old",
+    "source": "analysis.py"
+   }
+  ],
+  "t": [
+   {
+    "value": 1.562932570462216,
+    "commit": "old",
+    "source": "analysis.py"
+   }
+  ],
+  "p_t": [
+   {
+    "value": 0.12139366163524887,
+    "commit": "old",
+    "source": "analysis.py"
+   }
+  ],
+  "d": [
+   {
+    "value": 0.31875854498466555,
+    "commit": "old",
+    "source": "analysis.py"
+   }
+  ],
+  "ci_low": [
+   {
+    "value": -0.636502164172168,
+    "commit": "old",
+    "source": "analysis.py"
+   }
+  ],
+  "ci_high": [
+   {
+    "value": 5.347686359404374,
+    "commit": "old",
+    "source": "analysis.py"
+   }
+  ],
+  "r": [
+   {
+    "value": 0.22196110441039935,
+    "commit": "old",
+    "source": "analysis.py"
+   },
+   {
+    "value": 0.417583600093531,
+    "commit": "new",
+    "source": "analysis.py"
+   }
+  ],
+  "p_r": [
+   {
+    "value": 0.02888462317551518,
+    "commit": "old",
+    "source": "analysis.py"
+   },
+   {
+    "value": 2.0856001279542578e-05,
+    "commit": "new",
+    "source": "analysis.py"
+   }
+  ],
+  "share": [
+   {
+    "value": 0.4329896907216495,
+    "commit": "old",
+    "source": "analysis.py"
+   },
+   {
+    "value": 0.422680412371134,
+    "commit": "new",
+    "source": "analysis.py"
+   }
+  ]
+ },
+ "mentions": [
+  {
+   "line": 4,
+   "literal": "97",
+   "new_literal": "97",
+   "key": "n",
+   "category": "integer",
+   "stale": false,
+   "tracked": true,
+   "old_value": 97,
+   "new_value": 97
+  },
+  {
+   "line": 4,
+   "literal": "43.3",
+   "new_literal": "43.3",
+   "key": "mean_a",
+   "category": "rounded",
+   "stale": false,
+   "tracked": true,
+   "old_value": 43.27551634136157,
+   "new_value": 43.27551634136157
+  },
+  {
+   "line": 4,
+   "literal": "40.9",
+   "new_literal": "40.9",
+   "key": "mean_b",
+   "category": "rounded",
+   "stale": false,
+   "tracked": true,
+   "old_value": 40.91992424374547,
+   "new_value": 40.91992424374547
+  },
+  {
+   "line": 4,
+   "literal": "weakly",
+   "new_literal": "moderately",
+   "key": "r",
+   "category": "claim",
+   "stale": true,
+   "tracked": false,
+   "old_value": 0.22196110441039935,
+   "new_value": 0.417583600093531
+  },
+  {
+   "line": 4,
+   "literal": ".22",
+   "new_literal": ".42",
+   "key": "r",
+   "category": "apa",
+   "stale": true,
+   "tracked": true,
+   "old_value": 0.22196110441039935,
+   "new_value": 0.417583600093531
+  },
+  {
+   "line": 4,
+   "literal": "43",
+   "new_literal": "42",
+   "key": "share",
+   "category": "percent",
+   "stale": true,
+   "tracked": true,
+   "old_value": 0.4329896907216495,
+   "new_value": 0.422680412371134
+  },
+  {
+   "line": 7,
+   "literal": "97",
+   "new_literal": "97",
+   "key": "n",
+   "category": "integer",
+   "stale": false,
+   "tracked": true,
+   "old_value": 97,
+   "new_value": 97
+  },
+  {
+   "line": 7,
+   "literal": "44",
+   "new_literal": "44",
+   "key": "n_a",
+   "category": "integer",
+   "stale": false,
+   "tracked": true,
+   "old_value": 44,
+   "new_value": 44
+  },
+  {
+   "line": 7,
+   "literal": "53",
+   "new_literal": "53",
+   "key": "n_b",
+   "category": "integer",
+   "stale": false,
+   "tracked": true,
+   "old_value": 53,
+   "new_value": 53
+  },
+  {
+   "line": 10,
+   "literal": "43.28",
+   "new_literal": "43.28",
+   "key": "mean_a",
+   "category": "full",
+   "stale": false,
+   "tracked": true,
+   "old_value": 43.27551634136157,
+   "new_value": 43.27551634136157
+  },
+  {
+   "line": 10,
+   "literal": "7.86",
+   "new_literal": "7.86",
+   "key": "sd_a",
+   "category": "full",
+   "stale": false,
+   "tracked": true,
+   "old_value": 7.85908387445186,
+   "new_value": 7.85908387445186
+  },
+  {
+   "line": 10,
+   "literal": "40.92",
+   "new_literal": "40.92",
+   "key": "mean_b",
+   "category": "full",
+   "stale": false,
+   "tracked": true,
+   "old_value": 40.91992424374547,
+   "new_value": 40.91992424374547
+  },
+  {
+   "line": 10,
+   "literal": "6.98",
+   "new_literal": "6.98",
+   "key": "sd_b",
+   "category": "full",
+   "stale": false,
+   "tracked": true,
+   "old_value": 6.978122606145723,
+   "new_value": 6.978122606145723
+  },
+  {
+   "line": 10,
+   "literal": "95",
+   "new_literal": "95",
+   "key": "df",
+   "category": "integer",
+   "stale": false,
+   "tracked": true,
+   "old_value": 95,
+   "new_value": 95
+  },
+  {
+   "line": 10,
+   "literal": "1.56",
+   "new_literal": "1.56",
+   "key": "t",
+   "category": "full",
+   "stale": false,
+   "tracked": true,
+   "old_value": 1.562932570462216,
+   "new_value": 1.562932570462216
+  },
+  {
+   "line": 10,
+   "literal": ".121",
+   "new_literal": ".121",
+   "key": "p_t",
+   "category": "apa",
+   "stale": false,
+   "tracked": true,
+   "old_value": 0.12139366163524887,
+   "new_value": 0.12139366163524887
+  },
+  {
+   "line": 10,
+   "literal": "0.32",
+   "new_literal": "0.32",
+   "key": "d",
+   "category": "full",
+   "stale": false,
+   "tracked": true,
+   "old_value": 0.31875854498466555,
+   "new_value": 0.31875854498466555
+  },
+  {
+   "line": 10,
+   "literal": "-0.64",
+   "new_literal": "-0.64",
+   "key": "ci_low",
+   "category": "full",
+   "stale": false,
+   "tracked": true,
+   "old_value": -0.636502164172168,
+   "new_value": -0.636502164172168
+  },
+  {
+   "line": 10,
+   "literal": "5.35",
+   "new_literal": "5.35",
+   "key": "ci_high",
+   "category": "full",
+   "stale": false,
+   "tracked": true,
+   "old_value": 5.347686359404374,
+   "new_value": 5.347686359404374
+  },
+  {
+   "line": 11,
+   "literal": "2.36",
+   "new_literal": "2.36",
+   "key": "diff",
+   "category": "derived",
+   "stale": false,
+   "tracked": false,
+   "old_value": 2.3555920976161033,
+   "new_value": 2.3555920976161033
+  },
+  {
+   "line": 11,
+   "literal": "significant",
+   "new_literal": "not statistically significant",
+   "key": "p_t",
+   "category": "claim",
+   "stale": false,
+   "tracked": false,
+   "old_value": 0.12139366163524887,
+   "new_value": 0.12139366163524887
+  },
+  {
+   "line": 12,
+   "literal": "95",
+   "new_literal": "95",
+   "key": "df",
+   "category": "integer",
+   "stale": false,
+   "tracked": true,
+   "old_value": 95,
+   "new_value": 95
+  },
+  {
+   "line": 12,
+   "literal": ".222",
+   "new_literal": ".418",
+   "key": "r",
+   "category": "apa",
+   "stale": true,
+   "tracked": true,
+   "old_value": 0.22196110441039935,
+   "new_value": 0.417583600093531
+  },
+  {
+   "line": 12,
+   "literal": ".029",
+   "new_literal": "< .001",
+   "key": "p_r",
+   "category": "apa",
+   "stale": true,
+   "tracked": true,
+   "old_value": 0.02888462317551518,
+   "new_value": 2.0856001279542578e-05
+  },
+  {
+   "line": 13,
+   "literal": "43.3",
+   "new_literal": "42.3",
+   "key": "share",
+   "category": "percent",
+   "stale": true,
+   "tracked": true,
+   "old_value": 0.4329896907216495,
+   "new_value": 0.422680412371134
+  },
+  {
+   "line": 17,
+   "literal": "44",
+   "new_literal": "44",
+   "key": "n_a",
+   "category": "integer",
+   "stale": false,
+   "tracked": true,
+   "old_value": 44,
+   "new_value": 44
+  },
+  {
+   "line": 17,
+   "literal": "43.28",
+   "new_literal": "43.28",
+   "key": "mean_a",
+   "category": "full",
+   "stale": false,
+   "tracked": true,
+   "old_value": 43.27551634136157,
+   "new_value": 43.27551634136157
+  },
+  {
+   "line": 17,
+   "literal": "7.86",
+   "new_literal": "7.86",
+   "key": "sd_a",
+   "category": "full",
+   "stale": false,
+   "tracked": true,
+   "old_value": 7.85908387445186,
+   "new_value": 7.85908387445186
+  },
+  {
+   "line": 18,
+   "literal": "53",
+   "new_literal": "53",
+   "key": "n_b",
+   "category": "integer",
+   "stale": false,
+   "tracked": true,
+   "old_value": 53,
+   "new_value": 53
+  },
+  {
+   "line": 18,
+   "literal": "40.92",
+   "new_literal": "40.92",
+   "key": "mean_b",
+   "category": "full",
+   "stale": false,
+   "tracked": true,
+   "old_value": 40.91992424374547,
+   "new_value": 40.91992424374547
+  },
+  {
+   "line": 18,
+   "literal": "6.98",
+   "new_literal": "6.98",
+   "key": "sd_b",
+   "category": "full",
+   "stale": false,
+   "tracked": true,
+   "old_value": 6.978122606145723,
+   "new_value": 6.978122606145723
+  },
+  {
+   "line": 22,
+   "literal": "2.4",
+   "new_literal": "2.4",
+   "key": "diff",
+   "category": "derived",
+   "stale": false,
+   "tracked": false,
+   "old_value": 2.3555920976161033,
+   "new_value": 2.3555920976161033
+  },
+  {
+   "line": 22,
+   "literal": "weakly",
+   "new_literal": "moderately",
+   "key": "r",
+   "category": "claim",
+   "stale": true,
+   "tracked": false,
+   "old_value": 0.22196110441039935,
+   "new_value": 0.417583600093531
+  },
+  {
+   "line": 22,
+   "literal": ".22",
+   "new_literal": ".42",
+   "key": "r",
+   "category": "apa",
+   "stale": true,
+   "tracked": true,
+   "old_value": 0.22196110441039935,
+   "new_value": 0.417583600093531
+  }
+ ]
+}

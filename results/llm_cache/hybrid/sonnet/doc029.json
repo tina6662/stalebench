@@ -1,0 +1,47 @@
+{
+ "id": "doc029",
+ "method": "hybrid",
+ "model": "sonnet",
+ "prompt_sha": "571dd25156167f28",
+ "prompt": "A researcher re-ran their analysis. The manuscript below was written from the OLD\nresults and has not been updated yet.\n\n## Results (old -> new)\n| key | meaning | old | new |\n|---|---|---|---|\n| n | final sample size (participants) | 58 | 51 |\n| n_a | participants in group A | 25 | 22 |\n| n_b | participants in group B | 33 | 29 |\n| df | degrees of freedom (n - 2), used for both the t-test and the correlation | 56 | 49 |\n| mean_a | mean outcome, group A | 42.856103 | 43.850103 |\n| mean_b | mean outcome, group B | 41.984212 | 41.454520 |\n| sd_a | SD of outcome, group A | 6.636026 | 6.293619 |\n| sd_b | SD of outcome, group B | 9.666682 | 9.652752 |\n| t | t statistic, group A vs. group B | 0.386809 | 1.011136 |\n| p_t | p-value of the t-test | 0.700364 | 0.316918 |\n| d | Cohen's d (pooled SD) | 0.102561 | 0.285880 |\n| ci_low | 95% CI of mean difference (A - B), lower bound | -3.643537 | -2.365499 |\n| ci_high | 95% CI of mean difference (A - B), upper bound | 5.387319 | 7.156664 |\n| r | Pearson r between predictor and outcome | 0.325449 | 0.384525 |\n| p_r | p-value of the correlation | 0.012672 | 0.005337 |\n| share | proportion of participants above the predictor cut-off (0-1) | 0.517241 | 0.470588 |\n\n## Manuscript (LaTeX, with line numbers)\nL1: \\documentclass{article}\nL2: \\begin{document}\nL3: \\begin{abstract}\nL4: We surveyed 58 high-school students. Bilingual students and monolingual students differed in vocabulary score (M = 42.9 vs. 42.0), and daily reading minutes was moderately associated with vocabulary score (r = .33). About 52\\% of participants reported reading at least 30 minutes per day.\nL5: \\end{abstract}\nL6: \\section{Method}\nL7: Data were collected in 2019. The final sample comprised 58 participants (25 bilingual students and 33 monolingual students). The vocabulary score was measured with a 12-item questionnaire on a 1--7 scale.\nL8: Significance was assessed at $\\alpha$ = .05 (two-sided).\nL9: \\section{Results}\nL10: Bilingual students (M = 42.86, SD = 6.64) were compared with monolingual students (M = 41.98, SD = 9.67), t(56) = 0.39, p = .700, d = 0.10, 95\\% CI [-3.64, 5.39].\nL11: The difference of 0.87 points was not statistically significant.\nL12: Daily reading minutes correlated with vocabulary score, r(56) = .325, p = .013.\nL13: In total, 51.7\\% of participants reported reading at least 30 minutes per day.\nL14: \\begin{table}[h]\\centering\nL15: \\begin{tabular}{lrrr}\nL16: Group & n & M & SD \\\\\nL17: Bilingual students & 25 & 42.86 & 6.64 \\\\\nL18: Monolingual students & 33 & 41.98 & 9.67 \\\\\nL19: \\end{tabular}\nL20: \\end{table}\nL21: \\section{Discussion}\nL22: Bilingual students and monolingual students differed by 0.9 points, and daily reading minutes was moderately related to vocabulary score (r = .33).\nL23: This is in line with the r = .33 reported in a prior meta-analysis \\cite{prior}.\nL24: \\end{document}\n\n## Output of a deterministic checker (stalecheck --scan)\nstalecheck matches decimal and percent numbers in the text against the old and new values\nof each result, at the precision printed. It does not look at integers, at numbers computed\nfrom results, or at wording, and it may flag a number that only coincidentally equals an\nold value. Its candidates (line: text -> suggested new text):\n- L4: 42.9 -> 43.9 (mean_a)\n- L4: 42.0 -> 41.5 (mean_b)\n- L4: .33 -> .38 (r)\n- L4: 52\\% -> 47\\% (share)\n- L10: 42.86 -> 43.85 (mean_a)\n- L10: 6.64 -> 6.29 (sd_a)\n- L10: 41.98 -> 41.45 (mean_b)\n- L10: 9.67 -> 9.65 (sd_b)\n- L10: 0.39 -> 1.01 (t)\n- L10: .700 -> .317 (p_t)\n- L10: 0.10 -> 0.29 (d)\n- L10: -3.64 -> -2.37 (ci_low)\n- L10: 5.39 -> 7.16 (ci_high)\n- L12: .325 -> .385 (r)\n- L12: .013 -> .005 (p_r)\n- L13: 51.7\\% -> 47.1\\% (share)\n- L17: 42.86 -> 43.85 (mean_a)\n- L17: 6.64 -> 6.29 (sd_a)\n- L18: 41.98 -> 41.45 (mean_b)\n- L18: 9.67 -> 9.65 (sd_b)\n- L22: .33 -> .38 (r)\n- L23: .33 -> .38 (r)\nVerify these candidates and find anything it missed.\n\n## Task\nList every place in the manuscript whose text must change because of the re-analysis:\n- numbers that report a result, in any form (rounded, percentages, APA style such as .41,\n  numbers inside parentheses or tables, values computed from the results);\n- words whose truth depends on the numbers (e.g. \"significant\", \"strongly\").\nDo NOT list text that would still be printed the same way with the new results at the\nprecision used in the text. Do not list numbers that are not results of this analysis.\n\nReturn a JSON array only, one object per place, in this form:\n[{\"line\": 12, \"text\": \"<the old number or word exactly as written>\", \"new\": \"<replacement>\"}]\nReturn [] if nothing needs to change.",
+ "result": "[{\"line\":4,\"text\":\"58\",\"new\":\"51\"},\n{\"line\":4,\"text\":\"42.9\",\"new\":\"43.9\"},\n{\"line\":4,\"text\":\"42.0\",\"new\":\"41.5\"},\n{\"line\":4,\"text\":\".33\",\"new\":\".38\"},\n{\"line\":4,\"text\":\"52\\\\%\",\"new\":\"47\\\\%\"},\n{\"line\":7,\"text\":\"58\",\"new\":\"51\"},\n{\"line\":7,\"text\":\"25\",\"new\":\"22\"},\n{\"line\":7,\"text\":\"33\",\"new\":\"29\"},\n{\"line\":10,\"text\":\"42.86\",\"new\":\"43.85\"},\n{\"line\":10,\"text\":\"6.64\",\"new\":\"6.29\"},\n{\"line\":10,\"text\":\"41.98\",\"new\":\"41.45\"},\n{\"line\":10,\"text\":\"9.67\",\"new\":\"9.65\"},\n{\"line\":10,\"text\":\"t(56)\",\"new\":\"t(49)\"},\n{\"line\":10,\"text\":\"0.39\",\"new\":\"1.01\"},\n{\"line\":10,\"text\":\".700\",\"new\":\".317\"},\n{\"line\":10,\"text\":\"0.10\",\"new\":\"0.29\"},\n{\"line\":10,\"text\":\"-3.64\",\"new\":\"-2.37\"},\n{\"line\":10,\"text\":\"5.39\",\"new\":\"7.16\"},\n{\"line\":11,\"text\":\"0.87\",\"new\":\"2.40\"},\n{\"line\":12,\"text\":\"r(56)\",\"new\":\"r(49)\"},\n{\"line\":12,\"text\":\".325\",\"new\":\".385\"},\n{\"line\":12,\"text\":\".013\",\"new\":\".005\"},\n{\"line\":13,\"text\":\"51.7\\\\%\",\"new\":\"47.1\\\\%\"},\n{\"line\":17,\"text\":\"25\",\"new\":\"22\"},\n{\"line\":17,\"text\":\"42.86\",\"new\":\"43.85\"},\n{\"line\":17,\"text\":\"6.64\",\"new\":\"6.29\"},\n{\"line\":18,\"text\":\"33\",\"new\":\"29\"},\n{\"line\":18,\"text\":\"41.98\",\"new\":\"41.45\"},\n{\"line\":18,\"text\":\"9.67\",\"new\":\"9.65\"},\n{\"line\":22,\"text\":\"0.9\",\"new\":\"2.4\"},\n{\"line\":22,\"text\":\".33\",\"new\":\".38\"}]",
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2816,
+  "cache_read_input_tokens": 1469,
+  "output_tokens": 1144,
+  "output_tokens_details": {
+   "thinking_tokens": 458
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 2816,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 1144,
+    "cache_read_input_tokens": 1469,
+    "cache_creation_input_tokens": 2816,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 2816
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "cost_usd": 0.0228549,
+ "seconds": 7.8,
+ "model_usage": [
+  "claude-sonnet-5-5"
+ ]
+}

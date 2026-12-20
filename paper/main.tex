@@ -1,0 +1,412 @@
+\documentclass{article}
+
+\usepackage{arxiv}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{hyperref}
+\usepackage{url}
+\usepackage{booktabs}
+\usepackage{amsfonts}
+\usepackage{amsmath}
+\usepackage{microtype}
+\usepackage{graphicx}
+\usepackage{natbib}
+\usepackage{xcolor}
+\usepackage{enumitem}
+\setlist{nosep,leftmargin=1.5em}
+
+% Every result below is printed through \sv{key}{value}. The macro only prints the value;
+% the key lets `stalecheck check main.tex` verify it against results/metrics.json.
+\newcommand{\sv}[2]{#2}
+
+\title{Stale Numbers After Re-analysis: \\ Rule-Based Tagging, LLM Review, or Both?}
+
+\author{
+  Pei-Ying Tsai \\
+  Student ID 115522086\\
+  \texttt{https://github.com/tina6662/stalebench}
+}
+
+\renewcommand{\shorttitle}{Stale Numbers After Re-analysis}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+When an analysis is re-run (after excluding careless responders, fixing a data-entry
+error, or adding participants), every number in the manuscript that came from it may be
+out of date, and authors find them by hand. We ask which kind of tool should do this job:
+value matching that needs no author effort, value matching on numbers the author has tagged,
+a large language model (LLM) that reads the manuscript, or an LLM that also sees the
+rule-based findings. We build StaleBench, \sv{bench.docs}{60} simulated studies whose
+manuscripts were written from the old analysis, with \sv{bench.mentions}{2,068} labelled number and
+wording mentions of which \sv{bench.stale}{1,430} must change, plus long variants padded with
+prior-work numbers. Given the old and new results, an LLM (Claude Sonnet) finds
+\sv{llm.recall}{0.990} of stale mentions with no false alarm on short manuscripts and
+\sv{long.llm.recall}{0.991} on long ones; its only systematic misses are strength words such as
+``moderately'', and stating the cut-offs in the prompt raises the strength words it updates
+from \sv{claims.llm.strength.found}{26} to \sv{claims.llm_conv.strength.found}{34} of
+\sv{claims.llm_conv.strength.total}{36}. Rule-based matching is deterministic and free but limited:
+untagged, its precision collapses to \sv{long.sc_scan.precision}{0.689} on long manuscripts
+because unrelated numbers equal old values; tagged, it stays precise but cannot see derived
+numbers or wording (recall \sv{sc_tagged.recall}{0.913}). Showing the LLM the rule-based findings
+gave no gain that held across two runs. We also report a scoring error we made and caught along the way.
+Code, data, cached model outputs, and agent skills regenerate every number in this paper.
+\end{abstract}
+
+\keywords{reproducibility \and scientific writing \and large language models \and research software}
+
+\section{Introduction}
+
+A reviewer asks the authors to drop participants who failed an attention check. The
+script re-runs in seconds; updating the paper does not. The correlation in the Results
+section is easy to find, but the same correlation also appears rounded to two decimals
+in the abstract, as an APA bare decimal (``$r = .70$'') in the discussion, the sample size
+appears in the method, the degrees of freedom sit inside a parenthesis, and a mean
+difference was computed by hand. Some numbers changed but still round to the same text and
+must \emph{not} be touched. A ``statistically significant'' may have stopped being true.
+
+Two families of tools could do this job. \emph{Rule-based} tools match numbers in the
+text against the analysis output at the precision printed; our own earlier tool,
+stalecheck~\citep{tsai2025stalecheck}, records every reported value with its history and
+can either scan an untagged manuscript or check numbers the author has tagged.
+\emph{LLM review} needs no setup: give the model the old and new results and the
+manuscript, and ask it what must change. Both are plausible; nobody has measured
+which one misses what.
+
+\paragraph{Research question.} \emph{After a re-analysis, which detector (Ctrl-F, untagged
+value matching, tagged value matching, an LLM, or an LLM given the rule-based findings)
+finds the stale numbers and wording in a manuscript, and which kinds of mention does each
+one miss?}
+
+\paragraph{Contributions.}
+\begin{itemize}
+  \item StaleBench, a generator of manuscripts with exact ground truth: each instance
+    simulates a study, analyses it before and after a realistic change, and labels every
+    mention by whether its \emph{printed} form changes (Section~\ref{sec:bench}).
+  \item A comparison of seven detectors and one ensemble on short and long manuscripts,
+    with category-level recall, an analysis of failure causes, a replicate LLM run, and cost
+    (Section~\ref{sec:results}).
+  \item A practical recipe (Section~\ref{sec:discussion}): let an LLM do the search, state your
+    reporting conventions, and keep tagged value matching as a deterministic gate.
+\end{itemize}
+
+\section{Related work}
+
+\paragraph{Checking reported statistics.} statcheck recomputes $p$-values from reported
+test statistics and degrees of freedom and found inconsistencies in about half of the
+psychology papers that report null-hypothesis tests~\citep{nuijten2016prevalence,nuijten2020statcheck}; the GRIM test
+checks whether a reported mean is possible given the sample size~\citep{brown2017grim}.
+Both detect numbers that are \emph{internally} inconsistent. A stale number is usually
+internally consistent (it was correct for the old data), so these tools cannot see it.
+
+\paragraph{Dynamic documents.} Literate-programming systems such as
+Sweave~\citep{leisch2002sweave} and knitr~\citep{xie2015knitr} remove the problem by
+computing every number when the document is compiled, and are a pillar of reproducible
+research~\citep{peng2011reproducible}. In practice many manuscripts are still written
+by hand, by co-authors who do not run the code, or in editors that cannot execute it.
+StaleBench measures what is achievable without rewriting the paper as a program.
+
+\paragraph{LLMs as manuscript reviewers.} LLM feedback on full papers overlaps
+substantially with human reviewer comments~\citep{liang2024llmfeedback}. Those studies
+judge open-ended feedback; our task has an exact answer for every number, so we can
+measure recall and precision directly.
+
+\section{StaleBench}
+\label{sec:bench}
+
+\paragraph{Simulated studies.} Each instance draws one of four study domains (e.g.\
+tutored vs.\ control students, exam score, weekly study hours), a sample size of 50--219, a
+group effect, and a predictor--outcome correlation, and simulates individual-level data.
+The analysis reports sample sizes, group means and SDs, a $t$-test with $p$, Cohen's $d$
+and a 95\% CI, a Pearson correlation with $p$, and the share of participants above a
+cut-off: \sv{bench.keys}{16} tracked values. One of three re-analyses is then applied:
+excluding 3--15 careless responders (\sv{scenario.exclude}{31} studies), fixing 2--6
+predictor values entered in the wrong unit (\sv{scenario.bugfix}{14}), or adding 6--24
+late participants (\sv{scenario.add}{15}). Both analyses are real computations, so the changes
+are realistic: some values move a lot, some do not move, and some move but still round the
+same.
+
+\paragraph{Manuscripts.} A template writes a LaTeX manuscript (abstract, method, results with
+a table, discussion) from the \emph{old} results. Each value is printed in the forms
+real papers use (Table~\ref{tab:cats}): full precision in the results, rounded in the
+abstract and discussion, as APA bare decimals, as percentages, as integers, and as
+$p<.001$. Two kinds of text have no tracked value: a mean difference computed by hand, and
+claim words (``statistically significant'' at $\alpha=.05$; ``weakly/moderately/strongly''
+at $|r|$ cut-offs .3 and .5). Half of the manuscripts cite a prior study whose $r$ equals
+the old $r$ as printed, a trap for value matching. The short set has
+\sv{bench.docs}{60} manuscripts (\sv{bench.words_mean}{215} words on average).
+The long set re-uses the first \sv{long.bench.docs}{30} studies and adds a 30-paragraph
+introduction and a questionnaire table full of prior-work numbers
+(\sv{long.bench.words_mean}{2262} words; \sv{long.bench.fillers}{9,815} filler numbers that never
+change).
+
+\paragraph{Ground truth.} A mention is \emph{stale} if and only if the new value, written in
+the mention's own format (precision, scale, bare decimal, threshold form; half-up rounding),
+differs from the text. A claim is stale if its word changes. Of
+\sv{bench.mentions}{2,068} mentions in the short set, \sv{bench.stale}{1,430}
+(\sv{bench.stale_share}{69\%}) are stale, including \sv{bench.claims_stale}{42} of
+\sv{bench.claims}{180} claim words.
+
+\begin{table}[t]
+\centering
+\caption{Mention categories in StaleBench (short set). ``Stale'' counts mentions whose text must change.}
+\label{tab:cats}
+\small
+\begin{tabular}{llr}
+\toprule
+Category & Example & Stale / total \\
+\midrule
+full precision & $M = 43.41$, $SD = 6.80$, $t = 1.26$, CI $[-0.90, 4.08]$ & \sv{cat.full.stale}{529} / \sv{cat.full.total}{720} \\
+rounded        & abstract: $M = 43.4$ vs.\ 41.8                         & \sv{cat.rounded.stale}{75} / \sv{cat.rounded.total}{120} \\
+APA bare       & $r = .24$, $p = .012$                                  & \sv{cat.apa.stale}{234} / \sv{cat.apa.total}{260} \\
+percent        & 40.5\%, ``about 41\%''                                 & \sv{cat.percent.stale}{99} / \sv{cat.percent.total}{120} \\
+integer        & $N$, group $n$, $t(156)$                               & \sv{cat.integer.stale}{368} / \sv{cat.integer.total}{480} \\
+$p$ threshold  & $p < .001$                                             & \sv{cat.p_threshold.stale}{1} / \sv{cat.p_threshold.total}{40} \\
+derived        & ``the difference of 1.59 points''                      & \sv{cat.derived.stale}{82} / \sv{cat.derived.total}{120} \\
+claim word     & ``not statistically significant'', ``weakly''          & \sv{cat.claim.stale}{42} / \sv{cat.claim.total}{180} \\
+collision      & a cited prior $r$ equal to the old $r$                 & \sv{cat.collision.stale}{0} / \sv{cat.collision.total}{28} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Detectors}
+\label{sec:detectors}
+
+All detectors receive the manuscript and the old and new value of each tracked result, and
+return (line, text) pairs. A prediction is correct if it is on the line of a stale mention
+and quotes the same number (compared as a decimal, so \texttt{.70} and \texttt{0.70} match)
+or contains the claim word. Matching is one-to-one, except that a prediction quoting several
+numbers (``$[0.23, 0.69]$'') is credited with each stale mention it quotes; it is a false alarm
+only if it quotes no stale mention. Section~\ref{sec:scoring} explains why this rule matters.
+
+\begin{description}
+  \item[Find (exact)] Ctrl-F for each changed value as the analysis printed it (three decimals
+    or an integer).
+  \item[Find (all roundings)] Ctrl-F for every rendering a diligent author would try: 1--3
+    decimals, with and without the leading zero, as a percentage, as an integer. It cannot
+    know whether the new value prints the same.
+  \item[stalecheck scan] stalecheck~\citep{tsai2025stalecheck} on the untagged manuscript.
+    It considers numbers with a decimal point or a percent sign, and flags one if it
+    renders as an old value of some result but as no current value (version \texttt{bfa8af3}).
+  \item[stalecheck scan +int] The same with integers as candidates (ablation of the design
+    choice to skip integers).
+  \item[stalecheck tagged] The author has wrapped every tracked number in
+    \texttt{\textbackslash sv\{key\}\{...\}}; stalecheck reports tags whose text matches an
+    old value or no value. This requires author effort and cannot cover derived numbers or
+    words.
+  \item[LLM] Claude Sonnet (\texttt{claude-sonnet-5-5}) via \texttt{claude -p} with no tools,
+    given the results table (key, meaning, old, new) and the line-numbered manuscript, asked
+    to list every number or word that must change and to skip text that would print the
+    same (prompt in the repository).
+  \item[LLM + stalecheck] The same prompt plus the stalecheck scan findings, described with
+    their known blind spots, and the instruction to verify them and find what they missed.
+  \item[LLM $\cup$ scan+int] The union of the two predictions, without the LLM seeing the
+    findings (to separate ``more candidates'' from ``the LLM verifying them'').
+  \item[LLM + conventions] (ablation, short set) The LLM prompt plus two lines stating the
+    manuscript's conventions for claim words: $\alpha = .05$ and Cohen's $|r|$ cut-offs.
+\end{description}
+
+We report micro-averaged precision and recall over mentions with 95\% bootstrap confidence
+intervals over documents (2{,}000 resamples, seed 0) and the number of manuscripts a detector
+corrects completely (no miss, no false alarm).
+
+\section{Results}
+\label{sec:results}
+
+\begin{table}[t]
+\centering
+\caption{Short set (\sv{bench.docs}{60} manuscripts, \sv{bench.stale}{1,430} stale mentions) and long set
+(\sv{long.bench.docs}{30} manuscripts, \sv{long.bench.stale}{698} stale). P = precision, R = recall,
+brackets: 95\% bootstrap CI; Clean = manuscripts with no miss and no false alarm.}
+\label{tab:main}
+\small
+\begin{tabular}{lcccccc}
+\toprule
+ & \multicolumn{3}{c}{Short} & \multicolumn{3}{c}{Long} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+Detector & P & R & Clean & P & R & Clean \\
+\midrule
+Find (exact)          & \sv{find_exact.precision}{0.992} & \sv{find_exact.recall}{0.257} & \sv{find_exact.docs_clean}{0} & \sv{long.find_exact.precision}{0.834} & \sv{long.find_exact.recall}{0.252} & \sv{long.find_exact.docs_clean}{0} \\
+Find (all roundings)  & \sv{find_rounded.precision}{0.913} & \sv{find_rounded.recall}{0.915} & \sv{find_rounded.docs_clean}{0} & \sv{long.find_rounded.precision}{0.558} & \sv{long.find_rounded.recall}{0.910} & \sv{long.find_rounded.docs_clean}{0} \\
+stalecheck scan       & \sv{sc_scan.precision}{0.964} & \sv{sc_scan.recall}{0.634} & \sv{sc_scan.docs_clean}{0} & \sv{long.sc_scan.precision}{0.689} & \sv{long.sc_scan.recall}{0.630} & \sv{long.sc_scan.docs_clean}{0} \\
+stalecheck scan +int  & \sv{sc_scan_int.precision}{0.970} & \sv{sc_scan_int.recall}{0.884} & \sv{sc_scan_int.docs_clean}{0} & \sv{long.sc_scan_int.precision}{0.554} & \sv{long.sc_scan_int.recall}{0.877} & \sv{long.sc_scan_int.docs_clean}{0} \\
+stalecheck tagged     & \sv{sc_tagged.precision}{0.973} & \sv{sc_tagged.recall}{0.913} & \sv{sc_tagged.docs_clean}{3} & \sv{long.sc_tagged.precision}{0.978} & \sv{long.sc_tagged.recall}{0.910} & \sv{long.sc_tagged.docs_clean}{2} \\
+LLM                   & \sv{llm.precision}{1.000} & \sv{llm.recall}{0.990} & \sv{llm.docs_clean}{52} & \sv{long.llm.precision}{1.000} & \sv{long.llm.recall}{0.991} & \sv{long.llm.docs_clean}{27} \\
+LLM + stalecheck      & \sv{hybrid.precision}{0.999} & \sv{hybrid.recall}{0.992} & \sv{hybrid.docs_clean}{53} & \sv{long.hybrid.precision}{0.999} & \sv{long.hybrid.recall}{0.991} & \sv{long.hybrid.docs_clean}{26} \\
+LLM $\cup$ scan+int   & \sv{union.precision}{0.973} & \sv{union.recall}{0.990} & \sv{union.docs_clean}{27} & \sv{long.union.precision}{0.584} & \sv{long.union.recall}{0.991} & \sv{long.union.docs_clean}{0} \\
+\midrule
+LLM + conventions     & \sv{llm_conv.precision}{0.998} & \sv{llm_conv.recall}{0.991} & \sv{llm_conv.docs_clean}{55} & -- & -- & -- \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.62\linewidth]{figures/precision_recall.pdf}
+\caption{Precision and recall on the short set; bars are 95\% document-bootstrap CIs.}
+\label{fig:pr}
+\end{figure}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{figures/recall_by_category.pdf}
+\caption{Recall by mention category on the short set ($n$ = stale mentions per category).}
+\label{fig:cats}
+\end{figure}
+
+Table~\ref{tab:main} and Figures~\ref{fig:pr}--\ref{fig:cats} summarise the results.
+
+\paragraph{Ctrl-F is either blind or noisy.} Searching for values as the script printed them
+finds only integers (recall \sv{find_exact.recall}{0.257}): no other mention is written at the
+script's precision. Searching every rendering finds \sv{find_rounded.recall}{91\%} of stale
+mentions but cannot tell a value that moved from one that still prints the same:
+\sv{find_rounded.fp.changed_same_text}{79} of its \sv{find_rounded.fp}{124} false alarms are
+numbers whose value changed but whose text is still correct, and
+\sv{find_rounded.fp.collision}{26} are the cited prior $r$.
+
+\paragraph{Untagged value matching is precise only in short manuscripts.} stalecheck scan
+reaches precision \sv{sc_scan.precision}{0.964} on the short set, but its recall
+(\sv{sc_scan.recall}{0.634}) is capped by design: it skips integers, derived numbers and words.
+Scanning integers recovers \sv{sc_scan_int.recall.integer}{97\%} of stale integers (recall
+\sv{sc_scan_int.recall}{0.884}) without lowering precision on short manuscripts. In long
+manuscripts both variants collapse (precision \sv{long.sc_scan.precision}{0.689} and
+\sv{long.sc_scan_int.precision}{0.554}): \sv{long.sc_scan.fp.filler}{161} of the scan's
+\sv{long.sc_scan.fp}{199} false alarms are prior-work and questionnaire numbers that happen to
+equal an old value at the printed precision. A second, quieter failure is \emph{masking}: all
+\sv{masking.masked}{33} of the \sv{masking.missed}{33} stale decimal or percent mentions the
+scan misses on the short set are skipped because the old text also equals the \emph{current}
+value of another result (e.g.\ ``41\%'' next to a group size of 41), and stalecheck treats a
+number that matches any current value as up to date.
+
+\paragraph{Tagging fixes precision but not coverage.} With every tracked number tagged,
+stalecheck finds every stale tracked mention, keeps precision at
+\sv{long.sc_tagged.precision}{0.978} in long manuscripts, and caps recall at
+\sv{sc_tagged.recall}{0.913}, because derived numbers and claim words have no tag. All
+\sv{sc_tagged.fp}{36} of its false alarms on the short set have one cause: the tag around
+``$p < .001$'' holds the literal \texttt{.001}, which matches no value, so
+\sv{threshold.flagged}{36} of \sv{threshold.unchanged_threshold_mentions}{39} unchanged threshold
+mentions are reported as mismatches. The fix is small (parse the inequality), but it shows that
+a format-aware matcher needs every format.
+
+\paragraph{The LLM is precise and nearly complete.} Given the old and new results, the LLM
+finds \sv{llm.recall}{0.990} [\sv{llm.recall_lo}{0.981}, \sv{llm.recall_hi}{0.996}] of stale mentions
+with \sv{llm.fp}{0} false alarms and corrects \sv{llm.docs_clean}{52} of \sv{bench.docs}{60}
+short manuscripts completely. It covers exactly what rule-based methods cannot: derived numbers
+(\sv{llm.recall.derived}{100\%}), threshold forms (\sv{llm.recall.p_threshold}{100\%}), and it never
+flags the cited prior $r$. Length did not hurt it: on the long variants of the same
+\sv{long.bench.docs}{30} studies its recall is \sv{long.llm.recall}{0.991} (paired difference
+\sv{long_minus_short_llm.diff}{0.003}, 95\% CI [\sv{long_minus_short_llm.lo}{0.000},
+\sv{long_minus_short_llm.hi}{0.010}]), still without a false alarm. A second, independent run gives
+recall \sv{rep2_llm.recall}{0.991}.
+
+\paragraph{Its misses are wording, and mostly a matter of convention.} The LLM updated every
+significance claim that flipped (\sv{claims.llm.sig.found}{6} of \sv{claims.llm.sig.total}{6}),
+but only \sv{claims.llm.strength.found}{26} of \sv{claims.llm.strength.total}{36} strength words
+whose $|r|$ crossed a cut-off; for example, it kept ``moderately'' when $r$ rose from .39 to .53.
+The manuscript never states which cut-offs it uses. Adding two lines that state them
+(Cohen's .3 and .5, $\alpha=.05$) to the prompt raises the strength-word count to
+\sv{claims.llm_conv.strength.found}{34} of \sv{claims.llm_conv.strength.total}{36} and the
+manuscripts corrected completely from \sv{llm.docs_clean}{52} to \sv{llm_conv.docs_clean}{55}
+(overall recall \sv{llm_conv.recall}{0.991}, precision \sv{llm_conv.precision}{0.998}). The model's
+remaining gap is knowing the author's conventions, not finding the words.
+
+\paragraph{Rule-based findings gave no reliable gain.} With the stalecheck findings, the LLM
+reached the highest recall on the short set (\sv{hybrid.recall}{0.992} vs.\ \sv{llm.recall}{0.990}),
+but the difference is small: it missed \sv{hybrid.fn}{11} instead of \sv{llm.fn}{15} of
+\sv{bench.stale}{1,430} stale mentions. The paired difference is \sv{hybrid_minus_llm_rep1.diff}{0.003}
+[\sv{hybrid_minus_llm_rep1.lo}{0.000}, \sv{hybrid_minus_llm_rep1.hi}{0.007}], with the lower bound of
+the interval at zero. In the independent replicate the order reversed: the hybrid missed
+\sv{rep2_hybrid.fn}{15} and the LLM alone \sv{rep2_llm.fn}{13} (difference
+\sv{hybrid_minus_llm_rep2.diff}{-0.001} [\sv{hybrid_minus_llm_rep2.lo}{-0.016},
+\sv{hybrid_minus_llm_rep2.hi}{0.008}]). A gain that does not survive a re-run is within the
+model's run-to-run variation, so we do not count it as an improvement. Taking the union of the two outputs instead inherits every rule-based
+false alarm (precision \sv{union.precision}{0.973}, and \sv{long.union.precision}{0.584} on long
+manuscripts).
+
+\paragraph{Cost.} One LLM call took \sv{llm.seconds}{7.9}\,s and cost
+\$\sv{llm.cost_per_doc}{0.028} at list price on the short set; the rule-based detectors take
+milliseconds, need no network, and give the same answer every time.
+
+\subsection{A scoring error we made}
+\label{sec:scoring}
+
+Our first scorer compared only the \emph{first} number in each prediction. The LLM sometimes
+quotes context (``$t(135) = 4.00$'', ``$r(180) = .522$''), so its correct flag on 4.00 was
+scored as a miss and the 135 as a false alarm. Under that scorer the LLM's recall fell from
+.976 on short to .941 on long manuscripts, and our first draft reported that ``the LLM loses
+items as manuscripts grow''. The error analysis showed the misses concentrated on the same
+three results in the same two sentences in every document, a pattern too regular for a model
+error; reading the cached responses confirmed the cause. Only 2\% of LLM predictions quote more
+than one number, yet the artefact created a false finding about length. We report it because
+the same trap awaits anyone who scores free-form LLM output with a strict matcher.
+
+\section{Discussion}
+\label{sec:discussion}
+
+In our setting the LLM is the best detector by a wide margin, and the tool we built in HW2
+gives it no reliable gain in recall. That is a useful negative result for us. What rule-based
+matching still offers is different: it is deterministic, offline, and free, so it can run on
+every commit and block a commit while the paper is stale; an LLM cannot give that guarantee.
+This suggests a recipe for authors:
+
+\begin{enumerate}
+  \item \textbf{Keep the old and new results side by side} when the analysis changes (e.g.\
+    stalecheck's \texttt{track()} records every reported value with its history). Every
+    detector we tested depends on that table.
+  \item \textbf{Ask an LLM to find what must change}, and \textbf{state your reporting
+    conventions} (cut-offs for ``weak/strong'', $\alpha$) in the request.
+  \item \textbf{Tag the numbers in results sentences and tables} if you want a deterministic
+    gate in CI; do not rely on untagged value matching in a long paper.
+  \item \textbf{Read claim words yourself} before submission.
+\end{enumerate}
+
+For stalecheck itself, the benchmark exposed two fixable defects: threshold forms such as
+$p < .001$ should be parsed as inequalities, and a candidate that equals both an old value of
+one key and the current value of another should be reported as ambiguous rather than silently
+treated as current.
+
+\section{Limitations}
+
+StaleBench manuscripts are template-generated: sentences are regular, one study design is
+covered, and each result appears in predictable places. Our ``long'' manuscripts
+(\sv{long.bench.words_mean}{2262} words) are shorter than most journal papers, and real papers put
+numbers in figures, separate table files, and supplements that no detector here reads. The
+LLM's near-perfect recall is therefore an upper bound on what to expect in practice. All
+detectors were given a clean old/new results table, which authors without a value registry do
+not have. We tested one LLM with one prompt (plus one ablation) and two sampled runs. Finally,
+the author of stalecheck also built the benchmark; to limit this bias, labels are defined by
+rendering alone, and every category where stalecheck fails is reported.
+
+\section{Conclusion}
+
+After a re-analysis, an LLM that sees the old and new results finds nearly every stale number
+in a manuscript without false alarms, including the derived numbers and threshold forms that
+value matching cannot see, and its remaining misses disappear largely when the author's
+reporting conventions are stated. Rule-based value matching is no longer needed for
+\emph{finding} stale numbers, but tagged matching remains the only deterministic way to
+\emph{guarantee} that a paper matches its analysis on every commit.
+
+\section*{AI usage statement}
+
+This project was carried out with Claude Code (Claude Opus 5.5). Under the author's
+direction, it proposed the study design, wrote the benchmark generator, detectors, evaluation,
+tests, figures, the agent skills, and the first draft of this paper. The author chose the
+topic (extending the author's HW2 tool), chose the LLM access, reviewed the design, and edited
+the text. The scoring error in Section~\ref{sec:scoring} was introduced by the AI-written
+scorer and caught during the AI-run error analysis by reading raw model outputs. Claude Sonnet is also the model \emph{under test} (detectors ``LLM'' and
+``LLM + stalecheck''); its outputs are cached in the repository. Every number in the paper is
+produced by \texttt{make reproduce} and checked against the paper with stalecheck; all references
+were checked against PubMed or their DOI. The AI usage reflection is in
+\texttt{AI\_USAGE.md} in the repository.
+
+\section*{Reproducibility}
+
+\texttt{make env \&\& make all} recreates the benchmark (seed 0), all metrics and figures
+from the cached LLM responses, audits this paper's numbers, and compiles the PDF;
+\texttt{make live} re-queries the model.
+
+\bibliographystyle{plainnat}
+\bibliography{refs}
+
+\end{document}

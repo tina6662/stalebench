@@ -1,0 +1,572 @@
+{
+ "id": "doc011",
+ "long": false,
+ "seed": 11,
+ "domain": "undergraduates",
+ "scenario": "bugfix",
+ "detail": {
+  "scenario": "bugfix",
+  "fixed_values": 6
+ },
+ "old": {
+  "n": 71,
+  "n_a": 40,
+  "n_b": 31,
+  "df": 69,
+  "mean_a": 71.97288545623174,
+  "mean_b": 69.68807082253508,
+  "sd_a": 7.772417712976708,
+  "sd_b": 7.990041003544767,
+  "t": 1.213614179181505,
+  "p_t": 0.22903303605772327,
+  "d": 0.2904015791435424,
+  "ci_low": -1.4709757616802013,
+  "ci_high": 6.040605029073511,
+  "r": 0.12364591519884793,
+  "p_r": 0.30427235324425345,
+  "share": 0.5211267605633803
+ },
+ "new": {
+  "n": 71,
+  "n_a": 40,
+  "n_b": 31,
+  "df": 69,
+  "mean_a": 71.97288545623174,
+  "mean_b": 69.68807082253508,
+  "sd_a": 7.772417712976708,
+  "sd_b": 7.990041003544767,
+  "t": 1.213614179181505,
+  "p_t": 0.22903303605772327,
+  "d": 0.2904015791435424,
+  "ci_low": -1.4709757616802013,
+  "ci_high": 6.040605029073511,
+  "r": 0.32921345848063865,
+  "p_r": 0.005057206792579545,
+  "share": 0.4788732394366197
+ },
+ "key_descriptions": {
+  "n": "final sample size (participants)",
+  "n_a": "participants in group A",
+  "n_b": "participants in group B",
+  "df": "degrees of freedom (n - 2), used for both the t-test and the correlation",
+  "mean_a": "mean outcome, group A",
+  "mean_b": "mean outcome, group B",
+  "sd_a": "SD of outcome, group A",
+  "sd_b": "SD of outcome, group B",
+  "t": "t statistic, group A vs. group B",
+  "p_t": "p-value of the t-test",
+  "d": "Cohen's d (pooled SD)",
+  "ci_low": "95% CI of mean difference (A - B), lower bound",
+  "ci_high": "95% CI of mean difference (A - B), upper bound",
+  "r": "Pearson r between predictor and outcome",
+  "p_r": "p-value of the correlation",
+  "share": "proportion of participants above the predictor cut-off (0-1)"
+ },
+ "manuscript": "\\documentclass{article}\n\\begin{document}\n\\begin{abstract}\nWe surveyed 71 undergraduates. Tutored students and control students differed in exam score (M = 72.0 vs. 69.7), and weekly study hours was weakly associated with exam score (r = .12). About 52\\% of participants reported studying more than ten hours per week.\n\\end{abstract}\n\\section{Method}\nData were collected in 2019. The final sample comprised 71 participants (40 tutored students and 31 control students). The exam score was measured with a 12-item questionnaire on a 1--7 scale.\nSignificance was assessed at $\\alpha$ = .05 (two-sided).\n\\section{Results}\nTutored students (M = 71.97, SD = 7.77) were compared with control students (M = 69.69, SD = 7.99), t(69) = 1.21, p = .229, d = 0.29, 95\\% CI [-1.47, 6.04].\nThe difference of 2.28 points was not statistically significant.\nWeekly study hours correlated with exam score, r(69) = .124, p = .304.\nIn total, 52.1\\% of participants reported studying more than ten hours per week.\n\\begin{table}[h]\\centering\n\\begin{tabular}{lrrr}\nGroup & n & M & SD \\\\\nTutored students & 40 & 71.97 & 7.77 \\\\\nControl students & 31 & 69.69 & 7.99 \\\\\n\\end{tabular}\n\\end{table}\n\\section{Discussion}\nTutored students and control students differed by 2.3 points, and weekly study hours was weakly related to exam score (r = .12).\n\\end{document}\n",
+ "manuscript_tagged": "\\documentclass{article}\n\\begin{document}\n\\begin{abstract}\nWe surveyed \\sv{n}{71} undergraduates. Tutored students and control students differed in exam score (M = \\sv{mean_a}{72.0} vs. \\sv{mean_b}{69.7}), and weekly study hours was weakly associated with exam score (r = \\sv{r}{.12}). About \\sv{share}{52}\\% of participants reported studying more than ten hours per week.\n\\end{abstract}\n\\section{Method}\nData were collected in 2019. The final sample comprised \\sv{n}{71} participants (\\sv{n_a}{40} tutored students and \\sv{n_b}{31} control students). The exam score was measured with a 12-item questionnaire on a 1--7 scale.\nSignificance was assessed at $\\alpha$ = .05 (two-sided).\n\\section{Results}\nTutored students (M = \\sv{mean_a}{71.97}, SD = \\sv{sd_a}{7.77}) were compared with control students (M = \\sv{mean_b}{69.69}, SD = \\sv{sd_b}{7.99}), t(\\sv{df}{69}) = \\sv{t}{1.21}, p = \\sv{p_t}{.229}, d = \\sv{d}{0.29}, 95\\% CI [\\sv{ci_low}{-1.47}, \\sv{ci_high}{6.04}].\nThe difference of 2.28 points was not statistically significant.\nWeekly study hours correlated with exam score, r(\\sv{df}{69}) = \\sv{r}{.124}, p = \\sv{p_r}{.304}.\nIn total, \\sv{share}{52.1}\\% of participants reported studying more than ten hours per week.\n\\begin{table}[h]\\centering\n\\begin{tabular}{lrrr}\nGroup & n & M & SD \\\\\nTutored students & \\sv{n_a}{40} & \\sv{mean_a}{71.97} & \\sv{sd_a}{7.77} \\\\\nControl students & \\sv{n_b}{31} & \\sv{mean_b}{69.69} & \\sv{sd_b}{7.99} \\\\\n\\end{tabular}\n\\end{table}\n\\section{Discussion}\nTutored students and control students differed by 2.3 points, and weekly study hours was weakly related to exam score (r = \\sv{r}{.12}).\n\\end{document}\n",
+ "registry": {
+  "n": [
+   {
+    "value": 71,
+    "commit": "old",
+    "source": "analysis.py"
+   }
+  ],
+  "n_a": [
+   {
+    "value": 40,
+    "commit": "old",
+    "source": "analysis.py"
+   }
+  ],
+  "n_b": [
+   {
+    "value": 31,
+    "commit": "old",
+    "source": "analysis.py"
+   }
+  ],
+  "df": [
+   {
+    "value": 69,
+    "commit": "old",
+    "source": "analysis.py"
+   }
+  ],
+  "mean_a": [
+   {
+    "value": 71.97288545623174,
+    "commit": "old",
+    "source": "analysis.py"
+   }
+  ],
+  "mean_b": [
+   {
+    "value": 69.68807082253508,
+    "commit": "old",
+    "source": "analysis.py"
+   }
+  ],
+  "sd_a": [
+   {
+    "value": 7.772417712976708,
+    "commit": "old",
+    "source": "analysis.py"
+   }
+  ],
+  "sd_b": [
+   {
+    "value": 7.990041003544767,
+    "commit": "old",
+    "source": "analysis.py"
+   }
+  ],
+  "t": [
+   {
+    "value": 1.213614179181505,
+    "commit": "old",
+    "source": "analysis.py"
+   }
+  ],
+  "p_t": [
+   {
+    "value": 0.22903303605772327,
+    "commit": "old",
+    "source": "analysis.py"
+   }
+  ],
+  "d": [
+   {
+    "value": 0.2904015791435424,
+    "commit": "old",
+    "source": "analysis.py"
+   }
+  ],
+  "ci_low": [
+   {
+    "value": -1.4709757616802013,
+    "commit": "old",
+    "source": "analysis.py"
+   }
+  ],
+  "ci_high": [
+   {
+    "value": 6.040605029073511,
+    "commit": "old",
+    "source": "analysis.py"
+   }
+  ],
+  "r": [
+   {
+    "value": 0.12364591519884793,
+    "commit": "old",
+    "source": "analysis.py"
+   },
+   {
+    "value": 0.32921345848063865,
+    "commit": "new",
+    "source": "analysis.py"
+   }
+  ],
+  "p_r": [
+   {
+    "value": 0.30427235324425345,
+    "commit": "old",
+    "source": "analysis.py"
+   },
+   {
+    "value": 0.005057206792579545,
+    "commit": "new",
+    "source": "analysis.py"
+   }
+  ],
+  "share": [
+   {
+    "value": 0.5211267605633803,
+    "commit": "old",
+    "source": "analysis.py"
+   },
+   {
+    "value": 0.4788732394366197,
+    "commit": "new",
+    "source": "analysis.py"
+   }
+  ]
+ },
+ "mentions": [
+  {
+   "line": 4,
+   "literal": "71",
+   "new_literal": "71",
+   "key": "n",
+   "category": "integer",
+   "stale": false,
+   "tracked": true,
+   "old_value": 71,
+   "new_value": 71
+  },
+  {
+   "line": 4,
+   "literal": "72.0",
+   "new_literal": "72.0",
+   "key": "mean_a",
+   "category": "rounded",
+   "stale": false,
+   "tracked": true,
+   "old_value": 71.97288545623174,
+   "new_value": 71.97288545623174
+  },
+  {
+   "line": 4,
+   "literal": "69.7",
+   "new_literal": "69.7",
+   "key": "mean_b",
+   "category": "rounded",
+   "stale": false,
+   "tracked": true,
+   "old_value": 69.68807082253508,
+   "new_value": 69.68807082253508
+  },
+  {
+   "line": 4,
+   "literal": "weakly",
+   "new_literal": "moderately",
+   "key": "r",
+   "category": "claim",
+   "stale": true,
+   "tracked": false,
+   "old_value": 0.12364591519884793,
+   "new_value": 0.32921345848063865
+  },
+  {
+   "line": 4,
+   "literal": ".12",
+   "new_literal": ".33",
+   "key": "r",
+   "category": "apa",
+   "stale": true,
+   "tracked": true,
+   "old_value": 0.12364591519884793,
+   "new_value": 0.32921345848063865
+  },
+  {
+   "line": 4,
+   "literal": "52",
+   "new_literal": "48",
+   "key": "share",
+   "category": "percent",
+   "stale": true,
+   "tracked": true,
+   "old_value": 0.5211267605633803,
+   "new_value": 0.4788732394366197
+  },
+  {
+   "line": 7,
+   "literal": "71",
+   "new_literal": "71",
+   "key": "n",
+   "category": "integer",
+   "stale": false,
+   "tracked": true,
+   "old_value": 71,
+   "new_value": 71
+  },
+  {
+   "line": 7,
+   "literal": "40",
+   "new_literal": "40",
+   "key": "n_a",
+   "category": "integer",
+   "stale": false,
+   "tracked": true,
+   "old_value": 40,
+   "new_value": 40
+  },
+  {
+   "line": 7,
+   "literal": "31",
+   "new_literal": "31",
+   "key": "n_b",
+   "category": "integer",
+   "stale": false,
+   "tracked": true,
+   "old_value": 31,
+   "new_value": 31
+  },
+  {
+   "line": 10,
+   "literal": "71.97",
+   "new_literal": "71.97",
+   "key": "mean_a",
+   "category": "full",
+   "stale": false,
+   "tracked": true,
+   "old_value": 71.97288545623174,
+   "new_value": 71.97288545623174
+  },
+  {
+   "line": 10,
+   "literal": "7.77",
+   "new_literal": "7.77",
+   "key": "sd_a",
+   "category": "full",
+   "stale": false,
+   "tracked": true,
+   "old_value": 7.772417712976708,
+   "new_value": 7.772417712976708
+  },
+  {
+   "line": 10,
+   "literal": "69.69",
+   "new_literal": "69.69",
+   "key": "mean_b",
+   "category": "full",
+   "stale": false,
+   "tracked": true,
+   "old_value": 69.68807082253508,
+   "new_value": 69.68807082253508
+  },
+  {
+   "line": 10,
+   "literal": "7.99",
+   "new_literal": "7.99",
+   "key": "sd_b",
+   "category": "full",
+   "stale": false,
+   "tracked": true,
+   "old_value": 7.990041003544767,
+   "new_value": 7.990041003544767
+  },
+  {
+   "line": 10,
+   "literal": "69",
+   "new_literal": "69",
+   "key": "df",
+   "category": "integer",
+   "stale": false,
+   "tracked": true,
+   "old_value": 69,
+   "new_value": 69
+  },
+  {
+   "line": 10,
+   "literal": "1.21",
+   "new_literal": "1.21",
+   "key": "t",
+   "category": "full",
+   "stale": false,
+   "tracked": true,
+   "old_value": 1.213614179181505,
+   "new_value": 1.213614179181505
+  },
+  {
+   "line": 10,
+   "literal": ".229",
+   "new_literal": ".229",
+   "key": "p_t",
+   "category": "apa",
+   "stale": false,
+   "tracked": true,
+   "old_value": 0.22903303605772327,
+   "new_value": 0.22903303605772327
+  },
+  {
+   "line": 10,
+   "literal": "0.29",
+   "new_literal": "0.29",
+   "key": "d",
+   "category": "full",
+   "stale": false,
+   "tracked": true,
+   "old_value": 0.2904015791435424,
+   "new_value": 0.2904015791435424
+  },
+  {
+   "line": 10,
+   "literal": "-1.47",
+   "new_literal": "-1.47",
+   "key": "ci_low",
+   "category": "full",
+   "stale": false,
+   "tracked": true,
+   "old_value": -1.4709757616802013,
+   "new_value": -1.4709757616802013
+  },
+  {
+   "line": 10,
+   "literal": "6.04",
+   "new_literal": "6.04",
+   "key": "ci_high",
+   "category": "full",
+   "stale": false,
+   "tracked": true,
+   "old_value": 6.040605029073511,
+   "new_value": 6.040605029073511
+  },
+  {
+   "line": 11,
+   "literal": "2.28",
+   "new_literal": "2.28",
+   "key": "diff",
+   "category": "derived",
+   "stale": false,
+   "tracked": false,
+   "old_value": 2.284814633696655,
+   "new_value": 2.284814633696655
+  },
+  {
+   "line": 11,
+   "literal": "significant",
+   "new_literal": "not statistically significant",
+   "key": "p_t",
+   "category": "claim",
+   "stale": false,
+   "tracked": false,
+   "old_value": 0.22903303605772327,
+   "new_value": 0.22903303605772327
+  },
+  {
+   "line": 12,
+   "literal": "69",
+   "new_literal": "69",
+   "key": "df",
+   "category": "integer",
+   "stale": false,
+   "tracked": true,
+   "old_value": 69,
+   "new_value": 69
+  },
+  {
+   "line": 12,
+   "literal": ".124",
+   "new_literal": ".329",
+   "key": "r",
+   "category": "apa",
+   "stale": true,
+   "tracked": true,
+   "old_value": 0.12364591519884793,
+   "new_value": 0.32921345848063865
+  },
+  {
+   "line": 12,
+   "literal": ".304",
+   "new_literal": ".005",
+   "key": "p_r",
+   "category": "apa",
+   "stale": true,
+   "tracked": true,
+   "old_value": 0.30427235324425345,
+   "new_value": 0.005057206792579545
+  },
+  {
+   "line": 13,
+   "literal": "52.1",
+   "new_literal": "47.9",
+   "key": "share",
+   "category": "percent",
+   "stale": true,
+   "tracked": true,
+   "old_value": 0.5211267605633803,
+   "new_value": 0.4788732394366197
+  },
+  {
+   "line": 17,
+   "literal": "40",
+   "new_literal": "40",
+   "key": "n_a",
+   "category": "integer",
+   "stale": false,
+   "tracked": true,
+   "old_value": 40,
+   "new_value": 40
+  },
+  {
+   "line": 17,
+   "literal": "71.97",
+   "new_literal": "71.97",
+   "key": "mean_a",
+   "category": "full",
+   "stale": false,
+   "tracked": true,
+   "old_value": 71.97288545623174,
+   "new_value": 71.97288545623174
+  },
+  {
+   "line": 17,
+   "literal": "7.77",
+   "new_literal": "7.77",
+   "key": "sd_a",
+   "category": "full",
+   "stale": false,
+   "tracked": true,
+   "old_value": 7.772417712976708,
+   "new_value": 7.772417712976708
+  },
+  {
+   "line": 18,
+   "literal": "31",
+   "new_literal": "31",
+   "key": "n_b",
+   "category": "integer",
+   "stale": false,
+   "tracked": true,
+   "old_value": 31,
+   "new_value": 31
+  },
+  {
+   "line": 18,
+   "literal": "69.69",
+   "new_literal": "69.69",
+   "key": "mean_b",
+   "category": "full",
+   "stale": false,
+   "tracked": true,
+   "old_value": 69.68807082253508,
+   "new_value": 69.68807082253508
+  },
+  {
+   "line": 18,
+   "literal": "7.99",
+   "new_literal": "7.99",
+   "key": "sd_b",
+   "category": "full",
+   "stale": false,
+   "tracked": true,
+   "old_value": 7.990041003544767,
+   "new_value": 7.990041003544767
+  },
+  {
+   "line": 22,
+   "literal": "2.3",
+   "new_literal": "2.3",
+   "key": "diff",
+   "category": "derived",
+   "stale": false,
+   "tracked": false,
+   "old_value": 2.284814633696655,
+   "new_value": 2.284814633696655
+  },
+  {
+   "line": 22,
+   "literal": "weakly",
+   "new_literal": "moderately",
+   "key": "r",
+   "category": "claim",
+   "stale": true,
+   "tracked": false,
+   "old_value": 0.12364591519884793,
+   "new_value": 0.32921345848063865
+  },
+  {
+   "line": 22,
+   "literal": ".12",
+   "new_literal": ".33",
+   "key": "r",
+   "category": "apa",
+   "stale": true,
+   "tracked": true,
+   "old_value": 0.12364591519884793,
+   "new_value": 0.32921345848063865
+  }
+ ]
+}

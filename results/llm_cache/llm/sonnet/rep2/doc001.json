@@ -1,0 +1,48 @@
+{
+ "id": "doc001",
+ "method": "llm",
+ "model": "sonnet",
+ "rep": 2,
+ "prompt_sha": "b966b868ddea4fbf",
+ "prompt": "A researcher re-ran their analysis. The manuscript below was written from the OLD\nresults and has not been updated yet.\n\n## Results (old -> new)\n| key | meaning | old | new |\n|---|---|---|---|\n| n | final sample size (participants) | 137 | 152 |\n| n_a | participants in group A | 72 | 77 |\n| n_b | participants in group B | 65 | 75 |\n| df | degrees of freedom (n - 2), used for both the t-test and the correlation | 135 | 150 |\n| mean_a | mean outcome, group A | 3.904244 | 3.950039 |\n| mean_b | mean outcome, group B | 3.440066 | 3.467344 |\n| sd_a | SD of outcome, group A | 0.717720 | 0.755716 |\n| sd_b | SD of outcome, group B | 0.631926 | 0.655145 |\n| t | t statistic, group A vs. group B | 3.999082 | 4.203025 |\n| p_t | p-value of the t-test | 0.000104215 | 4.50639e-05 |\n| d | Cohen's d (pooled SD) | 0.684223 | 0.681880 |\n| ci_low | 95% CI of mean difference (A - B), lower bound | 0.234625 | 0.255773 |\n| ci_high | 95% CI of mean difference (A - B), upper bound | 0.693731 | 0.709617 |\n| r | Pearson r between predictor and outcome | 0.205259 | 0.212402 |\n| p_r | p-value of the correlation | 0.016121 | 0.008612 |\n| share | proportion of participants above the predictor cut-off (0-1) | 0.313869 | 0.335526 |\n\n## Manuscript (LaTeX, with line numbers)\nL1: \\documentclass{article}\nL2: \\begin{document}\nL3: \\begin{abstract}\nL4: We surveyed 137 adults. App users and non-users differed in well-being score (M = 3.9 vs. 3.4), and daily step count (thousands) was weakly associated with well-being score (r = .21). About 31\\% of participants reported walking more than 8,000 steps per day.\nL5: \\end{abstract}\nL6: \\section{Method}\nL7: Data were collected in 2019. The final sample comprised 137 participants (72 app users and 65 non-users). The well-being score was measured with a 12-item questionnaire on a 1--7 scale.\nL8: Significance was assessed at $\\alpha$ = .05 (two-sided).\nL9: \\section{Results}\nL10: App users (M = 3.90, SD = 0.72) were compared with non-users (M = 3.44, SD = 0.63), t(135) = 4.00, p < .001, d = 0.68, 95\\% CI [0.23, 0.69].\nL11: The difference of 0.46 points was statistically significant.\nL12: Daily step count (thousands) correlated with well-being score, r(135) = .205, p = .016.\nL13: In total, 31.4\\% of participants reported walking more than 8,000 steps per day.\nL14: \\begin{table}[h]\\centering\nL15: \\begin{tabular}{lrrr}\nL16: Group & n & M & SD \\\\\nL17: App users & 72 & 3.90 & 0.72 \\\\\nL18: Non-users & 65 & 3.44 & 0.63 \\\\\nL19: \\end{tabular}\nL20: \\end{table}\nL21: \\section{Discussion}\nL22: App users and non-users differed by 0.5 points, and daily step count (thousands) was weakly related to well-being score (r = .21).\nL23: This is in line with the r = .46 reported in a prior meta-analysis \\cite{prior}.\nL24: \\end{document}\n\n## Task\nList every place in the manuscript whose text must change because of the re-analysis:\n- numbers that report a result, in any form (rounded, percentages, APA style such as .41,\n  numbers inside parentheses or tables, values computed from the results);\n- words whose truth depends on the numbers (e.g. \"significant\", \"strongly\").\nDo NOT list text that would still be printed the same way with the new results at the\nprecision used in the text. Do not list numbers that are not results of this analysis.\n\nReturn a JSON array only, one object per place, in this form:\n[{\"line\": 12, \"text\": \"<the old number or word exactly as written>\", \"new\": \"<replacement>\"}]\nReturn [] if nothing needs to change.",
+ "result": "[\n{\"line\":4,\"text\":\"137\",\"new\":\"152\"},\n{\"line\":4,\"text\":\"3.9\",\"new\":\"4.0\"},\n{\"line\":4,\"text\":\"3.4\",\"new\":\"3.5\"},\n{\"line\":4,\"text\":\"31\\\\%\",\"new\":\"34\\\\%\"},\n{\"line\":7,\"text\":\"137\",\"new\":\"152\"},\n{\"line\":7,\"text\":\"72\",\"new\":\"77\"},\n{\"line\":7,\"text\":\"65\",\"new\":\"75\"},\n{\"line\":10,\"text\":\"3.90\",\"new\":\"3.95\"},\n{\"line\":10,\"text\":\"0.72\",\"new\":\"0.76\"},\n{\"line\":10,\"text\":\"3.44\",\"new\":\"3.47\"},\n{\"line\":10,\"text\":\"0.63\",\"new\":\"0.66\"},\n{\"line\":10,\"text\":\"135\",\"new\":\"150\"},\n{\"line\":10,\"text\":\"4.00\",\"new\":\"4.20\"},\n{\"line\":10,\"text\":\"0.23\",\"new\":\"0.26\"},\n{\"line\":10,\"text\":\"0.69\",\"new\":\"0.71\"},\n{\"line\":11,\"text\":\"0.46\",\"new\":\"0.48\"},\n{\"line\":12,\"text\":\"135\",\"new\":\"150\"},\n{\"line\":12,\"text\":\".205\",\"new\":\".212\"},\n{\"line\":12,\"text\":\".016\",\"new\":\".009\"},\n{\"line\":13,\"text\":\"31.4\\\\%\",\"new\":\"33.6\\\\%\"},\n{\"line\":17,\"text\":\"72\",\"new\":\"77\"},\n{\"line\":17,\"text\":\"3.90\",\"new\":\"3.95\"},\n{\"line\":17,\"text\":\"0.72\",\"new\":\"0.76\"},\n{\"line\":18,\"text\":\"65\",\"new\":\"75\"},\n{\"line\":18,\"text\":\"3.44\",\"new\":\"3.47\"},\n{\"line\":18,\"text\":\"0.63\",\"new\":\"0.66\"}\n]",
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2192,
+  "cache_read_input_tokens": 1469,
+  "output_tokens": 1144,
+  "output_tokens_details": {
+   "thinking_tokens": 573
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 2192,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 1144,
+    "cache_read_input_tokens": 1469,
+    "cache_creation_input_tokens": 2192,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 2192
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "cost_usd": 0.0203589,
+ "seconds": 7.7,
+ "model_usage": [
+  "claude-sonnet-5-5"
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "id": "doc054",
+ "method": "hybrid",
+ "model": "sonnet",
+ "prompt_sha": "24ce8e6f484be1f9",
+ "prompt": "A researcher re-ran their analysis. The manuscript below was written from the OLD\nresults and has not been updated yet.\n\n## Results (old -> new)\n| key | meaning | old | new |\n|---|---|---|---|\n| n | final sample size (participants) | 87 | 96 |\n| n_a | participants in group A | 42 | 46 |\n| n_b | participants in group B | 45 | 50 |\n| df | degrees of freedom (n - 2), used for both the t-test and the correlation | 85 | 94 |\n| mean_a | mean outcome, group A | 3.810383 | 3.878734 |\n| mean_b | mean outcome, group B | 3.460998 | 3.394831 |\n| sd_a | SD of outcome, group A | 0.847239 | 0.927722 |\n| sd_b | SD of outcome, group B | 0.822250 | 0.822600 |\n| t | t statistic, group A vs. group B | 1.951656 | 2.708483 |\n| p_t | p-value of the t-test | 0.054272 | 0.008031 |\n| d | Cohen's d (pooled SD) | 0.418728 | 0.553347 |\n| ci_low | 95% CI of mean difference (A - B), lower bound | -0.006554 | 0.129166 |\n| ci_high | 95% CI of mean difference (A - B), upper bound | 0.705325 | 0.838642 |\n| r | Pearson r between predictor and outcome | 0.087405 | 0.060272 |\n| p_r | p-value of the correlation | 0.420815 | 0.559669 |\n| share | proportion of participants above the predictor cut-off (0-1) | 0.379310 | 0.385417 |\n\n## Manuscript (LaTeX, with line numbers)\nL1: \\documentclass{article}\nL2: \\begin{document}\nL3: \\begin{abstract}\nL4: We surveyed 87 adults. App users and non-users differed in well-being score (M = 3.8 vs. 3.5), and daily step count (thousands) was weakly associated with well-being score (r = .09). About 38\\% of participants reported walking more than 8,000 steps per day.\nL5: \\end{abstract}\nL6: \\section{Method}\nL7: Data were collected in 2025. The final sample comprised 87 participants (42 app users and 45 non-users). The well-being score was measured with a 12-item questionnaire on a 1--7 scale.\nL8: Significance was assessed at $\\alpha$ = .05 (two-sided).\nL9: \\section{Results}\nL10: App users (M = 3.81, SD = 0.85) were compared with non-users (M = 3.46, SD = 0.82), t(85) = 1.95, p = .054, d = 0.42, 95\\% CI [-0.01, 0.71].\nL11: The difference of 0.35 points was not statistically significant.\nL12: Daily step count (thousands) correlated with well-being score, r(85) = .087, p = .421.\nL13: In total, 37.9\\% of participants reported walking more than 8,000 steps per day.\nL14: \\begin{table}[h]\\centering\nL15: \\begin{tabular}{lrrr}\nL16: Group & n & M & SD \\\\\nL17: App users & 42 & 3.81 & 0.85 \\\\\nL18: Non-users & 45 & 3.46 & 0.82 \\\\\nL19: \\end{tabular}\nL20: \\end{table}\nL21: \\section{Discussion}\nL22: App users and non-users differed by 0.3 points, and daily step count (thousands) was weakly related to well-being score (r = .09).\nL23: This is in line with the r = .09 reported in a prior meta-analysis \\cite{prior}.\nL24: \\end{document}\n\n## Output of a deterministic checker (stalecheck --scan)\nstalecheck matches decimal and percent numbers in the text against the old and new values\nof each result, at the precision printed. It does not look at integers, at numbers computed\nfrom results, or at wording, and it may flag a number that only coincidentally equals an\nold value. Its candidates (line: text -> suggested new text):\n- L4: 3.8 -> 3.9 (mean_a)\n- L4: 3.5 -> 3.4 (mean_b)\n- L4: .09 -> .06 (r)\n- L4: 38\\% -> 39\\% (share)\n- L8: .05 -> .01 (p_t)\n- L10: 3.81 -> 3.88 (mean_a)\n- L10: 0.85 -> 0.93 (sd_a)\n- L10: 3.46 -> 3.39 (mean_b)\n- L10: 1.95 -> 2.71 (t)\n- L10: .054 -> .008 (p_t)\n- L10: 0.42 -> ? (d, p_r)\n- L10: -0.01 -> 0.13 (ci_low)\n- L10: 0.71 -> 0.84 (ci_high)\n- L12: .087 -> .060 (r)\n- L12: .421 -> .560 (p_r)\n- L13: 37.9\\% -> 38.5\\% (share)\n- L17: 3.81 -> 3.88 (mean_a)\n- L17: 0.85 -> 0.93 (sd_a)\n- L18: 3.46 -> 3.39 (mean_b)\n- L22: .09 -> .06 (r)\n- L23: .09 -> .06 (r)\nVerify these candidates and find anything it missed.\n\n## Task\nList every place in the manuscript whose text must change because of the re-analysis:\n- numbers that report a result, in any form (rounded, percentages, APA style such as .41,\n  numbers inside parentheses or tables, values computed from the results);\n- words whose truth depends on the numbers (e.g. \"significant\", \"strongly\").\nDo NOT list text that would still be printed the same way with the new results at the\nprecision used in the text. Do not list numbers that are not results of this analysis.\n\nReturn a JSON array only, one object per place, in this form:\n[{\"line\": 12, \"text\": \"<the old number or word exactly as written>\", \"new\": \"<replacement>\"}]\nReturn [] if nothing needs to change.",
+ "result": "[\n{\"line\":4,\"text\":\"87\",\"new\":\"96\"},\n{\"line\":4,\"text\":\"3.8\",\"new\":\"3.9\"},\n{\"line\":4,\"text\":\"3.5\",\"new\":\"3.4\"},\n{\"line\":4,\"text\":\".09\",\"new\":\".06\"},\n{\"line\":4,\"text\":\"38\\\\%\",\"new\":\"39\\\\%\"},\n{\"line\":7,\"text\":\"87\",\"new\":\"96\"},\n{\"line\":7,\"text\":\"42\",\"new\":\"46\"},\n{\"line\":7,\"text\":\"45\",\"new\":\"50\"},\n{\"line\":10,\"text\":\"3.81\",\"new\":\"3.88\"},\n{\"line\":10,\"text\":\"0.85\",\"new\":\"0.93\"},\n{\"line\":10,\"text\":\"3.46\",\"new\":\"3.39\"},\n{\"line\":10,\"text\":\"t(85)\",\"new\":\"t(94)\"},\n{\"line\":10,\"text\":\"1.95\",\"new\":\"2.71\"},\n{\"line\":10,\"text\":\".054\",\"new\":\".008\"},\n{\"line\":10,\"text\":\"0.42\",\"new\":\"0.55\"},\n{\"line\":10,\"text\":\"-0.01\",\"new\":\"0.13\"},\n{\"line\":10,\"text\":\"0.71\",\"new\":\"0.84\"},\n{\"line\":11,\"text\":\"0.35\",\"new\":\"0.48\"},\n{\"line\":11,\"text\":\"not statistically significant\",\"new\":\"statistically significant\"},\n{\"line\":12,\"text\":\"r(85)\",\"new\":\"r(94)\"},\n{\"line\":12,\"text\":\".087\",\"new\":\".060\"},\n{\"line\":12,\"text\":\".421\",\"new\":\".560\"},\n{\"line\":13,\"text\":\"37.9\\\\%\",\"new\":\"38.5\\\\%\"},\n{\"line\":17,\"text\":\"42\",\"new\":\"46\"},\n{\"line\":17,\"text\":\"3.81\",\"new\":\"3.88\"},\n{\"line\":17,\"text\":\"0.85\",\"new\":\"0.93\"},\n{\"line\":18,\"text\":\"45\",\"new\":\"50\"},\n{\"line\":18,\"text\":\"3.46\",\"new\":\"3.39\"},\n{\"line\":22,\"text\":\"0.3\",\"new\":\"0.5\"},\n{\"line\":22,\"text\":\".09\",\"new\":\".06\"}\n]",
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2756,
+  "cache_read_input_tokens": 1469,
+  "output_tokens": 1285,
+  "output_tokens_details": {
+   "thinking_tokens": 616
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 2756,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 1285,
+    "cache_read_input_tokens": 1469,
+    "cache_creation_input_tokens": 2756,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 2756
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "cost_usd": 0.024024900000000002,
+ "seconds": 8.6,
+ "model_usage": [
+  "claude-sonnet-5-5"
+ ]
+}

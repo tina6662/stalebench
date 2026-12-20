@@ -1,0 +1,47 @@
+{
+ "id": "doc041",
+ "method": "llm",
+ "model": "sonnet",
+ "prompt_sha": "e6ef326c9fba6c07",
+ "prompt": "A researcher re-ran their analysis. The manuscript below was written from the OLD\nresults and has not been updated yet.\n\n## Results (old -> new)\n| key | meaning | old | new |\n|---|---|---|---|\n| n | final sample size (participants) | 212 | 232 |\n| n_a | participants in group A | 118 | 128 |\n| n_b | participants in group B | 94 | 104 |\n| df | degrees of freedom (n - 2), used for both the t-test and the correlation | 210 | 230 |\n| mean_a | mean outcome, group A | 15.608750 | 15.565086 |\n| mean_b | mean outcome, group B | 14.237020 | 14.180313 |\n| sd_a | SD of outcome, group A | 3.226513 | 3.335450 |\n| sd_b | SD of outcome, group B | 3.138387 | 3.118610 |\n| t | t statistic, group A vs. group B | 3.112549 | 3.237372 |\n| p_t | p-value of the t-test | 0.002113 | 0.001384 |\n| d | Cohen's d (pooled SD) | 0.430308 | 0.427381 |\n| ci_low | 95% CI of mean difference (A - B), lower bound | 0.502948 | 0.541971 |\n| ci_high | 95% CI of mean difference (A - B), upper bound | 2.240510 | 2.227574 |\n| r | Pearson r between predictor and outcome | 0.167070 | 0.181124 |\n| p_r | p-value of the correlation | 0.014878 | 0.005661 |\n| share | proportion of participants above the predictor cut-off (0-1) | 0.608491 | 0.594828 |\n\n## Manuscript (LaTeX, with line numbers)\nL1: \\documentclass{article}\nL2: \\begin{document}\nL3: \\begin{abstract}\nL4: We surveyed 212 nurses. Day-shift nurses and night-shift nurses differed in sleep-quality score (M = 15.6 vs. 14.2), and years of experience was weakly associated with sleep-quality score (r = .17). About 61\\% of participants reported more than five years of experience.\nL5: \\end{abstract}\nL6: \\section{Method}\nL7: Data were collected in 2023. The final sample comprised 212 participants (118 day-shift nurses and 94 night-shift nurses). The sleep-quality score was measured with a 12-item questionnaire on a 1--7 scale.\nL8: Significance was assessed at $\\alpha$ = .05 (two-sided).\nL9: \\section{Results}\nL10: Day-shift nurses (M = 15.61, SD = 3.23) were compared with night-shift nurses (M = 14.24, SD = 3.14), t(210) = 3.11, p = .002, d = 0.43, 95\\% CI [0.50, 2.24].\nL11: The difference of 1.37 points was statistically significant.\nL12: Years of experience correlated with sleep-quality score, r(210) = .167, p = .015.\nL13: In total, 60.8\\% of participants reported more than five years of experience.\nL14: \\begin{table}[h]\\centering\nL15: \\begin{tabular}{lrrr}\nL16: Group & n & M & SD \\\\\nL17: Day-shift nurses & 118 & 15.61 & 3.23 \\\\\nL18: Night-shift nurses & 94 & 14.24 & 3.14 \\\\\nL19: \\end{tabular}\nL20: \\end{table}\nL21: \\section{Discussion}\nL22: Day-shift nurses and night-shift nurses differed by 1.4 points, and years of experience was weakly related to sleep-quality score (r = .17).\nL23: This is in line with the r = .17 reported in a prior meta-analysis \\cite{prior}.\nL24: \\end{document}\n\n## Task\nList every place in the manuscript whose text must change because of the re-analysis:\n- numbers that report a result, in any form (rounded, percentages, APA style such as .41,\n  numbers inside parentheses or tables, values computed from the results);\n- words whose truth depends on the numbers (e.g. \"significant\", \"strongly\").\nDo NOT list text that would still be printed the same way with the new results at the\nprecision used in the text. Do not list numbers that are not results of this analysis.\n\nReturn a JSON array only, one object per place, in this form:\n[{\"line\": 12, \"text\": \"<the old number or word exactly as written>\", \"new\": \"<replacement>\"}]\nReturn [] if nothing needs to change.",
+ "result": "[\n{\"line\":4,\"text\":\"212\",\"new\":\"232\"},\n{\"line\":4,\"text\":\"r = .17\",\"new\":\"r = .18\"},\n{\"line\":4,\"text\":\"61\\\\%\",\"new\":\"59\\\\%\"},\n{\"line\":7,\"text\":\"212\",\"new\":\"232\"},\n{\"line\":7,\"text\":\"118\",\"new\":\"128\"},\n{\"line\":7,\"text\":\"94\",\"new\":\"104\"},\n{\"line\":10,\"text\":\"M = 15.61\",\"new\":\"M = 15.57\"},\n{\"line\":10,\"text\":\"SD = 3.23\",\"new\":\"SD = 3.34\"},\n{\"line\":10,\"text\":\"M = 14.24\",\"new\":\"M = 14.18\"},\n{\"line\":10,\"text\":\"SD = 3.14\",\"new\":\"SD = 3.12\"},\n{\"line\":10,\"text\":\"t(210) = 3.11\",\"new\":\"t(230) = 3.24\"},\n{\"line\":10,\"text\":\"p = .002\",\"new\":\"p = .001\"},\n{\"line\":10,\"text\":\"[0.50, 2.24]\",\"new\":\"[0.54, 2.23]\"},\n{\"line\":11,\"text\":\"1.37\",\"new\":\"1.38\"},\n{\"line\":12,\"text\":\"r(210) = .167\",\"new\":\"r(230) = .181\"},\n{\"line\":12,\"text\":\"p = .015\",\"new\":\"p = .006\"},\n{\"line\":13,\"text\":\"60.8\\\\%\",\"new\":\"59.5\\\\%\"},\n{\"line\":17,\"text\":\"118\",\"new\":\"128\"},\n{\"line\":17,\"text\":\"15.61\",\"new\":\"15.57\"},\n{\"line\":17,\"text\":\"3.23\",\"new\":\"3.34\"},\n{\"line\":18,\"text\":\"94\",\"new\":\"104\"},\n{\"line\":18,\"text\":\"14.24\",\"new\":\"14.18\"},\n{\"line\":18,\"text\":\"3.14\",\"new\":\"3.12\"},\n{\"line\":22,\"text\":\"r = .17\",\"new\":\"r = .18\"}\n]",
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2226,
+  "cache_read_input_tokens": 1469,
+  "output_tokens": 1250,
+  "output_tokens_details": {
+   "thinking_tokens": 639
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 2226,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 1250,
+    "cache_read_input_tokens": 1469,
+    "cache_creation_input_tokens": 2226,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 2226
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "cost_usd": 0.021554900000000002,
+ "seconds": 8.5,
+ "model_usage": [
+  "claude-sonnet-5-5"
+ ]
+}

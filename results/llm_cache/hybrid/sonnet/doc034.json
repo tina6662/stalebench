@@ -1,0 +1,47 @@
+{
+ "id": "doc034",
+ "method": "hybrid",
+ "model": "sonnet",
+ "prompt_sha": "150ac6f7530f303c",
+ "prompt": "A researcher re-ran their analysis. The manuscript below was written from the OLD\nresults and has not been updated yet.\n\n## Results (old -> new)\n| key | meaning | old | new |\n|---|---|---|---|\n| n | final sample size (participants) | 50 | 50 |\n| n_a | participants in group A | 29 | 29 |\n| n_b | participants in group B | 21 | 21 |\n| df | degrees of freedom (n - 2), used for both the t-test and the correlation | 48 | 48 |\n| mean_a | mean outcome, group A | 71.050352 | 71.050352 |\n| mean_b | mean outcome, group B | 67.667488 | 67.667488 |\n| sd_a | SD of outcome, group A | 7.474520 | 7.474520 |\n| sd_b | SD of outcome, group B | 9.442731 | 9.442731 |\n| t | t statistic, group A vs. group B | 1.413712 | 1.413712 |\n| p_t | p-value of the t-test | 0.163900 | 0.163900 |\n| d | Cohen's d (pooled SD) | 0.405077 | 0.405077 |\n| ci_low | 95% CI of mean difference (A - B), lower bound | -1.428375 | -1.428375 |\n| ci_high | 95% CI of mean difference (A - B), upper bound | 8.194104 | 8.194104 |\n| r | Pearson r between predictor and outcome | 0.200013 | 0.249178 |\n| p_r | p-value of the correlation | 0.163724 | 0.080979 |\n| share | proportion of participants above the predictor cut-off (0-1) | 0.400000 | 0.380000 |\n\n## Manuscript (LaTeX, with line numbers)\nL1: \\documentclass{article}\nL2: \\begin{document}\nL3: \\begin{abstract}\nL4: We surveyed 50 undergraduates. Tutored students and control students differed in exam score (M = 71.1 vs. 67.7), and weekly study hours was weakly associated with exam score (r = .20). About 40\\% of participants reported studying more than ten hours per week.\nL5: \\end{abstract}\nL6: \\section{Method}\nL7: Data were collected in 2022. The final sample comprised 50 participants (29 tutored students and 21 control students). The exam score was measured with a 12-item questionnaire on a 1--7 scale.\nL8: Significance was assessed at $\\alpha$ = .05 (two-sided).\nL9: \\section{Results}\nL10: Tutored students (M = 71.05, SD = 7.47) were compared with control students (M = 67.67, SD = 9.44), t(48) = 1.41, p = .164, d = 0.41, 95\\% CI [-1.43, 8.19].\nL11: The difference of 3.38 points was not statistically significant.\nL12: Weekly study hours correlated with exam score, r(48) = .200, p = .164.\nL13: In total, 40.0\\% of participants reported studying more than ten hours per week.\nL14: \\begin{table}[h]\\centering\nL15: \\begin{tabular}{lrrr}\nL16: Group & n & M & SD \\\\\nL17: Tutored students & 29 & 71.05 & 7.47 \\\\\nL18: Control students & 21 & 67.67 & 9.44 \\\\\nL19: \\end{tabular}\nL20: \\end{table}\nL21: \\section{Discussion}\nL22: Tutored students and control students differed by 3.4 points, and weekly study hours was weakly related to exam score (r = .20).\nL23: This is in line with the r = .20 reported in a prior meta-analysis \\cite{prior}.\nL24: \\end{document}\n\n## Output of a deterministic checker (stalecheck --scan)\nstalecheck matches decimal and percent numbers in the text against the old and new values\nof each result, at the precision printed. It does not look at integers, at numbers computed\nfrom results, or at wording, and it may flag a number that only coincidentally equals an\nold value. Its candidates (line: text -> suggested new text):\n- L4: .20 -> .25 (r)\n- L4: 40\\% -> 38\\% (share)\n- L12: .200 -> .249 (r)\n- L13: 40.0\\% -> 38.0\\% (share)\n- L22: .20 -> .25 (r)\n- L23: .20 -> .25 (r)\nVerify these candidates and find anything it missed.\n\n## Task\nList every place in the manuscript whose text must change because of the re-analysis:\n- numbers that report a result, in any form (rounded, percentages, APA style such as .41,\n  numbers inside parentheses or tables, values computed from the results);\n- words whose truth depends on the numbers (e.g. \"significant\", \"strongly\").\nDo NOT list text that would still be printed the same way with the new results at the\nprecision used in the text. Do not list numbers that are not results of this analysis.\n\nReturn a JSON array only, one object per place, in this form:\n[{\"line\": 12, \"text\": \"<the old number or word exactly as written>\", \"new\": \"<replacement>\"}]\nReturn [] if nothing needs to change.",
+ "result": "[{\"line\":4,\"text\":\".20\",\"new\":\".25\"},{\"line\":4,\"text\":\"40\\\\%\",\"new\":\"38\\\\%\"},{\"line\":12,\"text\":\".200\",\"new\":\".249\"},{\"line\":12,\"text\":\".164\",\"new\":\".081\"},{\"line\":13,\"text\":\"40.0\\\\%\",\"new\":\"38.0\\\\%\"},{\"line\":22,\"text\":\".20\",\"new\":\".25\"}]",
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2423,
+  "cache_read_input_tokens": 1469,
+  "output_tokens": 391,
+  "output_tokens_details": {
+   "thinking_tokens": 263
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 2423,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 391,
+    "cache_read_input_tokens": 1469,
+    "cache_creation_input_tokens": 2423,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 2423
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "cost_usd": 0.013752899999999998,
+ "seconds": 4.5,
+ "model_usage": [
+  "claude-sonnet-5-5"
+ ]
+}

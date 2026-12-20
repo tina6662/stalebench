@@ -1,0 +1,47 @@
+{
+ "id": "doc004",
+ "method": "llm",
+ "model": "sonnet",
+ "prompt_sha": "925508322b7ed11c",
+ "prompt": "A researcher re-ran their analysis. The manuscript below was written from the OLD\nresults and has not been updated yet.\n\n## Results (old -> new)\n| key | meaning | old | new |\n|---|---|---|---|\n| n | final sample size (participants) | 210 | 199 |\n| n_a | participants in group A | 107 | 101 |\n| n_b | participants in group B | 103 | 98 |\n| df | degrees of freedom (n - 2), used for both the t-test and the correlation | 208 | 197 |\n| mean_a | mean outcome, group A | 15.236103 | 15.293362 |\n| mean_b | mean outcome, group B | 13.841067 | 13.982768 |\n| sd_a | SD of outcome, group A | 3.084163 | 3.012215 |\n| sd_b | SD of outcome, group B | 3.378104 | 3.241384 |\n| t | t statistic, group A vs. group B | 3.127246 | 2.955738 |\n| p_t | p-value of the t-test | 0.002017 | 0.003500 |\n| d | Cohen's d (pooled SD) | 0.431679 | 0.419101 |\n| ci_low | 95% CI of mean difference (A - B), lower bound | 0.515597 | 0.436161 |\n| ci_high | 95% CI of mean difference (A - B), upper bound | 2.274475 | 2.185026 |\n| r | Pearson r between predictor and outcome | 0.530425 | 0.568536 |\n| p_r | p-value of the correlation | 1.23143e-16 | 1.96411e-18 |\n| share | proportion of participants above the predictor cut-off (0-1) | 0.723810 | 0.728643 |\n\n## Manuscript (LaTeX, with line numbers)\nL1: \\documentclass{article}\nL2: \\begin{document}\nL3: \\begin{abstract}\nL4: We surveyed 210 nurses. Day-shift nurses and night-shift nurses differed in sleep-quality score (M = 15.2 vs. 13.8), and years of experience was strongly associated with sleep-quality score (r = .53). About 72\\% of participants reported more than five years of experience.\nL5: \\end{abstract}\nL6: \\section{Method}\nL7: Data were collected in 2022. The final sample comprised 210 participants (107 day-shift nurses and 103 night-shift nurses). The sleep-quality score was measured with a 12-item questionnaire on a 1--7 scale.\nL8: Significance was assessed at $\\alpha$ = .05 (two-sided).\nL9: \\section{Results}\nL10: Day-shift nurses (M = 15.24, SD = 3.08) were compared with night-shift nurses (M = 13.84, SD = 3.38), t(208) = 3.13, p = .002, d = 0.43, 95\\% CI [0.52, 2.27].\nL11: The difference of 1.40 points was statistically significant.\nL12: Years of experience correlated with sleep-quality score, r(208) = .530, p < .001.\nL13: In total, 72.4\\% of participants reported more than five years of experience.\nL14: \\begin{table}[h]\\centering\nL15: \\begin{tabular}{lrrr}\nL16: Group & n & M & SD \\\\\nL17: Day-shift nurses & 107 & 15.24 & 3.08 \\\\\nL18: Night-shift nurses & 103 & 13.84 & 3.38 \\\\\nL19: \\end{tabular}\nL20: \\end{table}\nL21: \\section{Discussion}\nL22: Day-shift nurses and night-shift nurses differed by 1.4 points, and years of experience was strongly related to sleep-quality score (r = .53).\nL23: \\end{document}\n\n## Task\nList every place in the manuscript whose text must change because of the re-analysis:\n- numbers that report a result, in any form (rounded, percentages, APA style such as .41,\n  numbers inside parentheses or tables, values computed from the results);\n- words whose truth depends on the numbers (e.g. \"significant\", \"strongly\").\nDo NOT list text that would still be printed the same way with the new results at the\nprecision used in the text. Do not list numbers that are not results of this analysis.\n\nReturn a JSON array only, one object per place, in this form:\n[{\"line\": 12, \"text\": \"<the old number or word exactly as written>\", \"new\": \"<replacement>\"}]\nReturn [] if nothing needs to change.",
+ "result": "[\n{\"line\":4,\"text\":\"210\",\"new\":\"199\"},\n{\"line\":4,\"text\":\"15.2\",\"new\":\"15.3\"},\n{\"line\":4,\"text\":\"13.8\",\"new\":\"14.0\"},\n{\"line\":4,\"text\":\".53\",\"new\":\".57\"},\n{\"line\":4,\"text\":\"72\\\\%\",\"new\":\"73\\\\%\"},\n{\"line\":7,\"text\":\"210\",\"new\":\"199\"},\n{\"line\":7,\"text\":\"107\",\"new\":\"101\"},\n{\"line\":7,\"text\":\"103\",\"new\":\"98\"},\n{\"line\":10,\"text\":\"15.24\",\"new\":\"15.29\"},\n{\"line\":10,\"text\":\"3.08\",\"new\":\"3.01\"},\n{\"line\":10,\"text\":\"13.84\",\"new\":\"13.98\"},\n{\"line\":10,\"text\":\"3.38\",\"new\":\"3.24\"},\n{\"line\":10,\"text\":\"t(208)\",\"new\":\"t(197)\"},\n{\"line\":10,\"text\":\"3.13\",\"new\":\"2.96\"},\n{\"line\":10,\"text\":\".002\",\"new\":\".004\"},\n{\"line\":10,\"text\":\"0.43\",\"new\":\"0.42\"},\n{\"line\":10,\"text\":\"0.52\",\"new\":\"0.44\"},\n{\"line\":10,\"text\":\"2.27\",\"new\":\"2.19\"},\n{\"line\":11,\"text\":\"1.40\",\"new\":\"1.31\"},\n{\"line\":12,\"text\":\"r(208)\",\"new\":\"r(197)\"},\n{\"line\":12,\"text\":\".530\",\"new\":\".569\"},\n{\"line\":13,\"text\":\"72.4\\\\%\",\"new\":\"72.9\\\\%\"},\n{\"line\":17,\"text\":\"107\",\"new\":\"101\"},\n{\"line\":17,\"text\":\"15.24\",\"new\":\"15.29\"},\n{\"line\":17,\"text\":\"3.08\",\"new\":\"3.01\"},\n{\"line\":18,\"text\":\"103\",\"new\":\"98\"},\n{\"line\":18,\"text\":\"13.84\",\"new\":\"13.98\"},\n{\"line\":18,\"text\":\"3.38\",\"new\":\"3.24\"},\n{\"line\":22,\"text\":\"1.4\",\"new\":\"1.3\"},\n{\"line\":22,\"text\":\".53\",\"new\":\".57\"}\n]",
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 5435,
+  "cache_read_input_tokens": 34824,
+  "output_tokens": 1231,
+  "output_tokens_details": {
+   "thinking_tokens": 564
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 5435,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 1231,
+    "cache_read_input_tokens": 34824,
+    "cache_creation_input_tokens": 5435,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 5435
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "cost_usd": 0.0375364,
+ "seconds": 10.0,
+ "model_usage": [
+  "claude-sonnet-5-5"
+ ]
+}

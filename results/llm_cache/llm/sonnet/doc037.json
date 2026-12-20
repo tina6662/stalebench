@@ -1,0 +1,47 @@
+{
+ "id": "doc037",
+ "method": "llm",
+ "model": "sonnet",
+ "prompt_sha": "c4dfe80a5545e524",
+ "prompt": "A researcher re-ran their analysis. The manuscript below was written from the OLD\nresults and has not been updated yet.\n\n## Results (old -> new)\n| key | meaning | old | new |\n|---|---|---|---|\n| n | final sample size (participants) | 169 | 165 |\n| n_a | participants in group A | 78 | 77 |\n| n_b | participants in group B | 91 | 88 |\n| df | degrees of freedom (n - 2), used for both the t-test and the correlation | 167 | 163 |\n| mean_a | mean outcome, group A | 71.554591 | 71.795334 |\n| mean_b | mean outcome, group B | 66.204628 | 66.132326 |\n| sd_a | SD of outcome, group A | 9.611276 | 9.434615 |\n| sd_b | SD of outcome, group B | 9.115082 | 9.099593 |\n| t | t statistic, group A vs. group B | 3.709341 | 3.920191 |\n| p_t | p-value of the t-test | 0.000282582 | 0.000130031 |\n| d | Cohen's d (pooled SD) | 0.572364 | 0.611734 |\n| ci_low | 95% CI of mean difference (A - B), lower bound | 2.502483 | 2.810515 |\n| ci_high | 95% CI of mean difference (A - B), upper bound | 8.197445 | 8.515501 |\n| r | Pearson r between predictor and outcome | 0.241829 | 0.253763 |\n| p_r | p-value of the correlation | 0.001537 | 0.001006 |\n| share | proportion of participants above the predictor cut-off (0-1) | 0.390533 | 0.393939 |\n\n## Manuscript (LaTeX, with line numbers)\nL1: \\documentclass{article}\nL2: \\begin{document}\nL3: \\begin{abstract}\nL4: We surveyed 169 undergraduates. Tutored students and control students differed in exam score (M = 71.6 vs. 66.2), and weekly study hours was weakly associated with exam score (r = .24). About 39\\% of participants reported studying more than ten hours per week.\nL5: \\end{abstract}\nL6: \\section{Method}\nL7: Data were collected in 2024. The final sample comprised 169 participants (78 tutored students and 91 control students). The exam score was measured with a 12-item questionnaire on a 1--7 scale.\nL8: Significance was assessed at $\\alpha$ = .05 (two-sided).\nL9: \\section{Results}\nL10: Tutored students (M = 71.55, SD = 9.61) were compared with control students (M = 66.20, SD = 9.12), t(167) = 3.71, p < .001, d = 0.57, 95\\% CI [2.50, 8.20].\nL11: The difference of 5.35 points was statistically significant.\nL12: Weekly study hours correlated with exam score, r(167) = .242, p = .002.\nL13: In total, 39.1\\% of participants reported studying more than ten hours per week.\nL14: \\begin{table}[h]\\centering\nL15: \\begin{tabular}{lrrr}\nL16: Group & n & M & SD \\\\\nL17: Tutored students & 78 & 71.55 & 9.61 \\\\\nL18: Control students & 91 & 66.20 & 9.12 \\\\\nL19: \\end{tabular}\nL20: \\end{table}\nL21: \\section{Discussion}\nL22: Tutored students and control students differed by 5.3 points, and weekly study hours was weakly related to exam score (r = .24).\nL23: \\end{document}\n\n## Task\nList every place in the manuscript whose text must change because of the re-analysis:\n- numbers that report a result, in any form (rounded, percentages, APA style such as .41,\n  numbers inside parentheses or tables, values computed from the results);\n- words whose truth depends on the numbers (e.g. \"significant\", \"strongly\").\nDo NOT list text that would still be printed the same way with the new results at the\nprecision used in the text. Do not list numbers that are not results of this analysis.\n\nReturn a JSON array only, one object per place, in this form:\n[{\"line\": 12, \"text\": \"<the old number or word exactly as written>\", \"new\": \"<replacement>\"}]\nReturn [] if nothing needs to change.",
+ "result": "[\n{\"line\":4,\"text\":\"169\",\"new\":\"165\"},\n{\"line\":4,\"text\":\"71.6\",\"new\":\"71.8\"},\n{\"line\":4,\"text\":\"66.2\",\"new\":\"66.1\"},\n{\"line\":4,\"text\":\".24\",\"new\":\".25\"},\n{\"line\":7,\"text\":\"169\",\"new\":\"165\"},\n{\"line\":7,\"text\":\"78\",\"new\":\"77\"},\n{\"line\":7,\"text\":\"91\",\"new\":\"88\"},\n{\"line\":10,\"text\":\"71.55\",\"new\":\"71.80\"},\n{\"line\":10,\"text\":\"9.61\",\"new\":\"9.43\"},\n{\"line\":10,\"text\":\"66.20\",\"new\":\"66.13\"},\n{\"line\":10,\"text\":\"9.12\",\"new\":\"9.10\"},\n{\"line\":10,\"text\":\"t(167)\",\"new\":\"t(163)\"},\n{\"line\":10,\"text\":\"3.71\",\"new\":\"3.92\"},\n{\"line\":10,\"text\":\"0.57\",\"new\":\"0.61\"},\n{\"line\":10,\"text\":\"2.50\",\"new\":\"2.81\"},\n{\"line\":10,\"text\":\"8.20\",\"new\":\"8.52\"},\n{\"line\":11,\"text\":\"5.35\",\"new\":\"5.66\"},\n{\"line\":12,\"text\":\"r(167)\",\"new\":\"r(163)\"},\n{\"line\":12,\"text\":\".242\",\"new\":\".254\"},\n{\"line\":12,\"text\":\"p = .002\",\"new\":\"p = .001\"},\n{\"line\":13,\"text\":\"39.1\\\\%\",\"new\":\"39.4\\\\%\"},\n{\"line\":17,\"text\":\"78\",\"new\":\"77\"},\n{\"line\":17,\"text\":\"71.55\",\"new\":\"71.80\"},\n{\"line\":17,\"text\":\"9.61\",\"new\":\"9.43\"},\n{\"line\":18,\"text\":\"91\",\"new\":\"88\"},\n{\"line\":18,\"text\":\"66.20\",\"new\":\"66.13\"},\n{\"line\":18,\"text\":\"9.12\",\"new\":\"9.10\"},\n{\"line\":22,\"text\":\"5.3\",\"new\":\"5.7\"},\n{\"line\":22,\"text\":\".24\",\"new\":\".25\"}\n]",
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 5385,
+  "cache_read_input_tokens": 34824,
+  "output_tokens": 1125,
+  "output_tokens_details": {
+   "thinking_tokens": 477
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 5385,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 1125,
+    "cache_read_input_tokens": 34824,
+    "cache_creation_input_tokens": 5385,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 5385
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "cost_usd": 0.0362764,
+ "seconds": 9.2,
+ "model_usage": [
+  "claude-sonnet-5-5"
+ ]
+}

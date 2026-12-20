@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "stalebench"
+version = "0.1.0"
+description = "A benchmark for detecting stale numbers in manuscripts after a re-analysis"
+requires-python = ">=3.10"
+dependencies = [
+  "numpy>=1.26",
+  "scipy>=1.11",
+  "matplotlib>=3.8",
+  "stalecheck @ git+https://github.com/tina6662/stalecheck@bfa8af3",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
+
+[tool.setuptools]
+packages = ["stalebench"]

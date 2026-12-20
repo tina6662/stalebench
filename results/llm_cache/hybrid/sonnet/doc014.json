@@ -1,0 +1,47 @@
+{
+ "id": "doc014",
+ "method": "hybrid",
+ "model": "sonnet",
+ "prompt_sha": "a702d86d53526963",
+ "prompt": "A researcher re-ran their analysis. The manuscript below was written from the OLD\nresults and has not been updated yet.\n\n## Results (old -> new)\n| key | meaning | old | new |\n|---|---|---|---|\n| n | final sample size (participants) | 191 | 197 |\n| n_a | participants in group A | 94 | 99 |\n| n_b | participants in group B | 97 | 98 |\n| df | degrees of freedom (n - 2), used for both the t-test and the correlation | 189 | 195 |\n| mean_a | mean outcome, group A | 70.958906 | 70.709284 |\n| mean_b | mean outcome, group B | 70.122823 | 70.118918 |\n| sd_a | SD of outcome, group A | 9.495233 | 9.348216 |\n| sd_b | SD of outcome, group B | 7.639805 | 7.600421 |\n| t | t statistic, group A vs. group B | 0.671483 | 0.486060 |\n| p_t | p-value of the t-test | 0.502733 | 0.627470 |\n| d | Cohen's d (pooled SD) | 0.097186 | 0.069262 |\n| ci_low | 95% CI of mean difference (A - B), lower bound | -1.620051 | -1.805063 |\n| ci_high | 95% CI of mean difference (A - B), upper bound | 3.292217 | 2.985795 |\n| r | Pearson r between predictor and outcome | 0.430326 | 0.420869 |\n| p_r | p-value of the correlation | 5.19004e-10 | 7.36702e-10 |\n| share | proportion of participants above the predictor cut-off (0-1) | 0.434555 | 0.431472 |\n\n## Manuscript (LaTeX, with line numbers)\nL1: \\documentclass{article}\nL2: \\begin{document}\nL3: \\begin{abstract}\nL4: We surveyed 191 undergraduates. Tutored students and control students differed in exam score (M = 71.0 vs. 70.1), and weekly study hours was moderately associated with exam score (r = .43). About 43\\% of participants reported studying more than ten hours per week.\nL5: \\end{abstract}\nL6: \\section{Method}\nL7: Data were collected in 2025. The final sample comprised 191 participants (94 tutored students and 97 control students). The exam score was measured with a 12-item questionnaire on a 1--7 scale.\nL8: Significance was assessed at $\\alpha$ = .05 (two-sided).\nL9: \\section{Results}\nL10: Tutored students (M = 70.96, SD = 9.50) were compared with control students (M = 70.12, SD = 7.64), t(189) = 0.67, p = .503, d = 0.10, 95\\% CI [-1.62, 3.29].\nL11: The difference of 0.84 points was not statistically significant.\nL12: Weekly study hours correlated with exam score, r(189) = .430, p < .001.\nL13: In total, 43.5\\% of participants reported studying more than ten hours per week.\nL14: \\begin{table}[h]\\centering\nL15: \\begin{tabular}{lrrr}\nL16: Group & n & M & SD \\\\\nL17: Tutored students & 94 & 70.96 & 9.50 \\\\\nL18: Control students & 97 & 70.12 & 7.64 \\\\\nL19: \\end{tabular}\nL20: \\end{table}\nL21: \\section{Discussion}\nL22: Tutored students and control students differed by 0.8 points, and weekly study hours was moderately related to exam score (r = .43).\nL23: \\end{document}\n\n## Output of a deterministic checker (stalecheck --scan)\nstalecheck matches decimal and percent numbers in the text against the old and new values\nof each result, at the precision printed. It does not look at integers, at numbers computed\nfrom results, or at wording, and it may flag a number that only coincidentally equals an\nold value. Its candidates (line: text -> suggested new text):\n- L4: 71.0 -> 70.7 (mean_a)\n- L10: 70.96 -> 70.71 (mean_a)\n- L10: 9.50 -> 9.35 (sd_a)\n- L10: 7.64 -> 7.60 (sd_b)\n- L10: 0.67 -> 0.49 (t)\n- L10: .503 -> .627 (p_t)\n- L10: 0.10 -> 0.07 (d)\n- L10: -1.62 -> -1.81 (ci_low)\n- L10: 3.29 -> 2.99 (ci_high)\n- L12: .430 -> .421 (r)\n- L13: 43.5\\% -> 43.1\\% (share)\n- L17: 70.96 -> 70.71 (mean_a)\n- L17: 9.50 -> 9.35 (sd_a)\n- L18: 7.64 -> 7.60 (sd_b)\nVerify these candidates and find anything it missed.\n\n## Task\nList every place in the manuscript whose text must change because of the re-analysis:\n- numbers that report a result, in any form (rounded, percentages, APA style such as .41,\n  numbers inside parentheses or tables, values computed from the results);\n- words whose truth depends on the numbers (e.g. \"significant\", \"strongly\").\nDo NOT list text that would still be printed the same way with the new results at the\nprecision used in the text. Do not list numbers that are not results of this analysis.\n\nReturn a JSON array only, one object per place, in this form:\n[{\"line\": 12, \"text\": \"<the old number or word exactly as written>\", \"new\": \"<replacement>\"}]\nReturn [] if nothing needs to change.",
+ "result": "[\n{\"line\":4,\"text\":\"191\",\"new\":\"197\"},\n{\"line\":4,\"text\":\"71.0\",\"new\":\"70.7\"},\n{\"line\":4,\"text\":\".43\",\"new\":\".42\"},\n{\"line\":7,\"text\":\"191\",\"new\":\"197\"},\n{\"line\":7,\"text\":\"94\",\"new\":\"99\"},\n{\"line\":7,\"text\":\"97\",\"new\":\"98\"},\n{\"line\":10,\"text\":\"70.96\",\"new\":\"70.71\"},\n{\"line\":10,\"text\":\"9.50\",\"new\":\"9.35\"},\n{\"line\":10,\"text\":\"7.64\",\"new\":\"7.60\"},\n{\"line\":10,\"text\":\"189\",\"new\":\"195\"},\n{\"line\":10,\"text\":\"0.67\",\"new\":\"0.49\"},\n{\"line\":10,\"text\":\".503\",\"new\":\".627\"},\n{\"line\":10,\"text\":\"0.10\",\"new\":\"0.07\"},\n{\"line\":10,\"text\":\"-1.62\",\"new\":\"-1.81\"},\n{\"line\":10,\"text\":\"3.29\",\"new\":\"2.99\"},\n{\"line\":11,\"text\":\"0.84\",\"new\":\"0.59\"},\n{\"line\":12,\"text\":\"189\",\"new\":\"195\"},\n{\"line\":12,\"text\":\".430\",\"new\":\".421\"},\n{\"line\":13,\"text\":\"43.5\\\\%\",\"new\":\"43.1\\\\%\"},\n{\"line\":17,\"text\":\"94\",\"new\":\"99\"},\n{\"line\":17,\"text\":\"70.96\",\"new\":\"70.71\"},\n{\"line\":17,\"text\":\"9.50\",\"new\":\"9.35\"},\n{\"line\":18,\"text\":\"97\",\"new\":\"98\"},\n{\"line\":18,\"text\":\"7.64\",\"new\":\"7.60\"},\n{\"line\":22,\"text\":\"0.8\",\"new\":\"0.6\"},\n{\"line\":22,\"text\":\".43\",\"new\":\".42\"}\n]",
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2593,
+  "cache_read_input_tokens": 1469,
+  "output_tokens": 983,
+  "output_tokens_details": {
+   "thinking_tokens": 420
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 2593,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 983,
+    "cache_read_input_tokens": 1469,
+    "cache_creation_input_tokens": 2593,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 2593
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "cost_usd": 0.0203529,
+ "seconds": 7.2,
+ "model_usage": [
+  "claude-sonnet-5-5"
+ ]
+}

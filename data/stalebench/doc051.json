@@ -1,0 +1,648 @@
+{
+ "id": "doc051",
+ "long": false,
+ "seed": 51,
+ "domain": "adults",
+ "scenario": "add",
+ "detail": {
+  "scenario": "add",
+  "added": 13
+ },
+ "old": {
+  "n": 210,
+  "n_a": 95,
+  "n_b": 115,
+  "df": 208,
+  "mean_a": 3.7549120270253553,
+  "mean_b": 3.6331980478036088,
+  "sd_a": 0.7771568215853437,
+  "sd_b": 0.7375863690504448,
+  "t": 1.1616553072129898,
+  "p_t": 0.24670679008350752,
+  "d": 0.16105573919881616,
+  "ci_low": -0.08484570812634262,
+  "ci_high": 0.3282736665698357,
+  "r": 0.2105367665213822,
+  "p_r": 0.0021606688212275882,
+  "share": 0.35714285714285715
+ },
+ "new": {
+  "n": 223,
+  "n_a": 104,
+  "n_b": 119,
+  "df": 221,
+  "mean_a": 3.776761852954539,
+  "mean_b": 3.672791910249981,
+  "sd_a": 0.8153277165143982,
+  "sd_b": 0.7678281938453557,
+  "t": 0.9800356084124339,
+  "p_t": 0.32814016296869275,
+  "d": 0.1315540239440603,
+  "ci_low": -0.1051034978608896,
+  "ci_high": 0.3130433832700059,
+  "r": 0.23096340869095439,
+  "p_r": 0.0005075066486611384,
+  "share": 0.3632286995515695
+ },
+ "key_descriptions": {
+  "n": "final sample size (participants)",
+  "n_a": "participants in group A",
+  "n_b": "participants in group B",
+  "df": "degrees of freedom (n - 2), used for both the t-test and the correlation",
+  "mean_a": "mean outcome, group A",
+  "mean_b": "mean outcome, group B",
+  "sd_a": "SD of outcome, group A",
+  "sd_b": "SD of outcome, group B",
+  "t": "t statistic, group A vs. group B",
+  "p_t": "p-value of the t-test",
+  "d": "Cohen's d (pooled SD)",
+  "ci_low": "95% CI of mean difference (A - B), lower bound",
+  "ci_high": "95% CI of mean difference (A - B), upper bound",
+  "r": "Pearson r between predictor and outcome",
+  "p_r": "p-value of the correlation",
+  "share": "proportion of participants above the predictor cut-off (0-1)"
+ },
+ "manuscript": "\\documentclass{article}\n\\begin{document}\n\\begin{abstract}\nWe surveyed 210 adults. App users and non-users differed in well-being score (M = 3.8 vs. 3.6), and daily step count (thousands) was weakly associated with well-being score (r = .21). About 36\\% of participants reported walking more than 8,000 steps per day.\n\\end{abstract}\n\\section{Method}\nData were collected in 2025. The final sample comprised 210 participants (95 app users and 115 non-users). The well-being score was measured with a 12-item questionnaire on a 1--7 scale.\nSignificance was assessed at $\\alpha$ = .05 (two-sided).\n\\section{Results}\nApp users (M = 3.75, SD = 0.78) were compared with non-users (M = 3.63, SD = 0.74), t(208) = 1.16, p = .247, d = 0.16, 95\\% CI [-0.08, 0.33].\nThe difference of 0.12 points was not statistically significant.\nDaily step count (thousands) correlated with well-being score, r(208) = .211, p = .002.\nIn total, 35.7\\% of participants reported walking more than 8,000 steps per day.\n\\begin{table}[h]\\centering\n\\begin{tabular}{lrrr}\nGroup & n & M & SD \\\\\nApp users & 95 & 3.75 & 0.78 \\\\\nNon-users & 115 & 3.63 & 0.74 \\\\\n\\end{tabular}\n\\end{table}\n\\section{Discussion}\nApp users and non-users differed by 0.1 points, and daily step count (thousands) was weakly related to well-being score (r = .21).\nThis is in line with the r = .21 reported in a prior meta-analysis \\cite{prior}.\n\\end{document}\n",
+ "manuscript_tagged": "\\documentclass{article}\n\\begin{document}\n\\begin{abstract}\nWe surveyed \\sv{n}{210} adults. App users and non-users differed in well-being score (M = \\sv{mean_a}{3.8} vs. \\sv{mean_b}{3.6}), and daily step count (thousands) was weakly associated with well-being score (r = \\sv{r}{.21}). About \\sv{share}{36}\\% of participants reported walking more than 8,000 steps per day.\n\\end{abstract}\n\\section{Method}\nData were collected in 2025. The final sample comprised \\sv{n}{210} participants (\\sv{n_a}{95} app users and \\sv{n_b}{115} non-users). The well-being score was measured with a 12-item questionnaire on a 1--7 scale.\nSignificance was assessed at $\\alpha$ = .05 (two-sided).\n\\section{Results}\nApp users (M = \\sv{mean_a}{3.75}, SD = \\sv{sd_a}{0.78}) were compared with non-users (M = \\sv{mean_b}{3.63}, SD = \\sv{sd_b}{0.74}), t(\\sv{df}{208}) = \\sv{t}{1.16}, p = \\sv{p_t}{.247}, d = \\sv{d}{0.16}, 95\\% CI [\\sv{ci_low}{-0.08}, \\sv{ci_high}{0.33}].\nThe difference of 0.12 points was not statistically significant.\nDaily step count (thousands) correlated with well-being score, r(\\sv{df}{208}) = \\sv{r}{.211}, p = \\sv{p_r}{.002}.\nIn total, \\sv{share}{35.7}\\% of participants reported walking more than 8,000 steps per day.\n\\begin{table}[h]\\centering\n\\begin{tabular}{lrrr}\nGroup & n & M & SD \\\\\nApp users & \\sv{n_a}{95} & \\sv{mean_a}{3.75} & \\sv{sd_a}{0.78} \\\\\nNon-users & \\sv{n_b}{115} & \\sv{mean_b}{3.63} & \\sv{sd_b}{0.74} \\\\\n\\end{tabular}\n\\end{table}\n\\section{Discussion}\nApp users and non-users differed by 0.1 points, and daily step count (thousands) was weakly related to well-being score (r = \\sv{r}{.21}).\nThis is in line with the r = .21 reported in a prior meta-analysis \\cite{prior}.\n\\end{document}\n",
+ "registry": {
+  "n": [
+   {
+    "value": 210,
+    "commit": "old",
+    "source": "analysis.py"
+   },
+   {
+    "value": 223,
+    "commit": "new",
+    "source": "analysis.py"
+   }
+  ],
+  "n_a": [
+   {
+    "value": 95,
+    "commit": "old",
+    "source": "analysis.py"
+   },
+   {
+    "value": 104,
+    "commit": "new",
+    "source": "analysis.py"
+   }
+  ],
+  "n_b": [
+   {
+    "value": 115,
+    "commit": "old",
+    "source": "analysis.py"
+   },
+   {
+    "value": 119,
+    "commit": "new",
+    "source": "analysis.py"
+   }
+  ],
+  "df": [
+   {
+    "value": 208,
+    "commit": "old",
+    "source": "analysis.py"
+   },
+   {
+    "value": 221,
+    "commit": "new",
+    "source": "analysis.py"
+   }
+  ],
+  "mean_a": [
+   {
+    "value": 3.7549120270253553,
+    "commit": "old",
+    "source": "analysis.py"
+   },
+   {
+    "value": 3.776761852954539,
+    "commit": "new",
+    "source": "analysis.py"
+   }
+  ],
+  "mean_b": [
+   {
+    "value": 3.6331980478036088,
+    "commit": "old",
+    "source": "analysis.py"
+   },
+   {
+    "value": 3.672791910249981,
+    "commit": "new",
+    "source": "analysis.py"
+   }
+  ],
+  "sd_a": [
+   {
+    "value": 0.7771568215853437,
+    "commit": "old",
+    "source": "analysis.py"
+   },
+   {
+    "value": 0.8153277165143982,
+    "commit": "new",
+    "source": "analysis.py"
+   }
+  ],
+  "sd_b": [
+   {
+    "value": 0.7375863690504448,
+    "commit": "old",
+    "source": "analysis.py"
+   },
+   {
+    "value": 0.7678281938453557,
+    "commit": "new",
+    "source": "analysis.py"
+   }
+  ],
+  "t": [
+   {
+    "value": 1.1616553072129898,
+    "commit": "old",
+    "source": "analysis.py"
+   },
+   {
+    "value": 0.9800356084124339,
+    "commit": "new",
+    "source": "analysis.py"
+   }
+  ],
+  "p_t": [
+   {
+    "value": 0.24670679008350752,
+    "commit": "old",
+    "source": "analysis.py"
+   },
+   {
+    "value": 0.32814016296869275,
+    "commit": "new",
+    "source": "analysis.py"
+   }
+  ],
+  "d": [
+   {
+    "value": 0.16105573919881616,
+    "commit": "old",
+    "source": "analysis.py"
+   },
+   {
+    "value": 0.1315540239440603,
+    "commit": "new",
+    "source": "analysis.py"
+   }
+  ],
+  "ci_low": [
+   {
+    "value": -0.08484570812634262,
+    "commit": "old",
+    "source": "analysis.py"
+   },
+   {
+    "value": -0.1051034978608896,
+    "commit": "new",
+    "source": "analysis.py"
+   }
+  ],
+  "ci_high": [
+   {
+    "value": 0.3282736665698357,
+    "commit": "old",
+    "source": "analysis.py"
+   },
+   {
+    "value": 0.3130433832700059,
+    "commit": "new",
+    "source": "analysis.py"
+   }
+  ],
+  "r": [
+   {
+    "value": 0.2105367665213822,
+    "commit": "old",
+    "source": "analysis.py"
+   },
+   {
+    "value": 0.23096340869095439,
+    "commit": "new",
+    "source": "analysis.py"
+   }
+  ],
+  "p_r": [
+   {
+    "value": 0.0021606688212275882,
+    "commit": "old",
+    "source": "analysis.py"
+   },
+   {
+    "value": 0.0005075066486611384,
+    "commit": "new",
+    "source": "analysis.py"
+   }
+  ],
+  "share": [
+   {
+    "value": 0.35714285714285715,
+    "commit": "old",
+    "source": "analysis.py"
+   },
+   {
+    "value": 0.3632286995515695,
+    "commit": "new",
+    "source": "analysis.py"
+   }
+  ]
+ },
+ "mentions": [
+  {
+   "line": 4,
+   "literal": "210",
+   "new_literal": "223",
+   "key": "n",
+   "category": "integer",
+   "stale": true,
+   "tracked": true,
+   "old_value": 210,
+   "new_value": 223
+  },
+  {
+   "line": 4,
+   "literal": "3.8",
+   "new_literal": "3.8",
+   "key": "mean_a",
+   "category": "rounded",
+   "stale": false,
+   "tracked": true,
+   "old_value": 3.7549120270253553,
+   "new_value": 3.776761852954539
+  },
+  {
+   "line": 4,
+   "literal": "3.6",
+   "new_literal": "3.7",
+   "key": "mean_b",
+   "category": "rounded",
+   "stale": true,
+   "tracked": true,
+   "old_value": 3.6331980478036088,
+   "new_value": 3.672791910249981
+  },
+  {
+   "line": 4,
+   "literal": "weakly",
+   "new_literal": "weakly",
+   "key": "r",
+   "category": "claim",
+   "stale": false,
+   "tracked": false,
+   "old_value": 0.2105367665213822,
+   "new_value": 0.23096340869095439
+  },
+  {
+   "line": 4,
+   "literal": ".21",
+   "new_literal": ".23",
+   "key": "r",
+   "category": "apa",
+   "stale": true,
+   "tracked": true,
+   "old_value": 0.2105367665213822,
+   "new_value": 0.23096340869095439
+  },
+  {
+   "line": 4,
+   "literal": "36",
+   "new_literal": "36",
+   "key": "share",
+   "category": "percent",
+   "stale": false,
+   "tracked": true,
+   "old_value": 0.35714285714285715,
+   "new_value": 0.3632286995515695
+  },
+  {
+   "line": 7,
+   "literal": "210",
+   "new_literal": "223",
+   "key": "n",
+   "category": "integer",
+   "stale": true,
+   "tracked": true,
+   "old_value": 210,
+   "new_value": 223
+  },
+  {
+   "line": 7,
+   "literal": "95",
+   "new_literal": "104",
+   "key": "n_a",
+   "category": "integer",
+   "stale": true,
+   "tracked": true,
+   "old_value": 95,
+   "new_value": 104
+  },
+  {
+   "line": 7,
+   "literal": "115",
+   "new_literal": "119",
+   "key": "n_b",
+   "category": "integer",
+   "stale": true,
+   "tracked": true,
+   "old_value": 115,
+   "new_value": 119
+  },
+  {
+   "line": 10,
+   "literal": "3.75",
+   "new_literal": "3.78",
+   "key": "mean_a",
+   "category": "full",
+   "stale": true,
+   "tracked": true,
+   "old_value": 3.7549120270253553,
+   "new_value": 3.776761852954539
+  },
+  {
+   "line": 10,
+   "literal": "0.78",
+   "new_literal": "0.82",
+   "key": "sd_a",
+   "category": "full",
+   "stale": true,
+   "tracked": true,
+   "old_value": 0.7771568215853437,
+   "new_value": 0.8153277165143982
+  },
+  {
+   "line": 10,
+   "literal": "3.63",
+   "new_literal": "3.67",
+   "key": "mean_b",
+   "category": "full",
+   "stale": true,
+   "tracked": true,
+   "old_value": 3.6331980478036088,
+   "new_value": 3.672791910249981
+  },
+  {
+   "line": 10,
+   "literal": "0.74",
+   "new_literal": "0.77",
+   "key": "sd_b",
+   "category": "full",
+   "stale": true,
+   "tracked": true,
+   "old_value": 0.7375863690504448,
+   "new_value": 0.7678281938453557
+  },
+  {
+   "line": 10,
+   "literal": "208",
+   "new_literal": "221",
+   "key": "df",
+   "category": "integer",
+   "stale": true,
+   "tracked": true,
+   "old_value": 208,
+   "new_value": 221
+  },
+  {
+   "line": 10,
+   "literal": "1.16",
+   "new_literal": "0.98",
+   "key": "t",
+   "category": "full",
+   "stale": true,
+   "tracked": true,
+   "old_value": 1.1616553072129898,
+   "new_value": 0.9800356084124339
+  },
+  {
+   "line": 10,
+   "literal": ".247",
+   "new_literal": ".328",
+   "key": "p_t",
+   "category": "apa",
+   "stale": true,
+   "tracked": true,
+   "old_value": 0.24670679008350752,
+   "new_value": 0.32814016296869275
+  },
+  {
+   "line": 10,
+   "literal": "0.16",
+   "new_literal": "0.13",
+   "key": "d",
+   "category": "full",
+   "stale": true,
+   "tracked": true,
+   "old_value": 0.16105573919881616,
+   "new_value": 0.1315540239440603
+  },
+  {
+   "line": 10,
+   "literal": "-0.08",
+   "new_literal": "-0.11",
+   "key": "ci_low",
+   "category": "full",
+   "stale": true,
+   "tracked": true,
+   "old_value": -0.08484570812634262,
+   "new_value": -0.1051034978608896
+  },
+  {
+   "line": 10,
+   "literal": "0.33",
+   "new_literal": "0.31",
+   "key": "ci_high",
+   "category": "full",
+   "stale": true,
+   "tracked": true,
+   "old_value": 0.3282736665698357,
+   "new_value": 0.3130433832700059
+  },
+  {
+   "line": 11,
+   "literal": "0.12",
+   "new_literal": "0.10",
+   "key": "diff",
+   "category": "derived",
+   "stale": true,
+   "tracked": false,
+   "old_value": 0.12171397922174654,
+   "new_value": 0.10396994270455817
+  },
+  {
+   "line": 11,
+   "literal": "significant",
+   "new_literal": "not statistically significant",
+   "key": "p_t",
+   "category": "claim",
+   "stale": false,
+   "tracked": false,
+   "old_value": 0.24670679008350752,
+   "new_value": 0.32814016296869275
+  },
+  {
+   "line": 12,
+   "literal": "208",
+   "new_literal": "221",
+   "key": "df",
+   "category": "integer",
+   "stale": true,
+   "tracked": true,
+   "old_value": 208,
+   "new_value": 221
+  },
+  {
+   "line": 12,
+   "literal": ".211",
+   "new_literal": ".231",
+   "key": "r",
+   "category": "apa",
+   "stale": true,
+   "tracked": true,
+   "old_value": 0.2105367665213822,
+   "new_value": 0.23096340869095439
+  },
+  {
+   "line": 12,
+   "literal": ".002",
+   "new_literal": "< .001",
+   "key": "p_r",
+   "category": "apa",
+   "stale": true,
+   "tracked": true,
+   "old_value": 0.0021606688212275882,
+   "new_value": 0.0005075066486611384
+  },
+  {
+   "line": 13,
+   "literal": "35.7",
+   "new_literal": "36.3",
+   "key": "share",
+   "category": "percent",
+   "stale": true,
+   "tracked": true,
+   "old_value": 0.35714285714285715,
+   "new_value": 0.3632286995515695
+  },
+  {
+   "line": 17,
+   "literal": "95",
+   "new_literal": "104",
+   "key": "n_a",
+   "category": "integer",
+   "stale": true,
+   "tracked": true,
+   "old_value": 95,
+   "new_value": 104
+  },
+  {
+   "line": 17,
+   "literal": "3.75",
+   "new_literal": "3.78",
+   "key": "mean_a",
+   "category": "full",
+   "stale": true,
+   "tracked": true,
+   "old_value": 3.7549120270253553,
+   "new_value": 3.776761852954539
+  },
+  {
+   "line": 17,
+   "literal": "0.78",
+   "new_literal": "0.82",
+   "key": "sd_a",
+   "category": "full",
+   "stale": true,
+   "tracked": true,
+   "old_value": 0.7771568215853437,
+   "new_value": 0.8153277165143982
+  },
+  {
+   "line": 18,
+   "literal": "115",
+   "new_literal": "119",
+   "key": "n_b",
+   "category": "integer",
+   "stale": true,
+   "tracked": true,
+   "old_value": 115,
+   "new_value": 119
+  },
+  {
+   "line": 18,
+   "literal": "3.63",
+   "new_literal": "3.67",
+   "key": "mean_b",
+   "category": "full",
+   "stale": true,
+   "tracked": true,
+   "old_value": 3.6331980478036088,
+   "new_value": 3.672791910249981
+  },
+  {
+   "line": 18,
+   "literal": "0.74",
+   "new_literal": "0.77",
+   "key": "sd_b",
+   "category": "full",
+   "stale": true,
+   "tracked": true,
+   "old_value": 0.7375863690504448,
+   "new_value": 0.7678281938453557
+  },
+  {
+   "line": 22,
+   "literal": "0.1",
+   "new_literal": "0.1",
+   "key": "diff",
+   "category": "derived",
+   "stale": false,
+   "tracked": false,
+   "old_value": 0.12171397922174654,
+   "new_value": 0.10396994270455817
+  },
+  {
+   "line": 22,
+   "literal": "weakly",
+   "new_literal": "weakly",
+   "key": "r",
+   "category": "claim",
+   "stale": false,
+   "tracked": false,
+   "old_value": 0.2105367665213822,
+   "new_value": 0.23096340869095439
+  },
+  {
+   "line": 22,
+   "literal": ".21",
+   "new_literal": ".23",
+   "key": "r",
+   "category": "apa",
+   "stale": true,
+   "tracked": true,
+   "old_value": 0.2105367665213822,
+   "new_value": 0.23096340869095439
+  },
+  {
+   "line": 23,
+   "literal": ".21",
+   "new_literal": ".21",
+   "key": "distractor",
+   "category": "collision",
+   "stale": false,
+   "tracked": false,
+   "old_value": null,
+   "new_value": null
+  }
+ ]
+}
