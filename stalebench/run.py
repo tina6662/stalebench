@@ -96,7 +96,7 @@ def masking_analysis(docs: list[dict], preds: dict) -> dict:
 def claim_analysis(docs: list[dict], preds: dict) -> dict:
     """Recall on the two kinds of claim word: significance and correlation strength."""
     out = {}
-    for m in preds.keys() & {"llm", "hybrid", "llm_conv"}:
+    for m in sorted(preds.keys() & {"llm", "hybrid", "llm_conv"}):
         for kind, words in (("sig", {"significant"}), ("strength", {"weakly", "moderately", "strongly"})):
             stale = [(d, x) for d in docs for x in d["mentions"]
                      if x["category"] == "claim" and x["stale"] and x["literal"] in words]
@@ -222,9 +222,9 @@ def main() -> None:
         "claims": claim_analysis(docs, preds),
     }
     RESULTS.mkdir(exist_ok=True)
-    (RESULTS / "metrics.json").write_text(json.dumps(metrics, indent=1) + "\n")
+    (RESULTS / "metrics.json").write_text(json.dumps(metrics, indent=1, sort_keys=True) + "\n")
     (RESULTS / "per_doc.json").write_text(
-        json.dumps({"short": per_doc, "long": long_per_doc}, indent=1) + "\n")
+        json.dumps({"short": per_doc, "long": long_per_doc}, indent=1, sort_keys=True) + "\n")
     order = ORDER + ["union"]
     figures.make_all(short, order + ["llm_conv"], LABELS, PAPER / "figures")
     track_paper_numbers(metrics)

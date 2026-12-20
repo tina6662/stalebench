@@ -45,7 +45,7 @@ def recall_heatmap(metrics: dict, order: list[str], labels: dict, out: Path) -> 
         s.set_visible(False)
     ax.xaxis.tick_top()
     fig.tight_layout()
-    fig.savefig(out, bbox_inches="tight")
+    fig.savefig(out, bbox_inches="tight", metadata={"CreationDate": None})
     plt.close(fig)
 
 
@@ -70,7 +70,7 @@ def pr_plot(metrics: dict, order: list[str], labels: dict, out: Path) -> None:
     for s in ("top", "right"):
         ax.spines[s].set_visible(False)
     fig.tight_layout()
-    fig.savefig(out, bbox_inches="tight")
+    fig.savefig(out, bbox_inches="tight", metadata={"CreationDate": None})
     plt.close(fig)
 
 
